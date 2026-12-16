@@ -1,0 +1,62 @@
+{
+  "probes": {
+    "(0, 2)": {
+      "cpu_fraction": 0.34344922751897883,
+      "orders_per_s": 15704.025123178908,
+      "wall_s": 1.2283475000003818
+    },
+    "(0, 0)": {
+      "cpu_fraction": 1.0025414242813495,
+      "orders_per_s": 45722.13855610818,
+      "wall_s": 1.2000751000014134
+    },
+    "(1, 0)": {
+      "cpu_fraction": 1.0020902613677045,
+      "orders_per_s": 45876.47301496783,
+      "wall_s": 1.200615400011884
+    },
+    "(1, 2)": {
+      "cpu_fraction": 0.34495110954036345,
+      "orders_per_s": 15797.227700906245,
+      "wall_s": 1.2229994000081206
+    },
+    "(2, 2)": {
+      "cpu_fraction": 0.3580079211829432,
+      "orders_per_s": 15711.433341057167,
+      "wall_s": 1.2220399999932852
+    },
+    "(2, 0)": {
+      "cpu_fraction": 0.9894635257934552,
+      "orders_per_s": 45769.458081544835,
+      "wall_s": 1.20014529999753
+    },
+    "(3, 0)": {
+      "cpu_fraction": 1.002510431935078,
+      "orders_per_s": 45895.708750947815,
+      "wall_s": 1.2001122000074247
+    },
+    "(3, 2)": {
+      "cpu_fraction": 0.3442888809585817,
+      "orders_per_s": 15644.486750757953,
+      "wall_s": 1.2253517999924952
+    },
+    "(4, 0)": {
+      "cpu_fraction": 0.9894033443745935,
+      "orders_per_s": 45866.65609079695,
+      "wall_s": 1.2002183000004152
+    },
+    "(4, 2)": {
+      "cpu_fraction": 0.3537585573157825,
+      "orders_per_s": 15646.235620709467,
+      "wall_s": 1.2367192000092473
+    }
+  },
+  "sha256": {
+    "extended/v6/joint/bench.py": "2cadbaeb212c6b73485a9bcb6b54d7d4013a4392a232a52b7c0df1bd2c9cbaf1",
+    "extended/v6/joint/application.py": "717959a28b08f5e6bc4cece93b860f51d2a37374237f7f572e2ad5669ccc0090",
+    "extended/v6/joint/stream.py": "67a3de52c7641a7ddddc2d2c486655c9ea901cb7b9fb515388947a332bdb3964",
+    "extended/v6/joint/stream.csv": "ce1dc5038d8f1494732a11f507a92a380e4fafc78f67657c656d2881f931b035",
+    "extended/v5/heavy/corunner.py": "fc5afb76fd013bdd2de4811f2fa7af638bdcba4c8208a615b2d624be96b324ed",
+    "extended/v5/caps.py": "8484643950d3549258158650e6c2fa40e655d908e0c5840190853235ad60228c"
+  }
+}

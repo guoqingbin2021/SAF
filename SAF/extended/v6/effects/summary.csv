@@ -1,0 +1,6 @@
+method,calls,changed,base_misses,missed_paths,guarded_misses,guarded_extra,omit_push,omit_next,full_checks
+BinaryHeap.insert,160,141,141,282,0,0,141,141,160
+DisjointSet.add,160,90,0,0,0,70,0,0,160
+MutableProbDist.update,320,320,0,0,0,0,0,0,320
+PathBuffer.push,160,90,90,180,0,0,90,90,160
+_AxesStack.add,160,90,90,90,0,0,0,90,160

@@ -1,0 +1,312 @@
+{
+  "started_utc": "2026-12-10T03:29:10.197010+00:00",
+  "ended_utc": "2026-12-10T03:30:05.803304+00:00",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 143 Stepping 8, GenuineIntel",
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "numpy": "1.26.4",
+  "blas": {
+    "name": "openblas64",
+    "found": true,
+    "version": "0.3.23.dev",
+    "detection method": "pkgconfig",
+    "include directory": "/c/opt/64/include",
+    "lib directory": "/c/opt/64/lib",
+    "openblas configuration": "USE_64BITINT=1 DYNAMIC_ARCH=1 DYNAMIC_OLDER= NO_CBLAS= NO_LAPACK= NO_LAPACKE= NO_AFFINITY=1 USE_OPENMP= SKYLAKEX MAX_THREADS=2",
+    "pc file directory": "C:/opt/64/lib/pkgconfig"
+  },
+  "workers": 6,
+  "blas_limits": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "sha256": {
+    "replay.py": "11986201bb2075bc3f284bfd1402f524313ef6d471031f06dc30ebf8dc22e2a3",
+    "direct_guard.py": "f1af0bbed95f281d3d7b0597fee532b2fd8271e8e84f6115e0483f4189b2398d",
+    "apps.py": "046d2e4d6616e6676841ab628007196349a519d3e0446f10fb9e87fcd2b8b832",
+    "runtime.py": "4fd895452462113d4e62b7bec835be87eb3a6f65835435c6c51b46e8b7586ba5",
+    "footprint.py": "23f798f9f1db39122b618258e7cd971b8ecec656e9779e4bdcf992aabaf84a65",
+    "analyze.py": "273c507c6cfb6beb54eb0fcc002610a8687d53d13774da624d65a5c617d4d435",
+    "bench_final_s0.json": "6b3accb93971609033cfc3b9cd26158205e36f908c91d0c7de6f0de23c026de1",
+    "bench_final_s1.json": "6c158cb9bec8d0b2350cf0c26bf1db78c5fd7344e5970c9022815c42ca487f77",
+    "bench_final_s2.json": "88a127ac419ee1d447bccb196854e6f2765adc802562eba5be560c421f8e7b9f"
+  },
+  "cases": [
+    {
+      "app": "ARMap",
+      "seed": 0,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 0,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "ARMap",
+      "seed": 1,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 0,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "ARMap",
+      "seed": 2,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 0,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "HARClassifier",
+      "seed": 0,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 30,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "HARClassifier",
+      "seed": 1,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 30,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "HARClassifier",
+      "seed": 2,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 30,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "IntentAssistant",
+      "seed": 0,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 4,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "IntentAssistant",
+      "seed": 1,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 5,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "IntentAssistant",
+      "seed": 2,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 1,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "KalmanTracker",
+      "seed": 0,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 0,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "KalmanTracker",
+      "seed": 1,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 0,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "KalmanTracker",
+      "seed": 2,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 0,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "KeywordSpotter",
+      "seed": 0,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 30,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "KeywordSpotter",
+      "seed": 1,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 30,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "KeywordSpotter",
+      "seed": 2,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 30,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "OnlineLearner",
+      "seed": 0,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 0,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "OnlineLearner",
+      "seed": 1,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 0,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "OnlineLearner",
+      "seed": 2,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 0,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "Planner",
+      "seed": 0,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 30,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "Planner",
+      "seed": 1,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 30,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "Planner",
+      "seed": 2,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 30,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "RoiDetector",
+      "seed": 0,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 30,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "RoiDetector",
+      "seed": 1,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 30,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "RoiDetector",
+      "seed": 2,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 30,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "SensorAnomaly",
+      "seed": 0,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 0,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "SensorAnomaly",
+      "seed": 1,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 0,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "SensorAnomaly",
+      "seed": 2,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 0,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "TileEnhancer",
+      "seed": 0,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 30,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "TileEnhancer",
+      "seed": 1,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 30,
+      "final_ok": true,
+      "faults": 0
+    },
+    {
+      "app": "TileEnhancer",
+      "seed": 2,
+      "calls": 30,
+      "both_ok": 30,
+      "archive_updown_match": 30,
+      "final_ok": true,
+      "faults": 0
+    }
+  ]
+}

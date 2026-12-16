@@ -1,0 +1,13 @@
+{
+  "eligible_lines": 397924,
+  "customers": 4339,
+  "skus": 3665,
+  "pages": 1001,
+  "references": 795848,
+  "model_state_bytes": 4098048,
+  "reset_count": 0,
+  "max_step_prediction_difference": 1.7763568394002505e-15,
+  "max_final_table_difference": 4.440892098500626e-16,
+  "intercept_difference": 0.0,
+  "traces_sha256": "7084f4e5f98d450db98760d095808a37879cb6544ecd0c3ddeccb2ba8d3b0eea"
+}

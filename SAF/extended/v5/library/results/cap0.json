@@ -1,0 +1,55 @@
+{
+  "client": [
+    20
+  ],
+  "worker": [
+    22
+  ],
+  "logicals": 32,
+  "units": 0,
+  "labels": [
+    "Local",
+    "Auto",
+    "Auto1G",
+    "Eager"
+  ],
+  "before": {
+    "cpu_fraction": 0.999783513543626,
+    "orders_per_s": 45760.091414891765,
+    "wall_s": 3.0006495999987237
+  },
+  "sklearn": "1.4.2",
+  "numpy": "1.26.4",
+  "digest": "cbf7af204366784779cbbf8c13279ac1fa94a3090f11251c634710b918ce4c08",
+  "py": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "data_sha": "8f1b2514ca22a5ade8fbb9cfa5727df95fa587f4c87b786e15c759fa66d95610",
+  "versions": {
+    "mutable.py": "cbf7af204366784779cbbf8c13279ac1fa94a3090f11251c634710b918ce4c08",
+    "news_data.py": "e285099bf08f3ba4dedaa4df87fd3b054f7db7d9f426a23c181ae03ea5311870"
+  },
+  "pools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "version": "0.3.23.dev"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "version": "0.3.27"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "version": null
+    }
+  ],
+  "after": {
+    "cpu_fraction": 0.9998458904202971,
+    "orders_per_s": 45782.9433223454,
+    "wall_s": 3.0004623999993782
+  }
+}

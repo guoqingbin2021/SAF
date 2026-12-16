@@ -1,0 +1,102 @@
+{
+  "all": {
+    "methods": 15,
+    "selected": 10,
+    "B": {
+      "median": 1.649077,
+      "wins": 9,
+      "ties": 5,
+      "losses": 1,
+      "all_five_wins": 9
+    },
+    "us": {
+      "median": 0.987609,
+      "wins": 6,
+      "ties": 0,
+      "losses": 9,
+      "all_five_wins": 2
+    },
+    "warm_us": {
+      "median": 0.738606,
+      "wins": 1,
+      "ties": 0,
+      "losses": 14,
+      "all_five_wins": 0
+    }
+  },
+  "direct_no_root": {
+    "methods": 11,
+    "selected": 10,
+    "B": {
+      "median": 5.366462,
+      "wins": 9,
+      "ties": 1,
+      "losses": 1,
+      "all_five_wins": 9
+    },
+    "us": {
+      "median": 0.942315,
+      "wins": 4,
+      "ties": 0,
+      "losses": 7,
+      "all_five_wins": 2
+    },
+    "warm_us": {
+      "median": 0.705424,
+      "wins": 0,
+      "ties": 0,
+      "losses": 11,
+      "all_five_wins": 0
+    }
+  },
+  "outside_direct": {
+    "methods": 4,
+    "selected": 0,
+    "B": {
+      "median": 1.0,
+      "wins": 0,
+      "ties": 4,
+      "losses": 0,
+      "all_five_wins": 0
+    },
+    "us": {
+      "median": 0.99839,
+      "wins": 2,
+      "ties": 0,
+      "losses": 2,
+      "all_five_wins": 0
+    },
+    "warm_us": {
+      "median": 0.994601,
+      "wins": 1,
+      "ties": 0,
+      "losses": 3,
+      "all_five_wins": 0
+    }
+  },
+  "selected": {
+    "methods": 10,
+    "selected": 10,
+    "B": {
+      "median": 5.579792,
+      "wins": 9,
+      "ties": 0,
+      "losses": 1,
+      "all_five_wins": 9
+    },
+    "us": {
+      "median": 0.864615,
+      "wins": 4,
+      "ties": 0,
+      "losses": 6,
+      "all_five_wins": 2
+    },
+    "warm_us": {
+      "median": 0.693018,
+      "wins": 0,
+      "ties": 0,
+      "losses": 10,
+      "all_five_wins": 0
+    }
+  }
+}

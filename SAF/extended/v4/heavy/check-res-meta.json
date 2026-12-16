@@ -1,0 +1,62 @@
+{
+  "version": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "numpy": "1.26.4",
+  "torch": "2.5.1+cu121",
+  "numba": "0.59.1",
+  "cupy": "13.6.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "gpu": "NVIDIA A40",
+  "kernel_sha256": "4f2f670b369f1497d926a31f5fcaae60002a8f3ff43d72077465d22f8e3e2f30",
+  "run_sha256": "28abc27b35d0e446eef4281c1736bfd25dca76860aeacb76af39c4147d8af2e0",
+  "dataset_sha256": "731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1",
+  "cases": {
+    "reuse": [
+      16,
+      1024,
+      2,
+      4,
+      48
+    ],
+    "short": [
+      16,
+      1024,
+      2,
+      4,
+      4
+    ],
+    "deep": [
+      16,
+      1024,
+      2,
+      4,
+      128
+    ],
+    "stream": [
+      16,
+      1024,
+      16,
+      4,
+      48
+    ],
+    "inspect": [
+      16,
+      1024,
+      2,
+      1,
+      48
+    ]
+  },
+  "N": 16,
+  "client": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "server": [
+    8,
+    9,
+    10,
+    11
+  ]
+}

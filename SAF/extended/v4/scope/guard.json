@@ -1,0 +1,44 @@
+{
+  "all": {
+    "flag_free_plans": 332,
+    "excluded": 51,
+    "remaining": 281
+  },
+  "direct": {
+    "flag_free_plans": 282,
+    "excluded": 37,
+    "remaining": 245
+  },
+  "additional": {
+    "flag_free_plans": 50,
+    "excluded": 14,
+    "remaining": 36
+  },
+  "effect_replay": {
+    "BinaryHeap.insert": {
+      "local": 160,
+      "retained": 0,
+      "retained_misses": 0,
+      "call_sites": [
+        "heappush(self._heap, (value, next(self._count), key))",
+        "next(self._count)",
+        "heappush(self._heap, (value, next(self._count), key))",
+        "next(self._count)"
+      ]
+    },
+    "DisjointSet.add": {
+      "local": 160,
+      "retained": 0,
+      "retained_misses": 0,
+      "call_sites": [
+        "len(self._indices)"
+      ]
+    },
+    "MutableProbDist.update": {
+      "local": 0,
+      "retained": 320,
+      "retained_misses": 0,
+      "call_sites": []
+    }
+  }
+}

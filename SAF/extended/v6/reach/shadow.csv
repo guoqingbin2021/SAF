@@ -1,0 +1,16 @@
+seed,method,calls,accepted,declined,changed,old_misses,new_misses,declined_types
+11,DisjointSet.add,2187,0,2187,0,0,0,"{""NoneType"": 12, ""float64"": 136, ""int32"": 191, ""str"": 146, ""tuple"": 1702}"
+11,BinaryHeap.insert,562,549,13,349,349,0,"{""NoneType,int,bool"": 2, ""X,int,bool"": 4, ""int,float,bool"": 1, ""int,int,bool"": 6}"
+11,MutableProbDist.update,0,0,0,0,0,0,{}
+23,DisjointSet.add,2187,0,2187,0,0,0,"{""NoneType"": 12, ""float64"": 136, ""int32"": 191, ""str"": 146, ""tuple"": 1702}"
+23,BinaryHeap.insert,562,549,13,349,349,0,"{""NoneType,int,bool"": 2, ""X,int,bool"": 4, ""int,float,bool"": 1, ""int,int,bool"": 6}"
+23,MutableProbDist.update,0,0,0,0,0,0,{}
+37,DisjointSet.add,2187,0,2187,0,0,0,"{""NoneType"": 12, ""float64"": 136, ""int32"": 191, ""str"": 146, ""tuple"": 1702}"
+37,BinaryHeap.insert,562,549,13,349,349,0,"{""NoneType,int,bool"": 2, ""X,int,bool"": 4, ""int,float,bool"": 1, ""int,int,bool"": 6}"
+37,MutableProbDist.update,0,0,0,0,0,0,{}
+53,DisjointSet.add,2187,0,2187,0,0,0,"{""NoneType"": 12, ""float64"": 136, ""int32"": 191, ""str"": 146, ""tuple"": 1702}"
+53,BinaryHeap.insert,562,549,13,349,349,0,"{""NoneType,int,bool"": 2, ""X,int,bool"": 4, ""int,float,bool"": 1, ""int,int,bool"": 6}"
+53,MutableProbDist.update,0,0,0,0,0,0,{}
+71,DisjointSet.add,2187,0,2187,0,0,0,"{""NoneType"": 12, ""float64"": 136, ""int32"": 191, ""str"": 146, ""tuple"": 1702}"
+71,BinaryHeap.insert,562,549,13,349,349,0,"{""NoneType,int,bool"": 2, ""X,int,bool"": 4, ""int,float,bool"": 1, ""int,int,bool"": 6}"
+71,MutableProbDist.update,0,0,0,0,0,0,{}

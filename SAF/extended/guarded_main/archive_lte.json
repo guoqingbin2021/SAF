@@ -1,0 +1,609 @@
+{
+  "profile": "LTE",
+  "rates_and_rtt": [
+    10,
+    40,
+    0.045
+  ],
+  "controls": [
+    "HARClassifier",
+    "KeywordSpotter"
+  ],
+  "baseline_set": [
+    "Full",
+    "FieldPrune",
+    "Delta",
+    "FieldDelta",
+    "Lazy"
+  ],
+  "rows": [
+    {
+      "app": "RoiDetector",
+      "seed": 0,
+      "partial": true,
+      "n": 30,
+      "fastest_baseline": "Lazy",
+      "latency_ms": {
+        "Full": 16061.642495066128,
+        "FieldPrune": 12822.241391066133,
+        "Delta": 2629.7641742661294,
+        "FieldDelta": 2629.7472902661298,
+        "Lazy": 2077.8411158661293,
+        "SAF-noDefer": 690.4967162610998,
+        "SAF": 691.1641362645465
+      },
+      "eager_ratio": 0.3323144926667179,
+      "default_ratio": 0.33263570105861584
+    },
+    {
+      "app": "KalmanTracker",
+      "seed": 0,
+      "partial": true,
+      "n": 30,
+      "fastest_baseline": "Delta",
+      "latency_ms": {
+        "Full": 16699.475479732628,
+        "FieldPrune": 16700.497277732622,
+        "Delta": 3237.5180597326234,
+        "FieldDelta": 3237.5180597326234,
+        "Lazy": 5148.292296932622,
+        "SAF-noDefer": 415.8106825279625,
+        "SAF": 409.7585825389338
+      },
+      "eager_ratio": 0.12843501560646214,
+      "default_ratio": 0.12656565152034224
+    },
+    {
+      "app": "SensorAnomaly",
+      "seed": 0,
+      "partial": true,
+      "n": 30,
+      "fastest_baseline": "Lazy",
+      "latency_ms": {
+        "Full": 26038.350410401144,
+        "FieldPrune": 20809.196087201148,
+        "Delta": 989.1502524011412,
+        "FieldDelta": 989.1502524011412,
+        "Lazy": 399.6912004011412,
+        "SAF-noDefer": 303.6425216043395,
+        "SAF": 303.7020916068255
+      },
+      "eager_ratio": 0.7596927860798421,
+      "default_ratio": 0.7598418261448379
+    },
+    {
+      "app": "KeywordSpotter",
+      "seed": 0,
+      "partial": false,
+      "n": 30,
+      "fastest_baseline": "Delta",
+      "latency_ms": {
+        "Full": 10492.52171266581,
+        "FieldPrune": 8380.677352665809,
+        "Delta": 434.56335226581126,
+        "FieldDelta": 434.56335226581126,
+        "Lazy": 484.0695430658116,
+        "SAF-noDefer": 434.6371754693481,
+        "SAF": 434.6393154594497
+      },
+      "eager_ratio": 1.0001698790363982,
+      "default_ratio": 1.0001748034969868
+    },
+    {
+      "app": "ARMap",
+      "seed": 0,
+      "partial": true,
+      "n": 30,
+      "fastest_baseline": "Lazy",
+      "latency_ms": {
+        "Full": 17837.497305467205,
+        "FieldPrune": 14260.518596267206,
+        "Delta": 1431.2700474672072,
+        "FieldDelta": 1431.2274354672068,
+        "Lazy": 1127.6411694672067,
+        "SAF-noDefer": 286.86340467073177,
+        "SAF": 289.906024660451
+      },
+      "eager_ratio": 0.2543924543002189,
+      "default_ratio": 0.2570906707826455
+    },
+    {
+      "app": "Planner",
+      "seed": 0,
+      "partial": true,
+      "n": 30,
+      "fastest_baseline": "Lazy",
+      "latency_ms": {
+        "Full": 9128.903192266358,
+        "FieldPrune": 7292.763740266359,
+        "Delta": 765.5060598663579,
+        "FieldDelta": 765.4851022663584,
+        "Lazy": 441.40415866635806,
+        "SAF-noDefer": 82.56247467610093,
+        "SAF": 82.55875465941656
+      },
+      "eager_ratio": 0.18704507661539052,
+      "default_ratio": 0.1870366489270434
+    },
+    {
+      "app": "TileEnhancer",
+      "seed": 0,
+      "partial": true,
+      "n": 30,
+      "fastest_baseline": "Lazy",
+      "latency_ms": {
+        "Full": 63479.222094667544,
+        "FieldPrune": 60912.27564746752,
+        "Delta": 2289.872668667535,
+        "FieldDelta": 2289.872668667535,
+        "Lazy": 1108.2398882675343,
+        "SAF-noDefer": 380.0300534788595,
+        "SAF": 380.05893227369074
+      },
+      "eager_ratio": 0.34291317024596973,
+      "default_ratio": 0.3429392284984627
+    },
+    {
+      "app": "IntentAssistant",
+      "seed": 0,
+      "partial": true,
+      "n": 30,
+      "fastest_baseline": "FieldDelta",
+      "latency_ms": {
+        "Full": 42682.2047690661,
+        "FieldPrune": 34054.604490266094,
+        "Delta": 1253.5738682660954,
+        "FieldDelta": 1253.5474702660952,
+        "Lazy": 4052.8656998660954,
+        "SAF-noDefer": 344.9062922657188,
+        "SAF": 344.02956226628265
+      },
+      "eager_ratio": 0.2751441811712996,
+      "default_ratio": 0.27444478204982076
+    },
+    {
+      "app": "OnlineLearner",
+      "seed": 0,
+      "partial": true,
+      "n": 30,
+      "fastest_baseline": "Lazy",
+      "latency_ms": {
+        "Full": 17448.59588466789,
+        "FieldPrune": 14217.199909467885,
+        "Delta": 1081.4353298678895,
+        "FieldDelta": 1081.4110490678897,
+        "Lazy": 874.6608794678895,
+        "SAF-noDefer": 716.0966854570355,
+        "SAF": 481.3346570657308
+      },
+      "eager_ratio": 0.8187135177380765,
+      "default_ratio": 0.5503100325677726
+    },
+    {
+      "app": "HARClassifier",
+      "seed": 0,
+      "partial": false,
+      "n": 30,
+      "fastest_baseline": "Delta",
+      "latency_ms": {
+        "Full": 89.80750199609265,
+        "FieldPrune": 80.75371799609269,
+        "Delta": 55.92426679609267,
+        "FieldDelta": 55.92426679609267,
+        "Lazy": 103.92984119609264,
+        "SAF-noDefer": 55.95244359726363,
+        "SAF": 55.9567735953098
+      },
+      "eager_ratio": 1.000503838544253,
+      "default_ratio": 1.0005812646473426
+    },
+    {
+      "app": "RoiDetector",
+      "seed": 1,
+      "partial": true,
+      "n": 30,
+      "fastest_baseline": "Lazy",
+      "latency_ms": {
+        "Full": 16061.656164798958,
+        "FieldPrune": 12822.255060798956,
+        "Delta": 2629.7778439989565,
+        "FieldDelta": 2629.760959998956,
+        "Lazy": 2145.291806398957,
+        "SAF-noDefer": 679.8764092091109,
+        "SAF": 679.8460391990477
+      },
+      "eager_ratio": 0.3169155856472214,
+      "default_ratio": 0.31690142906023744
+    },
+    {
+      "app": "KalmanTracker",
+      "seed": 1,
+      "partial": true,
+      "n": 30,
+      "fastest_baseline": "Delta",
+      "latency_ms": {
+        "Full": 16701.429947867236,
+        "FieldPrune": 16702.279136267236,
+        "Delta": 3239.4825834672365,
+        "FieldDelta": 3239.4825834672365,
+        "Lazy": 5182.261246267236,
+        "SAF-noDefer": 409.07876346754256,
+        "SAF": 416.5658634694328
+      },
+      "eager_ratio": 0.12627904392981895,
+      "default_ratio": 0.12859024635458297
+    },
+    {
+      "app": "SensorAnomaly",
+      "seed": 1,
+      "partial": true,
+      "n": 30,
+      "fastest_baseline": "Lazy",
+      "latency_ms": {
+        "Full": 26016.30165706802,
+        "FieldPrune": 20787.147333868023,
+        "Delta": 967.1014990680185,
+        "FieldDelta": 967.1014990680185,
+        "Lazy": 377.6424470680185,
+        "SAF-noDefer": 281.58796826488765,
+        "SAF": 281.58213826997167
+      },
+      "eager_ratio": 0.7456470278993025,
+      "default_ratio": 0.7456315900295364
+    },
+    {
+      "app": "KeywordSpotter",
+      "seed": 1,
+      "partial": false,
+      "n": 30,
+      "fastest_baseline": "Delta",
+      "latency_ms": {
+        "Full": 10490.658912665767,
+        "FieldPrune": 8378.814552665768,
+        "Delta": 432.7005522657699,
+        "FieldDelta": 432.7005522657699,
+        "Lazy": 482.20674306577024,
+        "SAF-noDefer": 432.7726254647125,
+        "SAF": 432.7714454615482
+      },
+      "eager_ratio": 1.0001665659971202,
+      "default_ratio": 1.000163838930658
+    },
+    {
+      "app": "ARMap",
+      "seed": 1,
+      "partial": true,
+      "n": 30,
+      "fastest_baseline": "Lazy",
+      "latency_ms": {
+        "Full": 17872.843175202073,
+        "FieldPrune": 14295.864472802075,
+        "Delta": 1466.6159240020747,
+        "FieldDelta": 1466.573312002074,
+        "Lazy": 1166.1589064020745,
+        "SAF-noDefer": 319.4496252062729,
+        "SAF": 324.36663519600387
+      },
+      "eager_ratio": 0.27393318650874443,
+      "default_ratio": 0.27814960158111335
+    },
+    {
+      "app": "Planner",
+      "seed": 1,
+      "partial": true,
+      "n": 30,
+      "fastest_baseline": "Lazy",
+      "latency_ms": {
+        "Full": 9127.103149865552,
+        "FieldPrune": 7290.963697865552,
+        "Delta": 763.2669262655514,
+        "FieldDelta": 763.2459686655516,
+        "Lazy": 434.66391146555156,
+        "SAF-noDefer": 81.11213626591949,
+        "SAF": 81.1122262666048
+      },
+      "eager_ratio": 0.1866088583071794,
+      "default_ratio": 0.18660906536528324
+    },
+    {
+      "app": "TileEnhancer",
+      "seed": 1,
+      "partial": true,
+      "n": 30,
+      "fastest_baseline": "Lazy",
+      "latency_ms": {
+        "Full": 63476.19359799646,
+        "FieldPrune": 60909.24715079644,
+        "Delta": 2286.8441719964553,
+        "FieldDelta": 2286.8441719964553,
+        "Lazy": 1105.2113915964546,
+        "SAF-noDefer": 377.0670867916195,
+        "SAF": 377.0687855919467
+      },
+      "eager_ratio": 0.3411719148559933,
+      "default_ratio": 0.3411734519378042
+    },
+    {
+      "app": "IntentAssistant",
+      "seed": 1,
+      "partial": true,
+      "n": 30,
+      "fastest_baseline": "FieldDelta",
+      "latency_ms": {
+        "Full": 42681.51862973445,
+        "FieldPrune": 34053.91835093445,
+        "Delta": 1252.8877289344487,
+        "FieldDelta": 1252.861330934448,
+        "Lazy": 4083.2149477344483,
+        "SAF-noDefer": 344.33552133198503,
+        "SAF": 343.9047713349541
+      },
+      "eager_ratio": 0.27483929213072766,
+      "default_ratio": 0.2744954791432922
+    },
+    {
+      "app": "OnlineLearner",
+      "seed": 1,
+      "partial": true,
+      "n": 30,
+      "fastest_baseline": "Lazy",
+      "latency_ms": {
+        "Full": 17288.46912800267,
+        "FieldPrune": 14057.073152802666,
+        "Delta": 921.3085732026702,
+        "FieldDelta": 921.2842924026705,
+        "Lazy": 710.0341228026703,
+        "SAF-noDefer": 554.449353597986,
+        "SAF": 323.287235208185
+      },
+      "eager_ratio": 0.7808770533582882,
+      "default_ratio": 0.4553122516592511
+    },
+    {
+      "app": "HARClassifier",
+      "seed": 1,
+      "partial": false,
+      "n": 30,
+      "fastest_baseline": "Delta",
+      "latency_ms": {
+        "Full": 94.06251533663348,
+        "FieldPrune": 85.00873133663352,
+        "Delta": 60.17928013663351,
+        "FieldDelta": 60.17928013663351,
+        "Lazy": 108.18485453663347,
+        "SAF-noDefer": 60.20897693191621,
+        "SAF": 60.209916936163445
+      },
+      "eager_ratio": 1.0004934720923095,
+      "default_ratio": 1.0005090921569746
+    },
+    {
+      "app": "RoiDetector",
+      "seed": 2,
+      "partial": true,
+      "n": 30,
+      "fastest_baseline": "Lazy",
+      "latency_ms": {
+        "Full": 16062.046815335165,
+        "FieldPrune": 12822.645711335163,
+        "Delta": 2630.168494535165,
+        "FieldDelta": 2630.1516105351657,
+        "Lazy": 2148.756136935165,
+        "SAF-noDefer": 686.7142797265142,
+        "SAF": 686.7009097411237
+      },
+      "eager_ratio": 0.3195868846736583,
+      "default_ratio": 0.3195806624760061
+    },
+    {
+      "app": "KalmanTracker",
+      "seed": 2,
+      "partial": true,
+      "n": 30,
+      "fastest_baseline": "Delta",
+      "latency_ms": {
+        "Full": 16701.938523202094,
+        "FieldPrune": 16703.0579400021,
+        "Delta": 3239.986391602097,
+        "FieldDelta": 3239.986391602097,
+        "Lazy": 5157.146548802095,
+        "SAF-noDefer": 409.0145783928569,
+        "SAF": 415.9299583982324
+      },
+      "eager_ratio": 0.12623959762701623,
+      "default_ratio": 0.12837398313656645
+    },
+    {
+      "app": "SensorAnomaly",
+      "seed": 2,
+      "partial": true,
+      "n": 30,
+      "fastest_baseline": "Lazy",
+      "latency_ms": {
+        "Full": 26019.287167065253,
+        "FieldPrune": 20790.13284386526,
+        "Delta": 970.0870090652522,
+        "FieldDelta": 970.0870090652522,
+        "Lazy": 380.6279570652522,
+        "SAF-noDefer": 284.57021827222275,
+        "SAF": 284.82980826107746
+      },
+      "eager_ratio": 0.7476335171655245,
+      "default_ratio": 0.7483155216899852
+    },
+    {
+      "app": "KeywordSpotter",
+      "seed": 2,
+      "partial": false,
+      "n": 30,
+      "fastest_baseline": "Delta",
+      "latency_ms": {
+        "Full": 10490.40752600286,
+        "FieldPrune": 8378.563166002861,
+        "Delta": 432.44916560286356,
+        "FieldDelta": 432.44916560286356,
+        "Lazy": 481.95535640286386,
+        "SAF-noDefer": 432.51962880118833,
+        "SAF": 432.5217888089045
+      },
+      "eager_ratio": 1.0001629398410945,
+      "default_ratio": 1.0001679346656611
+    },
+    {
+      "app": "ARMap",
+      "seed": 2,
+      "partial": true,
+      "n": 30,
+      "fastest_baseline": "Lazy",
+      "latency_ms": {
+        "Full": 17847.664741197073,
+        "FieldPrune": 14270.68597079707,
+        "Delta": 1441.4371807970701,
+        "FieldDelta": 1441.39456879707,
+        "Lazy": 1140.5869267970702,
+        "SAF-noDefer": 294.09162240534147,
+        "SAF": 297.4439623989217
+      },
+      "eager_ratio": 0.25784235773348063,
+      "default_ratio": 0.26078149364221326
+    },
+    {
+      "app": "Planner",
+      "seed": 2,
+      "partial": true,
+      "n": 30,
+      "fastest_baseline": "Lazy",
+      "latency_ms": {
+        "Full": 9128.368702132244,
+        "FieldPrune": 7292.229250132245,
+        "Delta": 764.4227057322449,
+        "FieldDelta": 764.4017481322451,
+        "Lazy": 428.5749005322448,
+        "SAF-noDefer": 81.09109614505856,
+        "SAF": 81.10075614003424
+      },
+      "eager_ratio": 0.18921102482752017,
+      "default_ratio": 0.18923356463319635
+    },
+    {
+      "app": "TileEnhancer",
+      "seed": 2,
+      "partial": true,
+      "n": 30,
+      "fastest_baseline": "Lazy",
+      "latency_ms": {
+        "Full": 63479.687821331754,
+        "FieldPrune": 60912.741374131736,
+        "Delta": 2290.338395331747,
+        "FieldDelta": 2290.338395331747,
+        "Lazy": 1108.7056149317466,
+        "SAF-noDefer": 380.4969201459315,
+        "SAF": 380.5862589180114
+      },
+      "eager_ratio": 0.3431902166107054,
+      "default_ratio": 0.34327079595555293
+    },
+    {
+      "app": "IntentAssistant",
+      "seed": 2,
+      "partial": true,
+      "n": 30,
+      "fastest_baseline": "FieldDelta",
+      "latency_ms": {
+        "Full": 42683.99869840169,
+        "FieldPrune": 34056.39841960168,
+        "Delta": 1255.3677976016786,
+        "FieldDelta": 1255.3413996016784,
+        "Lazy": 4061.6482008016783,
+        "SAF-noDefer": 347.2516759983817,
+        "SAF": 345.79580599831826
+      },
+      "eager_ratio": 0.27661931336651935,
+      "default_ratio": 0.2754595730755313
+    },
+    {
+      "app": "OnlineLearner",
+      "seed": 2,
+      "partial": true,
+      "n": 30,
+      "fastest_baseline": "Lazy",
+      "latency_ms": {
+        "Full": 17501.646521334875,
+        "FieldPrune": 14270.250546134866,
+        "Delta": 1134.485966534872,
+        "FieldDelta": 1134.461685734872,
+        "Lazy": 919.9949721348714,
+        "SAF-noDefer": 771.6434337307236,
+        "SAF": 538.0409553445237
+      },
+      "eager_ratio": 0.8387474465649585,
+      "default_ratio": 0.5848303215135906
+    },
+    {
+      "app": "HARClassifier",
+      "seed": 2,
+      "partial": false,
+      "n": 30,
+      "fastest_baseline": "Delta",
+      "latency_ms": {
+        "Full": 89.8026453302799,
+        "FieldPrune": 80.74886133027995,
+        "Delta": 55.91941013027992,
+        "FieldDelta": 55.91941013027992,
+        "Lazy": 103.92498453027989,
+        "SAF-noDefer": 55.94670693639167,
+        "SAF": 55.948616933473055
+      },
+      "eager_ratio": 1.000488145458762,
+      "default_ratio": 1.000522301703918
+    }
+  ],
+  "seed_stats": {
+    "0": {
+      "eager": {
+        "geometric_mean_ratio": 0.3232397123260813,
+        "reduction_pct": 67.67602876739187,
+        "lower": 8,
+        "loss_apps": []
+      },
+      "default": {
+        "geometric_mean_ratio": 0.3073707698973342,
+        "reduction_pct": 69.26292301026658,
+        "lower": 8,
+        "loss_apps": []
+      }
+    },
+    "1": {
+      "eager": {
+        "geometric_mean_ratio": 0.3206287628845098,
+        "reduction_pct": 67.93712371154902,
+        "lower": 8,
+        "loss_apps": []
+      },
+      "default": {
+        "geometric_mean_ratio": 0.3009268460836329,
+        "reduction_pct": 69.9073153916367,
+        "lower": 8,
+        "loss_apps": []
+      }
+    },
+    "2": {
+      "eager": {
+        "geometric_mean_ratio": 0.32255429409304237,
+        "reduction_pct": 67.74457059069576,
+        "lower": 8,
+        "loss_apps": []
+      },
+      "default": {
+        "geometric_mean_ratio": 0.30930912059997834,
+        "reduction_pct": 69.06908794000218,
+        "lower": 8,
+        "loss_apps": []
+      }
+    }
+  },
+  "pooled_reduction_pct": {
+    "eager": 67.78609752024009,
+    "default": 69.41521666922442
+  }
+}

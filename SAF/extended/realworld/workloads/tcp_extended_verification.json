@@ -1,0 +1,478 @@
+{
+  "verified_rows": 10560,
+  "source_sha256": {
+    "tcp_extended.py": "79e0a1ff4c5d982e6e8341cb3522e07cbe589b953497cc416319d84febef230c",
+    "policy_controls.py": "5d2f82816fb40e7d8b15b8ed40ea75e099487b41caf0922a29c3225e8f11ee19",
+    "tcp_mutable.py": "8d20b025cb6528ae21f99c5bb67d5d4a2d7ba157531f82c2cda99422d871b540",
+    "workloads.py": "67c1e10996bb6979de2a543a3a14164717a97f12d3d926091c7cff3df96c3538",
+    "export_traces.py": "888f81d06585383959ed15c0ee5d30af52051e46c2360372cb9732d20690d858",
+    "demand_traces.json": "436aa2b28fda61f9243f95a3fcdffc68f5bd6b36f50f880e1ac337cce1991273",
+    "runtime.py": "4fd895452462113d4e62b7bec835be87eb3a6f65835435c6c51b46e8b7586ba5",
+    "footprint.py": "23f798f9f1db39122b618258e7cd971b8ecec656e9779e4bdcf992aabaf84a65",
+    "direct_guard.py": "f1af0bbed95f281d3d7b0597fee532b2fd8271e8e84f6115e0483f4189b2398d",
+    "tcp_bench.py": "8d811ee2c889fd074b7e1a6c5b7f5f0115b1b8b8049fd9bfe2fa69e44e4ffa01",
+    "policy_worker.py": "85d2525ed53ceb3ace07c871a72e3ea43d6e45d8bd6cde55868088498a738e5b",
+    "policy_native.cpp": "22b6d6e5ff77aa0781a09735fadec2fb1779294e266b35558aa2cad7698d36ed",
+    "audit.c": "965d015262c8d2b37319892ce42a88b97fd796474405ccb6fcc7270e918746dc",
+    "policy_native": "5a7856557e8756c5b07d387b0dfab766a90ebd385779bd91ebd10d69d05dc59b"
+  },
+  "dataset_sha256": {
+    "optdigits": "0d7b054fea010270e9b3f06411c654c5e59547732ad626381980baffe0a23fb0",
+    "bikeshare": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401"
+  },
+  "summary": {
+    "optdigits": {
+      "SIEVE": {
+        "rows": 480,
+        "mean_ms": 0.8431541666666666,
+        "first_call_mean_ms": 1.14742,
+        "remaining_mean_ms": 0.8399513684210526,
+        "mean_ms_by_seed": [
+          0.8769614583333334,
+          0.8300479166666667,
+          0.819921875,
+          0.8012166666666666,
+          0.8876229166666666
+        ],
+        "cache_counts": {
+          "calls": 480,
+          "planned": 3750,
+          "observed": 3292,
+          "absent": 1073,
+          "stale": 870,
+          "clean": 1807,
+          "transmitted": 1943,
+          "payload_bytes": 5302507,
+          "max_resident": 16
+        }
+      },
+      "LRU": {
+        "rows": 480,
+        "mean_ms": 0.8430891666666667,
+        "first_call_mean_ms": 0.91714,
+        "remaining_mean_ms": 0.8423096842105263,
+        "mean_ms_by_seed": [
+          0.864490625,
+          0.8475916666666666,
+          0.8111083333333333,
+          0.8622260416666666,
+          0.8300291666666666
+        ],
+        "cache_counts": {
+          "calls": 480,
+          "planned": 3750,
+          "observed": 3292,
+          "absent": 1076,
+          "stale": 870,
+          "clean": 1804,
+          "transmitted": 1946,
+          "payload_bytes": 5315883,
+          "max_resident": 16
+        }
+      },
+      "PageDelta4K": {
+        "rows": 480,
+        "mean_ms": 0.83946375,
+        "first_call_mean_ms": 13.97492,
+        "remaining_mean_ms": 0.7011957894736841,
+        "mean_ms_by_seed": [
+          0.7375833333333334,
+          1.129465625,
+          0.7950052083333333,
+          0.8089270833333334,
+          0.7263375
+        ],
+        "cache_counts": {}
+      },
+      "FullRoundTrip": {
+        "rows": 480,
+        "mean_ms": 28.14742395833333,
+        "first_call_mean_ms": 28.07164,
+        "remaining_mean_ms": 28.148221684210526,
+        "mean_ms_by_seed": [
+          62.205108333333335,
+          21.238328125,
+          18.026615625,
+          19.33128333333333,
+          19.935784375
+        ],
+        "cache_counts": {}
+      },
+      "GuardedColdEager4K": {
+        "rows": 480,
+        "mean_ms": 0.7198554166666666,
+        "first_call_mean_ms": 0.8849,
+        "remaining_mean_ms": 0.7181181052631579,
+        "mean_ms_by_seed": [
+          0.7721635416666667,
+          0.71196875,
+          0.699234375,
+          0.6781447916666666,
+          0.737765625
+        ],
+        "cache_counts": {
+          "calls": 480,
+          "planned": 3750,
+          "observed": 3292,
+          "absent": 3750,
+          "stale": 0,
+          "clean": 0,
+          "transmitted": 3750,
+          "payload_bytes": 8601184,
+          "max_resident": 0
+        }
+      },
+      "S4FIFO": {
+        "rows": 480,
+        "mean_ms": 0.8578954166666666,
+        "first_call_mean_ms": 0.8668,
+        "remaining_mean_ms": 0.8578016842105263,
+        "mean_ms_by_seed": [
+          0.9113041666666666,
+          0.803059375,
+          0.85829375,
+          0.8493666666666666,
+          0.867453125
+        ],
+        "cache_counts": {
+          "calls": 480,
+          "planned": 3750,
+          "observed": 3292,
+          "absent": 1053,
+          "stale": 870,
+          "clean": 1827,
+          "transmitted": 1923,
+          "payload_bytes": 5220587,
+          "max_resident": 16
+        }
+      },
+      "FIFO": {
+        "rows": 480,
+        "mean_ms": 0.8591397916666667,
+        "first_call_mean_ms": 0.93986,
+        "remaining_mean_ms": 0.8582901052631579,
+        "mean_ms_by_seed": [
+          0.9174729166666666,
+          0.8380322916666666,
+          0.8500875,
+          0.81969375,
+          0.8704125
+        ],
+        "cache_counts": {
+          "calls": 480,
+          "planned": 3750,
+          "observed": 3292,
+          "absent": 1082,
+          "stale": 870,
+          "clean": 1798,
+          "transmitted": 1952,
+          "payload_bytes": 5340459,
+          "max_resident": 16
+        }
+      },
+      "StaticFieldDelta4K": {
+        "rows": 480,
+        "mean_ms": 0.725235625,
+        "first_call_mean_ms": 21.33024,
+        "remaining_mean_ms": 0.5083408421052631,
+        "mean_ms_by_seed": [
+          0.9852802083333334,
+          0.9529833333333334,
+          0.6295708333333334,
+          0.528840625,
+          0.529503125
+        ],
+        "cache_counts": {}
+      },
+      "FullInputEager": {
+        "rows": 480,
+        "mean_ms": 14.936573333333333,
+        "first_call_mean_ms": 23.33626,
+        "remaining_mean_ms": 14.848155578947368,
+        "mean_ms_by_seed": [
+          35.49444270833334,
+          10.434954166666666,
+          9.6037875,
+          9.656114583333334,
+          9.493567708333334
+        ],
+        "cache_counts": {}
+      },
+      "3L": {
+        "rows": 480,
+        "mean_ms": 0.8567195833333334,
+        "first_call_mean_ms": 1.05666,
+        "remaining_mean_ms": 0.854614947368421,
+        "mean_ms_by_seed": [
+          0.9119125,
+          0.8653677083333333,
+          0.8160072916666666,
+          0.8296677083333334,
+          0.8606427083333333
+        ],
+        "cache_counts": {
+          "calls": 480,
+          "planned": 3750,
+          "observed": 3292,
+          "absent": 1076,
+          "stale": 870,
+          "clean": 1804,
+          "transmitted": 1946,
+          "payload_bytes": 5315883,
+          "max_resident": 16
+        }
+      },
+      "GuardedPlanEager4K": {
+        "rows": 480,
+        "mean_ms": 0.7402975,
+        "first_call_mean_ms": 0.74836,
+        "remaining_mean_ms": 0.7402126315789475,
+        "mean_ms_by_seed": [
+          0.7928833333333334,
+          0.764146875,
+          0.7397364583333333,
+          0.7070583333333333,
+          0.6976625
+        ],
+        "cache_counts": {
+          "calls": 480,
+          "planned": 3750,
+          "observed": 3292,
+          "absent": 310,
+          "stale": 870,
+          "clean": 2570,
+          "transmitted": 1180,
+          "payload_bytes": 2180523,
+          "max_resident": 64
+        }
+      }
+    },
+    "bikeshare": {
+      "S4FIFO": {
+        "rows": 480,
+        "mean_ms": 0.7546022916666666,
+        "first_call_mean_ms": 17.84214,
+        "remaining_mean_ms": 0.5747334736842106,
+        "mean_ms_by_seed": [
+          1.4729333333333332,
+          0.567928125,
+          0.590140625,
+          0.5815572916666666,
+          0.5604520833333334
+        ],
+        "cache_counts": {
+          "calls": 480,
+          "planned": 2703,
+          "observed": 2703,
+          "absent": 29,
+          "stale": 473,
+          "clean": 2201,
+          "transmitted": 502,
+          "payload_bytes": 2017152,
+          "max_resident": 6
+        }
+      },
+      "3L": {
+        "rows": 480,
+        "mean_ms": 0.57909125,
+        "first_call_mean_ms": 0.87342,
+        "remaining_mean_ms": 0.575993052631579,
+        "mean_ms_by_seed": [
+          0.580346875,
+          0.5907802083333333,
+          0.5835135416666666,
+          0.5884614583333334,
+          0.5523541666666666
+        ],
+        "cache_counts": {
+          "calls": 480,
+          "planned": 2703,
+          "observed": 2703,
+          "absent": 29,
+          "stale": 473,
+          "clean": 2201,
+          "transmitted": 502,
+          "payload_bytes": 2017152,
+          "max_resident": 6
+        }
+      },
+      "PageDelta4K": {
+        "rows": 480,
+        "mean_ms": 0.48783333333333334,
+        "first_call_mean_ms": 0.89474,
+        "remaining_mean_ms": 0.48355010526315795,
+        "mean_ms_by_seed": [
+          0.4863979166666667,
+          0.4843072916666667,
+          0.495734375,
+          0.490321875,
+          0.48240520833333334
+        ],
+        "cache_counts": {}
+      },
+      "GuardedColdEager4K": {
+        "rows": 480,
+        "mean_ms": 0.496215,
+        "first_call_mean_ms": 0.59936,
+        "remaining_mean_ms": 0.49512926315789474,
+        "mean_ms_by_seed": [
+          0.497115625,
+          0.5072166666666666,
+          0.5026197916666667,
+          0.48285,
+          0.49127291666666667
+        ],
+        "cache_counts": {
+          "calls": 480,
+          "planned": 2703,
+          "observed": 2703,
+          "absent": 2703,
+          "stale": 0,
+          "clean": 0,
+          "transmitted": 2703,
+          "payload_bytes": 7323648,
+          "max_resident": 0
+        }
+      },
+      "SIEVE": {
+        "rows": 480,
+        "mean_ms": 0.57783875,
+        "first_call_mean_ms": 0.81018,
+        "remaining_mean_ms": 0.575393052631579,
+        "mean_ms_by_seed": [
+          0.572065625,
+          0.581209375,
+          0.59253125,
+          0.5740427083333334,
+          0.5693447916666666
+        ],
+        "cache_counts": {
+          "calls": 480,
+          "planned": 2703,
+          "observed": 2703,
+          "absent": 29,
+          "stale": 473,
+          "clean": 2201,
+          "transmitted": 502,
+          "payload_bytes": 2017152,
+          "max_resident": 6
+        }
+      },
+      "FIFO": {
+        "rows": 480,
+        "mean_ms": 0.5829816666666666,
+        "first_call_mean_ms": 0.74796,
+        "remaining_mean_ms": 0.581245052631579,
+        "mean_ms_by_seed": [
+          0.57831875,
+          0.5876145833333334,
+          0.588028125,
+          0.6065125,
+          0.554434375
+        ],
+        "cache_counts": {
+          "calls": 480,
+          "planned": 2703,
+          "observed": 2703,
+          "absent": 29,
+          "stale": 473,
+          "clean": 2201,
+          "transmitted": 502,
+          "payload_bytes": 2017152,
+          "max_resident": 6
+        }
+      },
+      "FullInputEager": {
+        "rows": 480,
+        "mean_ms": 0.5375295833333333,
+        "first_call_mean_ms": 0.57342,
+        "remaining_mean_ms": 0.5371517894736841,
+        "mean_ms_by_seed": [
+          0.5297364583333334,
+          0.5409447916666666,
+          0.5472927083333333,
+          0.5483385416666666,
+          0.5213354166666667
+        ],
+        "cache_counts": {}
+      },
+      "StaticFieldDelta4K": {
+        "rows": 480,
+        "mean_ms": 0.3883420833333333,
+        "first_call_mean_ms": 0.92914,
+        "remaining_mean_ms": 0.3826494736842105,
+        "mean_ms_by_seed": [
+          0.3937833333333333,
+          0.3791895833333333,
+          0.39958125,
+          0.3976510416666667,
+          0.37150520833333334
+        ],
+        "cache_counts": {}
+      },
+      "LRU": {
+        "rows": 480,
+        "mean_ms": 0.582581875,
+        "first_call_mean_ms": 0.75474,
+        "remaining_mean_ms": 0.5807696842105263,
+        "mean_ms_by_seed": [
+          0.5942979166666666,
+          0.5819979166666667,
+          0.5851083333333333,
+          0.5763625,
+          0.5751427083333334
+        ],
+        "cache_counts": {
+          "calls": 480,
+          "planned": 2703,
+          "observed": 2703,
+          "absent": 29,
+          "stale": 473,
+          "clean": 2201,
+          "transmitted": 502,
+          "payload_bytes": 2017152,
+          "max_resident": 6
+        }
+      },
+      "GuardedPlanEager4K": {
+        "rows": 480,
+        "mean_ms": 0.4993127083333333,
+        "first_call_mean_ms": 0.53112,
+        "remaining_mean_ms": 0.49897789473684206,
+        "mean_ms_by_seed": [
+          0.50301875,
+          0.4967229166666667,
+          0.5237552083333333,
+          0.5075729166666667,
+          0.46549375
+        ],
+        "cache_counts": {
+          "calls": 480,
+          "planned": 2703,
+          "observed": 2703,
+          "absent": 29,
+          "stale": 473,
+          "clean": 2201,
+          "transmitted": 502,
+          "payload_bytes": 2017152,
+          "max_resident": 6
+        }
+      },
+      "FullRoundTrip": {
+        "rows": 480,
+        "mean_ms": 0.7477372916666666,
+        "first_call_mean_ms": 0.88534,
+        "remaining_mean_ms": 0.7462888421052631,
+        "mean_ms_by_seed": [
+          0.7371416666666666,
+          0.7584145833333333,
+          0.7683010416666666,
+          0.735765625,
+          0.7390635416666667
+        ],
+        "cache_counts": {}
+      }
+    }
+  },
+  "input_sha256": "45b243a376e3f034e80b2bfe447e2510af0c962021786534cca02dd36ef0b4a6"
+}

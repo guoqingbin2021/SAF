@@ -1,0 +1,182 @@
+[
+ {
+  "mutant": "drop10",
+  "subject": "RoiDetector",
+  "detected": false
+ },
+ {
+  "mutant": "drop10",
+  "subject": "KalmanTracker",
+  "detected": true
+ },
+ {
+  "mutant": "drop10",
+  "subject": "SensorAnomaly",
+  "detected": true
+ },
+ {
+  "mutant": "drop10",
+  "subject": "KeywordSpotter",
+  "detected": true
+ },
+ {
+  "mutant": "drop10",
+  "subject": "ARMap",
+  "detected": true
+ },
+ {
+  "mutant": "drop10",
+  "subject": "TileEnhancer",
+  "detected": true
+ },
+ {
+  "mutant": "drop10",
+  "subject": "IntentAssistant",
+  "detected": true
+ },
+ {
+  "mutant": "drop10",
+  "subject": "HARClassifier",
+  "detected": true
+ },
+ {
+  "mutant": "drop10",
+  "subject": "Robust_opaque_index",
+  "detected": true
+ },
+ {
+  "mutant": "drop10",
+  "subject": "Robust_index_of_index",
+  "detected": true
+ },
+ {
+  "mutant": "drop10",
+  "subject": "Robust_data_branch",
+  "detected": false
+ },
+ {
+  "mutant": "drop10",
+  "subject": "Robust_dict_membership",
+  "detected": true
+ },
+ {
+  "mutant": "drop10",
+  "subject": "Robust_nested_write",
+  "detected": true
+ },
+ {
+  "mutant": "drop10",
+  "subject": "Robust_write_then_read",
+  "detected": true
+ },
+ {
+  "mutant": "drop10",
+  "subject": "Robust_meta_len",
+  "detected": true
+ },
+ {
+  "mutant": "drop10",
+  "subject": "Robust_tuple_unpack",
+  "detected": true
+ },
+ {
+  "mutant": "drop10",
+  "subject": "Robust_early_break",
+  "detected": true
+ },
+ {
+  "mutant": "drop10",
+  "subject": "Robust_rebind_dict",
+  "detected": true
+ },
+ {
+  "mutant": "lost_write",
+  "subject": "KalmanTracker",
+  "detected": true
+ },
+ {
+  "mutant": "lost_write",
+  "subject": "TileEnhancer",
+  "detected": true
+ },
+ {
+  "mutant": "lost_write",
+  "subject": "OnlineLearner",
+  "detected": true
+ },
+ {
+  "mutant": "lost_write",
+  "subject": "Robust_alias_inplace",
+  "detected": true
+ },
+ {
+  "mutant": "lost_write",
+  "subject": "Robust_nested_write",
+  "detected": true
+ },
+ {
+  "mutant": "lost_write",
+  "subject": "Robust_helper_mutation",
+  "detected": true
+ },
+ {
+  "mutant": "lost_write",
+  "subject": "Robust_write_then_read",
+  "detected": true
+ },
+ {
+  "mutant": "lost_write",
+  "subject": "Robust_rebind_dict",
+  "detected": true
+ },
+ {
+  "mutant": "off_by_one",
+  "subject": "RoiDetector",
+  "detected": false
+ },
+ {
+  "mutant": "off_by_one",
+  "subject": "SensorAnomaly",
+  "detected": true
+ },
+ {
+  "mutant": "off_by_one",
+  "subject": "TileEnhancer",
+  "detected": true
+ },
+ {
+  "mutant": "off_by_one",
+  "subject": "Robust_alias_inplace",
+  "detected": true
+ },
+ {
+  "mutant": "off_by_one",
+  "subject": "Robust_write_then_read",
+  "detected": true
+ },
+ {
+  "mutant": "off_by_one",
+  "subject": "Robust_tuple_unpack",
+  "detected": true
+ },
+ {
+  "mutant": "no_widen",
+  "subject": "ARMap",
+  "detected": true
+ },
+ {
+  "mutant": "no_widen",
+  "subject": "Robust_opaque_index",
+  "detected": true
+ },
+ {
+  "mutant": "no_widen",
+  "subject": "Robust_index_of_index",
+  "detected": true
+ },
+ {
+  "mutant": "no_widen",
+  "subject": "Robust_while_scan",
+  "detected": true
+ }
+]

@@ -1,0 +1,153 @@
+{
+  "n_workloads": 10,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "n_calls": 15000,
+  "correct_both": 15000,
+  "return_ok": 15000,
+  "logical_state_ok": 15000,
+  "final_states_ok": 500,
+  "n_final_states": 500,
+  "number_of_faults": 0,
+  "targets": {
+    "SAF": {
+      "lte_vs_best": [
+        {
+          "cohort": "all_10",
+          "network": "LTE",
+          "metric": "mean_latency_ms",
+          "target": "SAF",
+          "reference": "best_per_seed",
+          "seed_0_pct": 62.36009183270048,
+          "seed_1_pct": 62.44851459831755,
+          "seed_2_pct": 62.34761670665646,
+          "seed_3_pct": 62.37066190337322,
+          "seed_4_pct": 62.30294460029384,
+          "geomean_reduction_pct": 62.36599564780043,
+          "seed_min_pct": 62.30294460029384,
+          "seed_max_pct": 62.44851459831755,
+          "bootstrap_p025_pct": 62.32793007466729,
+          "bootstrap_p975_pct": 62.41279067946826,
+          "improved_seeds": 5,
+          "slower_seeds": 0,
+          "tied_seeds": 0,
+          "sign_test_p_two_sided": 0.0625
+        },
+        {
+          "cohort": "partial_8",
+          "network": "LTE",
+          "metric": "mean_latency_ms",
+          "target": "SAF",
+          "reference": "best_per_seed",
+          "seed_0_pct": 70.52095005280012,
+          "seed_1_pct": 70.60753068916831,
+          "seed_2_pct": 70.50871181773766,
+          "seed_3_pct": 70.53122400265859,
+          "seed_4_pct": 70.4648687837446,
+          "geomean_reduction_pct": 70.52669351000226,
+          "seed_min_pct": 70.4648687837446,
+          "seed_max_pct": 70.60753068916831,
+          "bootstrap_p025_pct": 70.48937150412004,
+          "bootstrap_p975_pct": 70.57253768884671,
+          "improved_seeds": 5,
+          "slower_seeds": 0,
+          "tied_seeds": 0,
+          "sign_test_p_two_sided": 0.0625
+        }
+      ],
+      "beats_best_mean_latency_by_over_half_percent_of_40": [
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "faster_than_local_latency_of_40": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "more_efficient_than_local_of_40": [
+        13,
+        14,
+        14,
+        13,
+        13
+      ]
+    },
+    "SAF-noDefer": {
+      "lte_vs_best": [
+        {
+          "cohort": "all_10",
+          "network": "LTE",
+          "metric": "mean_latency_ms",
+          "target": "SAF-noDefer",
+          "reference": "best_per_seed",
+          "seed_0_pct": 59.97654042729279,
+          "seed_1_pct": 60.05619694006774,
+          "seed_2_pct": 59.95766191785552,
+          "seed_3_pct": 60.02696552090936,
+          "seed_4_pct": 59.93676890993629,
+          "geomean_reduction_pct": 59.99085125680672,
+          "seed_min_pct": 59.93676890993629,
+          "seed_max_pct": 60.05619694006774,
+          "bootstrap_p025_pct": 59.95308322467305,
+          "bootstrap_p975_pct": 60.030661898601664,
+          "improved_seeds": 5,
+          "slower_seeds": 0,
+          "tied_seeds": 0,
+          "sign_test_p_two_sided": 0.0625
+        },
+        {
+          "cohort": "partial_8",
+          "network": "LTE",
+          "metric": "mean_latency_ms",
+          "target": "SAF-noDefer",
+          "reference": "best_per_seed",
+          "seed_0_pct": 68.1691890555114,
+          "seed_1_pct": 68.24862973614371,
+          "seed_2_pct": 68.15049140769732,
+          "seed_3_pct": 68.2191069801758,
+          "seed_4_pct": 68.12952080952375,
+          "geomean_reduction_pct": 68.18341814946774,
+          "seed_min_pct": 68.12952080952375,
+          "seed_max_pct": 68.24862973614371,
+          "bootstrap_p025_pct": 68.14584621768883,
+          "bootstrap_p975_pct": 68.22312029140527,
+          "improved_seeds": 5,
+          "slower_seeds": 0,
+          "tied_seeds": 0,
+          "sign_test_p_two_sided": 0.0625
+        }
+      ],
+      "beats_best_mean_latency_by_over_half_percent_of_40": [
+        32,
+        31,
+        31,
+        31,
+        31
+      ],
+      "faster_than_local_latency_of_40": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "more_efficient_than_local_of_40": [
+        13,
+        14,
+        14,
+        13,
+        13
+      ]
+    }
+  }
+}

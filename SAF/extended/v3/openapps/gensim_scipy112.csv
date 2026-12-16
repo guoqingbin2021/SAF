@@ -1,0 +1,33 @@
+project,release,module,path,class_name,method,line,source_lines,example,compile,root_read,reason,fields,plan_lines
+gensim,4.3.2,gensim.corpora.dictionary,corpora/dictionary.py,Dictionary,__getitem__,84,24,self.id2token[tokenid],compiled,False,,"id2token,token2id",5
+gensim,4.3.2,gensim.corpora.hashdictionary,corpora/hashdictionary.py,HashDictionary,restricted_hash,119,20,self.token2id[token],compiled,True,,"debug,id2token,id_range,myhash,token2id",6
+gensim,4.3.2,gensim.corpora.indexedcorpus,corpora/indexedcorpus.py,IndexedCorpus,__getitem__,157,32,self.index[docno],compiled,True,,"docbyoffset,index",7
+gensim,4.3.2,gensim.corpora.sharded_corpus,corpora/sharded_corpus.py,ShardedCorpus,load_shard,349,17,self.offsets[n],compiled,True,,"_shard_name,current_offset,current_shard,current_shard_n,offsets",7
+gensim,4.3.2,gensim.corpora.sharded_corpus,corpora/sharded_corpus.py,ShardedCorpus,get_by_offset,553,5,self.current_shard[offset - self.current_offset],compiled,True,,"_ensure_shard,current_offset,current_shard",4
+gensim,4.3.2,gensim.interfaces,interfaces.py,TransformedCorpus,__getitem__,180,27,self.obj[self.corpus[docno]],compiled,False,,"corpus,obj",5
+gensim,4.3.2,gensim.models.atmodel,models/atmodel.py,AuthorTopicModel,get_author_topics,1124,58,self.author2id[author_name],compiled,False,,"author2id,minimum_probability,state",6
+gensim,4.3.2,gensim.models.doc2vec,models/doc2vec.py,Doc2Vec,__getitem__,659,19,self.wv[tag],compiled,False,,"dv,wv",7
+gensim,4.3.2,gensim.models.ensemblelda,models/ensemblelda.py,EnsembleLda,__getitem__,1199,4,self.classic_model_representation[i],compiled,True,,"_ensure_gensim_representation,classic_model_representation",3
+gensim,4.3.2,gensim.models.hdpmodel,models/hdpmodel.py,HdpModel,doc_e_step,579,105,"self.m_Elogbeta[:, doc_word_ids]",compiled,False,,"m_Elogbeta,m_K,m_alpha",17
+gensim,4.3.2,gensim.models.hdpmodel,models/hdpmodel.py,HdpModel,update_lambda,685,41,"self.m_lambda[:, word_list]",compiled,True,,"m_D,m_T,m_gamma,m_kappa,m_lambda,m_lambda_sum,m_r,m_rhot,m_scale,m_status_up_to_date,m_tau,m_timestamp,m_updatect,m_var_sticks,m_varphi_ss,optimal_ordering",28
+gensim,4.3.2,gensim.models.hdpmodel,models/hdpmodel.py,HdpTopicFormatter,show_topic,1097,52,"self.data[topic_id, :]",fallback,,lambda,data,
+gensim,4.3.2,gensim.models.keyedvectors,models/keyedvectors.py,KeyedVectors,set_vecattr,334,22,self.expandos[attr],compiled,True,,"allocate_vecattrs,expandos,get_index",4
+gensim,4.3.2,gensim.models.keyedvectors,models/keyedvectors.py,KeyedVectors,get_vecattr,357,20,self.expandos[attr],compiled,True,,"expandos,get_index",3
+gensim,4.3.2,gensim.models.keyedvectors,models/keyedvectors.py,KeyedVectors,add_vector,526,39,self.key_to_index[key],compiled,True,,"add_vectors,allocate_vecattrs,index_to_key,key_to_index,next_index,vectors",12
+gensim,4.3.2,gensim.models.keyedvectors,models/keyedvectors.py,KeyedVectors,most_similar,776,83,self.norms[clip_start:clip_end],compiled,True,,"fill_norms,get_index,get_mean_vector,has_index_for,index_to_key,norms,vectors",21
+gensim,4.3.2,gensim.models.keyedvectors,models/keyedvectors.py,KeyedVectors,evaluate_word_analogies,1285,120,self.index_to_key[:restrict_vocab],compiled,True,,"_log_evaluate_word_analogies,get_index,index_to_key,key_to_index,most_similar",31
+gensim,4.3.2,gensim.models.keyedvectors,models/keyedvectors.py,KeyedVectors,evaluate_word_pairs,1421,104,self.index_to_key[:restrict_vocab],compiled,True,,"get_index,index_to_key,key_to_index,log_evaluate_word_pairs,similarity",24
+gensim,4.3.2,gensim.models.lda_dispatcher,models/lda_dispatcher.py,Dispatcher,jobdone,255,18,self.workers[workerid],unresolved,,ModuleNotFoundError: No module named 'Pyro4',,
+gensim,4.3.2,gensim.models.ldaseqmodel,models/ldaseqmodel.py,LdaSeqModel,print_topic,537,27,self.topic_chains[topic],compiled,False,,"id2word,topic_chains",4
+gensim,4.3.2,gensim.models.ldaseqmodel,models/ldaseqmodel.py,sslm,compute_post_variance,747,62,self.variance[word],compiled,False,,"fwd_variance,num_time_slices,obs_variance,variance",23
+gensim,4.3.2,gensim.models.ldaseqmodel,models/ldaseqmodel.py,sslm,compute_post_mean,810,55,self.obs[word],compiled,False,,"fwd_mean,fwd_variance,mean,num_time_slices,obs,obs_variance",26
+gensim,4.3.2,gensim.models.ldaseqmodel,models/ldaseqmodel.py,sslm,compute_mean_deriv,1124,49,self.variance[word],compiled,False,,"chain_variance,num_time_slices,obs_variance,variance",16
+gensim,4.3.2,gensim.models.ldaseqmodel,models/ldaseqmodel.py,sslm,compute_obs_deriv,1174,71,self.mean[word],compiled,False,,"chain_variance,mean,num_time_slices,temp_vect,variance,zeta",22
+gensim,4.3.2,gensim.models.lsi_dispatcher,models/lsi_dispatcher.py,Dispatcher,jobdone,236,19,self.workers[workerid],unresolved,,ModuleNotFoundError: No module named 'Pyro4',,
+gensim,4.3.2,gensim.models.nmf,models/nmf.py,Nmf,get_topic_terms,341,28,"self._W[:, topicid]",compiled,False,,"_W,normalize",9
+gensim,4.3.2,gensim.models.nmf,models/nmf.py,Nmf,get_term_topics,425,45,self._W[word_id],compiled,False,,"_W,id2word,minimum_probability,normalize,num_topics",16
+gensim,4.3.2,gensim.models.poincare,models/poincare.py,PoincareKeyedVectors,most_similar,1110,62,self.index_to_key[:restrict_vocab],compiled,True,,"distances,get_index,index_to_key",10
+gensim,4.3.2,gensim.topic_coherence.text_analysis,topic_coherence/text_analysis.py,BaseAnalyzer,get_occurrences,134,3,self.id2contiguous[word_id],compiled,True,,"_get_occurrences,id2contiguous",3
+gensim,4.3.2,gensim.topic_coherence.text_analysis,topic_coherence/text_analysis.py,BaseAnalyzer,get_co_occurrences,141,3,self.id2contiguous[word_id1],compiled,True,,"_get_co_occurrences,id2contiguous",4
+gensim,4.3.2,gensim.topic_coherence.text_analysis,topic_coherence/text_analysis.py,UsesDictionary,get_occurrences,194,7,self.token2id[word],compiled,True,,"_get_occurrences,id2contiguous,token2id",4
+gensim,4.3.2,gensim.topic_coherence.text_analysis,topic_coherence/text_analysis.py,WordVectorsAccumulator,get_occurrences,619,7,self.token2id[word],compiled,False,,"dictionary,model,token2id",5

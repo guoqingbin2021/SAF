@@ -1,0 +1,137 @@
+[
+ {
+  "method": "alias_chain",
+  "ok": 60,
+  "n": 60,
+  "faults": 0,
+  "fallback": false,
+  "ship_ratio": 0.0005832309848278608,
+  "plan": "def __plan__(_R, k):\n    a = _R.pa(_ROOT, 'x')\n    b = _R.ps(a, slice(k, k + 64, None))\n    c = _R.ps(b, slice(None, None, 2))\n    _R.rec(c, 'r')"
+ },
+ {
+  "method": "alias_inplace",
+  "ok": 60,
+  "n": 60,
+  "faults": 0,
+  "fallback": false,
+  "ship_ratio": 0.004142945990140009,
+  "plan": "def __plan__(_R, lo, hi):\n    w = _R.ps(_R.pa(_ROOT, 'x'), slice(lo, hi, None))\n    _R.rec(w, 'rw')\n    _R.rec(w, 'r')"
+ },
+ {
+  "method": "opaque_index",
+  "ok": 60,
+  "n": 60,
+  "faults": 0,
+  "fallback": false,
+  "ship_ratio": 0.001587390273507982,
+  "plan": "def __plan__(_R, q):\n    _R.rec(_R.pa(_ROOT, 'y'), 'r')\n    _R.rec(_R.ps(_R.pa(_ROOT, 'z'), _ALL), 'r')"
+ },
+ {
+  "method": "index_of_index",
+  "ok": 60,
+  "n": 60,
+  "faults": 0,
+  "fallback": false,
+  "ship_ratio": 0.0032461512734349774,
+  "plan": "def __plan__(_R, ids):\n    _R.rec(_R.ps(_R.pa(_ROOT, 'score'), ids), 'r')\n    _R.rec(_R.ps(_R.pa(_ROOT, 'feat'), _ALL), 'r')"
+ },
+ {
+  "method": "data_branch",
+  "ok": 60,
+  "n": 60,
+  "faults": 0,
+  "fallback": false,
+  "ship_ratio": 0.0004203983800946789,
+  "plan": "def __plan__(_R, k, q):\n    _R.rec(_R.ps(_R.pa(_ROOT, 'a'), k), 'r')\n    _R.rec(_R.ps(_R.pa(_ROOT, 'b'), k), 'r')\n    _R.rec(_R.ps(_R.pa(_ROOT, 'c'), k), 'r')"
+ },
+ {
+  "method": "while_scan",
+  "ok": 60,
+  "n": 60,
+  "faults": 0,
+  "fallback": false,
+  "ship_ratio": 0.00042146205121773985,
+  "plan": "def __plan__(_R):\n    _R.rec(_R.ps(_R.pa(_ROOT, 'd'), _ALL), 'r')"
+ },
+ {
+  "method": "dict_membership",
+  "ok": 60,
+  "n": 60,
+  "faults": 0,
+  "fallback": false,
+  "ship_ratio": 0.0003756882545561969,
+  "plan": "def __plan__(_R, keys):\n    for k in keys:\n        _R.key(_R.pa(_ROOT, 'm'), k)\n        _R.rec(_R.ps(_R.pa(_ROOT, 'm'), k), 'r')"
+ },
+ {
+  "method": "nested_write",
+  "ok": 60,
+  "n": 60,
+  "faults": 0,
+  "fallback": false,
+  "ship_ratio": 0.0004504871124483135,
+  "plan": "def __plan__(_R, keys):\n    for k in keys:\n        o = _R.ps(_R.pa(_ROOT, 'objs'), k)\n        _R.rec(_R.pa(o, 'count'), 'rw')\n        _R.rec(_R.pa(o, 'vec'), 'r')"
+ },
+ {
+  "method": "helper_mutation",
+  "ok": 60,
+  "n": 60,
+  "faults": 0,
+  "fallback": false,
+  "ship_ratio": 4.210345232892429e-05,
+  "plan": "def __plan__(_R, j):\n    _R.rec(_R.pa(_ROOT, 'cnt'), 'rw')\n    _R.rec(_R.pa(_ROOT, 'cnt'), 'r')"
+ },
+ {
+  "method": "neg_step_slice",
+  "ok": 60,
+  "n": 60,
+  "faults": 0,
+  "fallback": false,
+  "ship_ratio": 0.0011393461486384224,
+  "plan": "def __plan__(_R):\n    _R.rec(_R.ps(_R.pa(_ROOT, 'x'), slice(-10, None, -37)), 'r')"
+ },
+ {
+  "method": "write_then_read",
+  "ok": 60,
+  "n": 60,
+  "faults": 0,
+  "fallback": false,
+  "ship_ratio": 0.00040650387054946266,
+  "plan": "def __plan__(_R, a, v):\n    _R.rec(_R.ps(_R.pa(_ROOT, 'buf'), slice(a, a + 20, None)), 'w')\n    _R.rec(_R.ps(_R.pa(_ROOT, 'buf'), slice(a - 5, a + 25, None)), 'r')"
+ },
+ {
+  "method": "meta_len",
+  "ok": 60,
+  "n": 60,
+  "faults": 0,
+  "fallback": false,
+  "ship_ratio": 0.00014927698743728892,
+  "plan": "def __plan__(_R):\n    n = _R.length(_R.pa(_ROOT, 'x'))\n    r, c = _R.meta(_R.pa(_ROOT, 'big'), 'shape')\n    _R.rec(_R.ps(_R.pa(_ROOT, 'x'), n // 2), 'r')\n    _R.rec(_R.ps(_R.pa(_ROOT, 'big'), (r // 2, c // 3)), 'r')"
+ },
+ {
+  "method": "tuple_unpack",
+  "ok": 60,
+  "n": 60,
+  "faults": 0,
+  "fallback": false,
+  "ship_ratio": 0.003991299513556495,
+  "plan": "def __plan__(_R):\n    lo, hi = _R.rd(_R.pa(_ROOT, 'bounds'))\n    _R.rec(_R.ps(_R.pa(_ROOT, 'x'), slice(lo, hi, None)), 'r')"
+ },
+ {
+  "method": "early_break",
+  "ok": 60,
+  "n": 60,
+  "faults": 0,
+  "fallback": false,
+  "ship_ratio": 0.0004516571367329783,
+  "plan": "def __plan__(_R, ids):\n    for i in range(len(ids)):\n        if _R.rd(_R.ps(_R.pa(_ROOT, 'flag'), ids[i])):\n            break\n        _R.rec(_R.ps(_R.pa(_ROOT, 'v'), ids[i]), 'r')"
+ },
+ {
+  "method": "rebind_dict",
+  "ok": 60,
+  "n": 60,
+  "faults": 0,
+  "fallback": false,
+  "ship_ratio": 3.102758231572403e-05,
+  "plan": "def __plan__(_R, k, v):\n    _R.rec(_R.pa(_ROOT, 'table'), 'r')\n    _R.rec(_R.pa(_ROOT, 'table'), 'w')\n    _R.length(_R.pa(_ROOT, 'table'))"
+ }
+]

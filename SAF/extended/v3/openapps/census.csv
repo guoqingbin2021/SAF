@@ -1,0 +1,604 @@
+project,release,module,path,class_name,method,line,source_lines,example,compile,root_read,reason,fields,plan_lines
+sklearn,1.4.2,sklearn.base,base.py,BiclusterMixin,get_indices,943,20,self.rows_[i],compiled,False,,"columns_,rows_",5
+sklearn,1.4.2,sklearn.calibration,calibration.py,CalibratedClassifierCV,predict,492,18,"self.classes_[np.argmax(self.predict_proba(X), axis=1)]",compiled,True,,"classes_,predict_proba",4
+sklearn,1.4.2,sklearn.ensemble._base,ensemble/_base.py,BaseEnsemble,__getitem__,156,3,self.estimators_[index],compiled,False,,estimators_,2
+sklearn,1.4.2,sklearn.externals._arff,externals/_arff.py,EncodedNominalConversor,__call__,432,5,self.values[value],compiled,False,,values,2
+sklearn,1.4.2,sklearn.multiclass,multiclass.py,OutputCodeClassifier,fit,1148,76,self.code_book_[classes_index[y[i]]],compiled,True,,"_validate_data,classes_,code_book_,code_size,estimator,estimators_,feature_names_in_,n_features_in_,n_jobs,random_state",26
+sklearn,1.4.2,sklearn.neighbors._nearest_centroid,neighbors/_nearest_centroid.py,NearestCentroid,predict,235,27,"self.classes_[pairwise_distances_argmin(X, self.centroids_, metric=self.metric)]",compiled,True,,"_validate_data,centroids_,classes_,metric",6
+sklearn,1.4.2,sklearn.pipeline,pipeline.py,Pipeline,__getitem__,300,21,self.steps[ind],compiled,True,,"__class__,memory,named_steps,steps,verbose",8
+sklearn,1.4.2,sklearn.pipeline,pipeline.py,FeatureUnion,__getitem__,1724,5,self.named_transformers[name],compiled,False,,named_transformers,2
+sklearn,1.4.2,sklearn.preprocessing._label,preprocessing/_label.py,LabelEncoder,inverse_transform,139,24,self.classes_[y],compiled,True,,classes_,6
+sklearn,1.4.2,sklearn.semi_supervised._label_propagation,semi_supervised/_label_propagation.py,BaseLabelPropagation,fit,234,102,"self.label_distributions_[y == label, classes == label]",compiled,True,,"X_,_build_graph,_validate_data,_variant,alpha,classes_,label_distributions_,max_iter,n_iter_,tol,transduction_",36
+sklearn,1.4.2,sklearn.utils._bunch,utils/_bunch.py,Bunch,__getitem__,33,7,self._deprecated_key_to_warnings[key],compiled,False,,"__dict__,_deprecated_key_to_warnings",3
+sklearn,1.4.2,sklearn.utils._mocking,utils/_mocking.py,ArraySlicingWrapper,__getitem__,19,2,self.array[aslice],compiled,False,,array,2
+sklearn,1.4.2,sklearn.utils._mocking,utils/_mocking.py,CheckingClassifier,predict,231,16,"self.classes_[np.zeros(_num_samples(X), dtype=int)]",compiled,True,,"_check_X_y,classes_,methods_to_check",4
+sklearn,1.4.2,sklearn.utils._set_output,utils/_set_output.py,ContainerAdaptersManager,register,191,2,self.adapters[adapter.container_lib],compiled,False,,adapters,2
+skimage,0.23.2,skimage.graph._rag,graph/_rag.py,RAG,merge_nodes,157,75,self.nodes[src],compiled,True,,"add_edge,add_node,neighbors,next_id,nodes,remove_node",16
+skimage,0.23.2,skimage.io.collection,io/collection.py,ImageCollection,__getitem__,282,72,self._frame_index[n],compiled,True,,"_cached,_check_imgnum,_files,_frame_index,_numframes,conserve_memory,data,files,load_func,load_func_kwargs",38
+skimage,0.23.2,skimage.util._map_array,util/_map_array.py,ArrayMap,__setitem__,194,6,self._array[indices],compiled,True,,"__array__,_array,in_values,out_values",9
+scipy,1.13.1,scipy._lib._disjoint_set,_lib/_disjoint_set.py,DisjointSet,__getitem__,116,22,self._indices[x],compiled,False,,"_indices,_parents",9
+scipy,1.13.1,scipy._lib._disjoint_set,_lib/_disjoint_set.py,DisjointSet,add,139,11,self._sizes[x],compiled,False,,"_indices,_nbrs,_parents,_sizes,n_subsets",8
+scipy,1.13.1,scipy._lib._disjoint_set,_lib/_disjoint_set.py,DisjointSet,connected,182,14,self._indices[self[x]],compiled,False,,_indices,3
+scipy,1.13.1,scipy._lib._disjoint_set,_lib/_disjoint_set.py,DisjointSet,subset,197,22,self._nbrs[x],compiled,False,,"_indices,_nbrs",7
+scipy,1.13.1,scipy._lib._disjoint_set,_lib/_disjoint_set.py,DisjointSet,subset_size,220,18,self._sizes[self[x]],compiled,False,,_sizes,2
+scipy,1.13.1,scipy._lib._docscrape,_lib/_docscrape.py,Reader,__getitem__,44,2,self._str[n],compiled,False,,_str,2
+scipy,1.13.1,scipy._lib._docscrape,_lib/_docscrape.py,NumpyDocString,__getitem__,153,2,self._parsed_data[key],compiled,False,,_parsed_data,2
+scipy,1.13.1,scipy._lib._docscrape,_lib/_docscrape.py,NumpyDocString,__setitem__,156,5,self._parsed_data[key],compiled,True,,"_error_location,_parsed_data",5
+scipy,1.13.1,scipy.interpolate._interpolate,interpolate/_interpolate.py,PPoly,derivative,1088,43,"self.c[:-nu, :]",compiled,True,,"antiderivative,axis,c,construct_fast,extrapolate,x",11
+scipy,1.13.1,scipy.interpolate._interpolate,interpolate/_interpolate.py,NdPPoly,integrate_1d,2366,60,self.x[axis],compiled,True,,"c,construct_fast,extrapolate,x",17
+scipy,1.13.1,scipy.io._netcdf,io/_netcdf.py,netcdf_file,createDimension,325,25,self.dimensions[name],compiled,False,,"_dims,dimensions",4
+scipy,1.13.1,scipy.io._netcdf,io/_netcdf.py,netcdf_file,createVariable,351,45,self.variables[name],compiled,False,,"dimensions,maskandscale,variables",5
+scipy,1.13.1,scipy.io._netcdf,io/_netcdf.py,netcdf_variable,__getitem__,969,17,self.data[index],compiled,True,,"_apply_missing_value,_attributes,_get_missing_value,data,maskandscale",8
+scipy,1.13.1,scipy.io._netcdf,io/_netcdf.py,netcdf_variable,__setitem__,987,33,self.data[index],compiled,True,,"__dict__,_attributes,_get_missing_value,_shape,_typecode,data,isrec,maskandscale",20
+scipy,1.13.1,scipy.io.arff._arffread,io/arff/_arffread.py,MetaData,__getitem__,701,4,self._attributes[key],compiled,False,,_attributes,4
+scipy,1.13.1,scipy.optimize._shgo,optimize/_shgo.py,SHGO,minimize,1311,74,self.LMC[x_min],compiled,True,,"HC,LMC,X_min_cache,callback,construct_lcb_delaunay,construct_lcb_simplicial,disp,func,min_solver_args,minimizer_kwargs,res,sampling_method",32
+scipy,1.13.1,scipy.optimize._shgo,optimize/_shgo.py,SHGO,delaunay_triangulation,1489,27,"self.C[n_prc:, :]",compiled,True,,"C,Tri,qhull_incremental",14
+scipy,1.13.1,scipy.optimize._shgo,optimize/_shgo.py,LMapCache,__getitem__,1539,13,self.cache[v],compiled,False,,cache,6
+scipy,1.13.1,scipy.optimize._shgo,optimize/_shgo.py,LMapCache,add_res,1553,17,self.cache[v],compiled,False,,"cache,f_maps,lbound_maps,size,v_maps,xl_maps,xl_maps_set",12
+scipy,1.13.1,scipy.optimize._shgo_lib._complex,optimize/_shgo_lib/_complex.py,Complex,triangulate,358,114,self.bounds[symmetry[i]],fallback,,iteration over state container,"bounds,cp,origin,supremum,symmetry",
+scipy,1.13.1,scipy.optimize._shgo_lib._complex,optimize/_shgo_lib/_complex.py,Complex,split_edge,999,16,self.V[v1],compiled,False,,V,13
+scipy,1.13.1,scipy.optimize._shgo_lib._complex,optimize/_shgo_lib/_complex.py,Complex,vf_to_vv,1052,22,self.V[tuple(vertices[e[1]])],compiled,False,,"V,dim",11
+scipy,1.13.1,scipy.optimize._shgo_lib._complex,optimize/_shgo_lib/_complex.py,Complex,connect_vertex_non_symm,1075,76,self.V[v_x],compiled,True,,"V,V_non_symm,deg_simplex,dim,in_simplex",24
+scipy,1.13.1,scipy.optimize._shgo_lib._vertex,optimize/_shgo_lib/_vertex.py,VertexCacheIndex,__getitem__,234,11,self.cache[x],compiled,True,,"Vertex,cache,index",7
+scipy,1.13.1,scipy.optimize._shgo_lib._vertex,optimize/_shgo_lib/_vertex.py,VertexCacheField,__getitem__,304,14,self.cache[x],compiled,True,,"Vertex,cache,field,field_args,fpool,g_cons,g_cons_args,gpool,index",13
+scipy,1.13.1,scipy.sparse.linalg._expm_multiply,sparse/linalg/_expm_multiply.py,LazyOperatorNormInfo,d,444,8,self._d[p],compiled,False,,"_A,_d,_ell,_scale",7
+statsmodels,0.14.2,statsmodels.base._constraints,base/_constraints.py,LinearConstraints,__getitem__,51,2,self.tuple[idx],compiled,False,,tuple,2
+statsmodels,0.14.2,statsmodels.base.data,base/data.py,PandasData,attach_rows,573,15,self.row_labels[-len(result):],compiled,False,,"row_labels,ynames",10
+statsmodels,0.14.2,statsmodels.discrete.conditional_models,discrete/conditional_models.py,ConditionalLogit,loglike_grp,326,14,self._offset_grp[grp],compiled,True,,"_denom,_endofs,_offset_grp,_xy",8
+statsmodels,0.14.2,statsmodels.discrete.conditional_models,discrete/conditional_models.py,ConditionalLogit,score_grp,341,8,self._offset_grp[grp],compiled,True,,"_denom_grad,_offset_grp,_xy",6
+statsmodels,0.14.2,statsmodels.emplike.originregress,emplike/originregress.py,OriginResults,conf_int_el,208,52,self.params[param_num],fallback,,FunctionDef,,
+statsmodels,0.14.2,statsmodels.genmod.cov_struct,genmod/cov_struct.py,Nested,covariance_matrix,545,14,self.ilabels[index],compiled,False,,"dep_params,ilabels,scale,vcomp_coeff",7
+statsmodels,0.14.2,statsmodels.genmod.cov_struct,genmod/cov_struct.py,Stationary,covariance_matrix,695,17,self.time[index],compiled,True,,"covariance_matrix_grid,dep_params,grid,max_lag,time",11
+statsmodels,0.14.2,statsmodels.genmod.cov_struct,genmod/cov_struct.py,GlobalOddsRatio,get_eyy,1169,31,self.ibd[index],fallback,,iteration over state container,"dep_params,ibd",
+statsmodels,0.14.2,statsmodels.genmod.cov_struct,genmod/cov_struct.py,OrdinalIndependence,covariance_matrix,1261,12,self.ibd[index],fallback,,iteration over state container,ibd,
+statsmodels,0.14.2,statsmodels.genmod.cov_struct,genmod/cov_struct.py,NominalIndependence,covariance_matrix,1291,12,self.ibd[index],fallback,,iteration over state container,ibd,
+statsmodels,0.14.2,statsmodels.imputation.mice,imputation/mice.py,MICEData,set_imputer,297,76,self.regularized[endog_name],compiled,False,,"conditional_formula,data,fit_kwds,init_kwds,k_pmm,model_class,perturbation_method,predict_kwds,regularized",20
+statsmodels,0.14.2,statsmodels.imputation.mice,imputation/mice.py,MICEData,get_split_data,413,52,self.conditional_formula[vname],compiled,True,,"_process_kwds,conditional_formula,data,ix_miss,ix_obs,predict_kwds",19
+statsmodels,0.14.2,statsmodels.imputation.mice,imputation/mice.py,MICEData,get_fitting_data,479,44,self.ix_obs[vname],compiled,True,,"_process_kwds,conditional_formula,data,fit_kwds,init_kwds,ix_obs",13
+statsmodels,0.14.2,statsmodels.imputation.mice,imputation/mice.py,MICEData,plot_bivariate,627,110,self.ix_miss[col1_name],fallback,,ImportFrom,,
+statsmodels,0.14.2,statsmodels.imputation.mice,imputation/mice.py,MICEData,plot_fit_obs,738,95,self.ix_miss[col_name],fallback,,ImportFrom,,
+statsmodels,0.14.2,statsmodels.imputation.mice,imputation/mice.py,MICEData,plot_imputed_hist,834,70,self.ix_miss[col_name],fallback,,ImportFrom,,
+statsmodels,0.14.2,statsmodels.imputation.mice,imputation/mice.py,MICEData,perturb_params,971,8,self.perturbation_method[vname],compiled,True,,"_perturb_bootstrap,_perturb_gaussian,perturbation_method",5
+statsmodels,0.14.2,statsmodels.imputation.mice,imputation/mice.py,MICEData,impute_pmm,1014,62,self.models[vname],compiled,True,,"_get_predicted,_store_changes,get_split_data,k_pmm,models,params",15
+statsmodels,0.14.2,statsmodels.iolib.table,iolib/table.py,Row,add_format,529,10,self.special_fmts[output_format],compiled,False,,special_fmts,5
+statsmodels,0.14.2,statsmodels.multivariate.multivariate_ols,multivariate/multivariate_ols.py,MultivariateTestResults,__getitem__,533,2,self.results[item],compiled,False,,results,2
+statsmodels,0.14.2,statsmodels.regression.linear_model,regression/linear_model.py,OLSResults,conf_int_el,3162,80,self.params[param_num],fallback,,FunctionDef,,
+statsmodels,0.14.2,statsmodels.stats._knockoff,stats/_knockoff.py,RegressionFDR,threshold,132,9,self._unq[self._ufdr <= tfdr],compiled,False,,"_ufdr,_unq",3
+statsmodels,0.14.2,statsmodels.stats.base,stats/base.py,HolderTuple,__getitem__,27,2,self.tuple[idx],compiled,False,,tuple,2
+statsmodels,0.14.2,statsmodels.stats.meta_analysis,stats/meta_analysis.py,CombineResults,conf_int_samples,39,79,"self.cache_ci[alpha, use_t]",fallback,,Import,"cache_ci,ci_sample_distr,use_t",
+statsmodels,0.14.2,statsmodels.tools.docstring,tools/docstring.py,Reader,__getitem__,47,2,self._str[n],compiled,False,,_str,2
+statsmodels,0.14.2,statsmodels.tools.docstring,tools/docstring.py,NumpyDocString,__getitem__,148,2,self._parsed_data[key],compiled,False,,_parsed_data,2
+statsmodels,0.14.2,statsmodels.tools.docstring,tools/docstring.py,NumpyDocString,__setitem__,151,5,self._parsed_data[key],compiled,True,,"_error_location,_parsed_data",5
+statsmodels,0.14.2,statsmodels.tools.docstring,tools/docstring.py,Docstring,replace_block,625,23,self._ds[block_name],compiled,False,,"_docstring,_ds",6
+statsmodels,0.14.2,statsmodels.tools.grouputils,tools/grouputils.py,Grouping,count_categories,409,7,self.labels[level],compiled,False,,"counts,labels",3
+statsmodels,0.14.2,statsmodels.tools.grouputils,tools/grouputils.py,Grouping,dummy_sparse,505,49,self.labels[level],compiled,False,,"_dummies,labels",3
+statsmodels,0.14.2,statsmodels.tsa.ardl.model,tsa/ardl/model.py,ARDL,predict,685,170,self.endog[start + loc],fallback,,FunctionDef,,
+statsmodels,0.14.2,statsmodels.tsa.regime_switching.markov_switching,tsa/regime_switching/markov_switching.py,MarkovSwitchingParams,__getitem__,400,20,self.slices_purpose[key],compiled,False,,"index_regime,index_regime_purpose,slices_purpose",11
+statsmodels,0.14.2,statsmodels.tsa.regime_switching.markov_switching,tsa/regime_switching/markov_switching.py,MarkovSwitchingParams,__setitem__,421,41,self.k_parameters[key],compiled,False,,"index_regime,index_regime_purpose,k_parameters,k_params,k_regimes,relative_index_regime_purpose,slices_purpose,switching",29
+statsmodels,0.14.2,statsmodels.tsa.statespace.dynamic_factor_mq,tsa/statespace/dynamic_factor_mq.py,DynamicFactorMQ,loading_constraints,2190,85,self._loading_constraints[i],compiled,False,,"_loading_constraints,endog_factor_map,k_endog_M",6
+statsmodels,0.14.2,statsmodels.tsa.statespace.dynamic_factor_mq,tsa/statespace/dynamic_factor_mq.py,DynamicFactorMQResults,get_coefficients_of_determination,3381,91,self.factors[which],fallback,,ImportFrom,,
+statsmodels,0.14.2,statsmodels.tsa.statespace.initialization,tsa/statespace/initialization.py,Initialization,set,392,155,self._states[index],fallback,,iteration over state container,"_initialization,_states,approximate_diffuse_variance,blocks,constant,initialization_type,k_states,stationary_cov",
+statsmodels,0.14.2,statsmodels.tsa.statespace.initialization,tsa/statespace/initialization.py,Initialization,unset,548,51,self._states[slice(*index)],fallback,,iteration over state container,"_states,constant,initialization_type,k_states,stationary_cov",
+statsmodels,0.14.2,statsmodels.tsa.statespace.kalman_smoother,tsa/statespace/kalman_smoother.py,SmootherResults,smoothed_state_autocovariance,833,225,"self.smoothed_state_autocov[..., start - 1:end - 1]",compiled,True,,"__smoothed_state_autocovariance,_smoothed_state_autocovariance,k_states,nobs,predicted_state_cov,smoothed_state_autocov,smoothed_state_cov",49
+statsmodels,0.14.2,statsmodels.tsa.statespace.kalman_smoother,tsa/statespace/kalman_smoother.py,SmootherResults,news,1059,527,"self.endog[:, :previous.nobs]",compiled,True,,"design,endog,k_endog,k_posdef,k_states,model,nobs,predict,smoothed_state_cov",84
+statsmodels,0.14.2,statsmodels.tsa.statespace.mlemodel,tsa/statespace/mlemodel.py,PredictionResults,summary_frame,5044,29,"self.predicted_mean[:, endog]",compiled,True,,"_row_labels,_use_pandas,conf_int,model,predicted_mean,se_mean",17
+statsmodels,0.14.2,statsmodels.tsa.statespace.representation,tsa/statespace/representation.py,Representation,extend,538,125,"self.endog[:, start:end]",compiled,True,,"clone,endog,nobs,shapes",38
+statsmodels,0.14.2,statsmodels.tsa.statespace.simulation_smoother,tsa/statespace/simulation_smoother.py,SimulationSmoother,simulation_smoother,184,103,self.prefix_simulation_smoother_map[prefix],compiled,True,,"_initialize_smoother,_statespaces,conserve_memory,filter_method,filter_timing,get_simulation_output,inversion_method,loglikelihood_burn,prefix_simulation_smoother_map,simulation_smooth_results_class,stability_method,tolerance",21
+networkx,3.4.2,networkx.algorithms.centrality.flow_matrix,algorithms/centrality/flow_matrix.py,InverseLaplacian,get_row,66,3,"self.C[r % self.w, 1:]",compiled,True,,"C,solve_inverse,w",4
+networkx,3.4.2,networkx.algorithms.centrality.flow_matrix,algorithms/centrality/flow_matrix.py,FullInverseLaplacian,solve_inverse,92,2,"self.IL[r, 1:]",compiled,False,,IL,2
+networkx,3.4.2,networkx.algorithms.isomorphism.isomorphvf2,algorithms/isomorphism/isomorphvf2.py,GraphMatcher,syntactic_feasibility,477,122,self.G2[G2_node],fallback,,iteration over state container,"G1,G2,test",
+networkx,3.4.2,networkx.algorithms.isomorphism.isomorphvf2,algorithms/isomorphism/isomorphvf2.py,DiGraphMatcher,syntactic_feasibility,704,221,self.G2[G2_node],fallback,,iteration over state container,"G1,G2,test",
+networkx,3.4.2,networkx.algorithms.isomorphism.temporalisomorphvf2,algorithms/isomorphism/temporalisomorphvf2.py,TimeRespectingGraphMatcher,semantic_feasibility,127,15,self.G1[G1_node],compiled,True,,"G1,core_1,one_hop,two_hop",9
+networkx,3.4.2,networkx.algorithms.planarity,algorithms/planarity.py,LRPlanarity,dfs_orientation,448,52,self.parent_edge[v],fallback,,lambda,,
+networkx,3.4.2,networkx.algorithms.planarity,algorithms/planarity.py,LRPlanarity,dfs_orientation_recursive,501,32,self.parent_edge[v],fallback,,iteration over state container,parent_edge,
+networkx,3.4.2,networkx.algorithms.planarity,algorithms/planarity.py,LRPlanarity,dfs_testing,534,48,self.parent_edge[v],fallback,,lambda,,
+networkx,3.4.2,networkx.algorithms.planarity,algorithms/planarity.py,LRPlanarity,dfs_testing_recursive,583,26,self.parent_edge[v],fallback,,iteration over state container,parent_edge,
+networkx,3.4.2,networkx.algorithms.planarity,algorithms/planarity.py,LRPlanarity,add_constraints,610,43,self.lowpt[e],compiled,True,,"S,lowpt,lowpt_edge,ref,stack_bottom",19
+networkx,3.4.2,networkx.algorithms.planarity,algorithms/planarity.py,LRPlanarity,remove_back_edges,654,38,self.lowpt[e],compiled,True,,"S,height,lowpt,ref,side",24
+networkx,3.4.2,networkx.algorithms.planarity,algorithms/planarity.py,LRPlanarity,dfs_embedding,693,28,self.ordered_adjs[v],fallback,,lambda,,
+networkx,3.4.2,networkx.algorithms.planarity,algorithms/planarity.py,LRPlanarity,dfs_embedding_recursive,722,17,self.ordered_adjs[v],fallback,,iteration over state container,,
+networkx,3.4.2,networkx.algorithms.planarity,algorithms/planarity.py,LRPlanarity,sign,740,19,self.side[e],fallback,,lambda,,
+networkx,3.4.2,networkx.algorithms.planarity,algorithms/planarity.py,LRPlanarity,sign_recursive,760,6,self.side[e],compiled,True,,"ref,side,sign_recursive",8
+networkx,3.4.2,networkx.algorithms.planarity,algorithms/planarity.py,PlanarEmbedding,remove_node,915,40,self._pred[n],fallback,,iteration over state container,,
+networkx,3.4.2,networkx.algorithms.planarity,algorithms/planarity.py,PlanarEmbedding,neighbors_cw_order,985,22,self._succ[v],compiled,False,,_succ,8
+networkx,3.4.2,networkx.algorithms.planarity,algorithms/planarity.py,PlanarEmbedding,add_half_edge,1008,74,self._succ[start_node],compiled,False,,_succ,16
+networkx,3.4.2,networkx.algorithms.planarity,algorithms/planarity.py,PlanarEmbedding,remove_edge,1198,40,self._succ[u],compiled,True,,"_pred,_succ",22
+networkx,3.4.2,networkx.algorithms.planarity,algorithms/planarity.py,PlanarEmbedding,connect_components,1272,29,self._succ[v],compiled,True,,"_succ,add_half_edge",7
+networkx,3.4.2,networkx.classes.coreviews,classes/coreviews.py,AtlasView,__getitem__,53,2,self._atlas[key],compiled,False,,_atlas,2
+networkx,3.4.2,networkx.classes.coreviews,classes/coreviews.py,AdjacencyView,__getitem__,81,2,self._atlas[name],compiled,False,,_atlas,2
+networkx,3.4.2,networkx.classes.coreviews,classes/coreviews.py,MultiAdjacencyView,__getitem__,103,2,self._atlas[name],compiled,False,,_atlas,2
+networkx,3.4.2,networkx.classes.coreviews,classes/coreviews.py,UnionAtlas,__getitem__,143,5,self._succ[key],compiled,False,,"_pred,_succ",3
+networkx,3.4.2,networkx.classes.coreviews,classes/coreviews.py,UnionAdjacency,__getitem__,204,2,self._succ[nbr],compiled,False,,"_pred,_succ",3
+networkx,3.4.2,networkx.classes.coreviews,classes/coreviews.py,UnionMultiInner,__getitem__,234,8,self._pred[node],compiled,False,,"_pred,_succ",9
+networkx,3.4.2,networkx.classes.coreviews,classes/coreviews.py,UnionMultiAdjacency,__getitem__,263,2,self._succ[node],compiled,False,,"_pred,_succ",3
+networkx,3.4.2,networkx.classes.coreviews,classes/coreviews.py,FilterAtlas,__getitem__,302,4,self._atlas[key],compiled,True,,"NODE_OK,_atlas",4
+networkx,3.4.2,networkx.classes.coreviews,classes/coreviews.py,FilterAdjacency,__getitem__,351,8,self._atlas[node],fallback,,FunctionDef,,
+networkx,3.4.2,networkx.classes.coreviews,classes/coreviews.py,FilterMultiInner,__getitem__,399,8,self._atlas[nbr],fallback,,FunctionDef,,
+networkx,3.4.2,networkx.classes.coreviews,classes/coreviews.py,FilterMultiAdjacency,__getitem__,424,8,self._atlas[node],fallback,,FunctionDef,,
+networkx,3.4.2,networkx.classes.digraph,classes/digraph.py,DiGraph,add_node,439,49,self._succ[node_for_adding],compiled,True,,"_node,_pred,_succ,adjlist_inner_dict_factory,node_attr_dict_factory",12
+networkx,3.4.2,networkx.classes.digraph,classes/digraph.py,DiGraph,remove_node,568,42,self._succ[n],fallback,,iteration over state container,"_node,_succ",
+networkx,3.4.2,networkx.classes.digraph,classes/digraph.py,DiGraph,remove_edge,820,33,self._succ[u],compiled,True,,"_pred,_succ",4
+networkx,3.4.2,networkx.classes.digraph,classes/digraph.py,DiGraph,has_successor,887,6,self._succ[u],compiled,False,,_succ,3
+networkx,3.4.2,networkx.classes.digraph,classes/digraph.py,DiGraph,has_predecessor,894,6,self._pred[u],compiled,False,,_pred,3
+networkx,3.4.2,networkx.classes.digraph,classes/digraph.py,DiGraph,successors,901,28,self._succ[n],compiled,False,,_succ,2
+networkx,3.4.2,networkx.classes.digraph,classes/digraph.py,DiGraph,predecessors,933,24,self._pred[n],compiled,False,,_pred,2
+networkx,3.4.2,networkx.classes.graph,classes/graph.py,Graph,__getitem__,498,25,self.adj[n],compiled,False,,adj,2
+networkx,3.4.2,networkx.classes.graph,classes/graph.py,Graph,add_node,524,48,self._adj[node_for_adding],compiled,True,,"_adj,_node,adjlist_inner_dict_factory,node_attr_dict_factory",10
+networkx,3.4.2,networkx.classes.graph,classes/graph.py,Graph,remove_node,651,40,self._node[n],compiled,True,,"_adj,_node",8
+networkx,3.4.2,networkx.classes.graph,classes/graph.py,Graph,remove_edge,1107,33,self._adj[u],compiled,True,,_adj,5
+networkx,3.4.2,networkx.classes.graph,classes/graph.py,Graph,has_edge,1292,40,self._adj[u],compiled,False,,_adj,2
+networkx,3.4.2,networkx.classes.graph,classes/graph.py,Graph,neighbors,1333,42,self._adj[n],compiled,False,,_adj,2
+networkx,3.4.2,networkx.classes.graph,classes/graph.py,Graph,get_edge_data,1433,45,self._adj[u],compiled,False,,_adj,2
+networkx,3.4.2,networkx.classes.graph,classes/graph.py,Graph,number_of_edges,1940,51,self._adj[u],compiled,True,,"_adj,size",4
+networkx,3.4.2,networkx.classes.multidigraph,classes/multidigraph.py,MultiDiGraph,remove_edge,515,74,self._adj[u],compiled,True,,"_adj,_pred,_succ",10
+networkx,3.4.2,networkx.classes.multigraph,classes/multigraph.py,MultiGraph,new_edge_key,402,28,self._adj[u],compiled,False,,_adj,4
+networkx,3.4.2,networkx.classes.multigraph,classes/multigraph.py,MultiGraph,remove_edge,624,78,self._adj[u],compiled,True,,_adj,11
+networkx,3.4.2,networkx.classes.multigraph,classes/multigraph.py,MultiGraph,has_edge,762,59,self._adj[u],compiled,False,,_adj,5
+networkx,3.4.2,networkx.classes.multigraph,classes/multigraph.py,MultiGraph,get_edge_data,898,76,self._adj[u],compiled,False,,_adj,5
+networkx,3.4.2,networkx.classes.multigraph,classes/multigraph.py,MultiGraph,number_of_edges,1227,57,self._adj[u],compiled,True,,"_adj,size",5
+networkx,3.4.2,networkx.classes.reportviews,classes/reportviews.py,NodeView,__getitem__,190,7,self._nodes[n],compiled,True,,_nodes,4
+networkx,3.4.2,networkx.classes.reportviews,classes/reportviews.py,NodeDataView,__getitem__,358,11,self._nodes[n],compiled,True,,"_data,_default,_nodes",10
+networkx,3.4.2,networkx.classes.reportviews,classes/reportviews.py,DiDegreeView,__getitem__,442,9,self._succ[n],compiled,False,,"_pred,_succ,_weight",13
+networkx,3.4.2,networkx.classes.reportviews,classes/reportviews.py,DegreeView,__getitem__,522,8,self._succ[n],compiled,False,,"_succ,_weight",11
+networkx,3.4.2,networkx.classes.reportviews,classes/reportviews.py,OutDegreeView,__getitem__,549,6,self._succ[n],compiled,False,,"_succ,_weight",8
+networkx,3.4.2,networkx.classes.reportviews,classes/reportviews.py,InDegreeView,__getitem__,572,6,self._pred[n],compiled,False,,"_pred,_weight",8
+networkx,3.4.2,networkx.classes.reportviews,classes/reportviews.py,MultiDegreeView,__getitem__,595,14,self._succ[n],compiled,False,,"_succ,_weight",15
+networkx,3.4.2,networkx.classes.reportviews,classes/reportviews.py,DiMultiDegreeView,__getitem__,635,15,self._succ[n],compiled,False,,"_pred,_succ,_weight",15
+networkx,3.4.2,networkx.classes.reportviews,classes/reportviews.py,InMultiDegreeView,__getitem__,680,9,self._pred[n],compiled,False,,"_pred,_weight",9
+networkx,3.4.2,networkx.classes.reportviews,classes/reportviews.py,OutMultiDegreeView,__getitem__,711,9,self._succ[n],compiled,False,,"_succ,_weight",9
+networkx,3.4.2,networkx.drawing.nx_pylab,drawing/nx_pylab.py,FancyArrowFactory,__call__,606,96,self.edge_pos[i],compiled,True,,"arrow_colors,arrowsize,arrowstyle,connectionstyle_factory,edge_indices,edge_pos,edgelist,linewidth,min_source_margin,min_target_margin,mpl,node_shape,node_size,nodelist,np,style,to_marker_edge",66
+networkx,3.4.2,networkx.generators.degree_seq,generators/degree_seq.py,DegreeSequenceRandomGraph,update_remaining,788,17,self.remaining_degree[u],compiled,False,,remaining_degree,9
+networkx,3.4.2,networkx.generators.degree_seq,generators/degree_seq.py,DegreeSequenceRandomGraph,p,806,3,self.degree[u],compiled,False,,"degree,m",4
+networkx,3.4.2,networkx.generators.degree_seq,generators/degree_seq.py,DegreeSequenceRandomGraph,q,810,4,self.remaining_degree[u],compiled,False,,remaining_degree,4
+networkx,3.4.2,networkx.generators.internet_as_graphs,generators/internet_as_graphs.py,AS_graph_generator,add_customer,164,8,self.providers[j],fallback,,iteration over state container,"customers,providers",
+networkx,3.4.2,networkx.generators.internet_as_graphs,generators/internet_as_graphs.py,AS_graph_generator,add_node,173,58,self.customers[i],compiled,True,,"G,add_customer,add_edge,choose_node_pref_attach,customers,nodes,providers,regions,seed",20
+networkx,3.4.2,networkx.generators.internet_as_graphs,generators/internet_as_graphs.py,AS_graph_generator,add_m_peering_link,232,39,self.customers[m],compiled,True,,"G,add_edge,choose_peer_pref_attach,customers,nodes,providers",9
+networkx,3.4.2,networkx.generators.internet_as_graphs,generators/internet_as_graphs.py,AS_graph_generator,add_cp_peering_link,272,46,self.providers[cp],fallback,,iteration over state container,,
+networkx,3.4.2,networkx.generators.internet_as_graphs,generators/internet_as_graphs.py,AS_graph_generator,add_peering_links,332,17,self.nodes[from_kind],fallback,,iteration over state container,"add_cp_peering_link,add_m_peering_link,p_cp_cp,p_cp_m,p_m_m",
+networkx,3.4.2,networkx.readwrite.gexf,readwrite/gexf.py,GEXFWriter,get_attr_id,523,31,self.attr[edge_or_node],compiled,False,,"attr,attr_id,graph_element",22
+networkx,3.4.2,networkx.readwrite.graphml,readwrite/graphml.py,GraphML,get_xml_type,451,10,self.xml_type[key],compiled,False,,xml_type,2
+networkx,3.4.2,networkx.readwrite.graphml,readwrite/graphml.py,GraphMLWriter,attr_type,506,24,"self.attribute_types[name, scope]",compiled,True,,"attribute_types,get_xml_type,infer_numeric_types",7
+networkx,3.4.2,networkx.readwrite.graphml,readwrite/graphml.py,GraphMLWriter,add_attributes,571,7,"self.attribute_types[str(k), scope]",compiled,False,,"attribute_types,attributes",4
+networkx,3.4.2,networkx.utils.heaps,utils/heaps.py,PairingHeap,insert,177,35,self._dict[key],compiled,True,,"_Node,_cut,_dict,_link,_merge_children,_root",18
+networkx,3.4.2,networkx.utils.mapped_queue,utils/mapped_queue.py,MappedQueue,push,174,14,self.position[elt],compiled,True,,"_siftdown,heap,position",8
+networkx,3.4.2,networkx.utils.mapped_queue,utils/mapped_queue.py,MappedQueue,update,207,11,self.position[elt],compiled,True,,"_siftup,heap,position",10
+networkx,3.4.2,networkx.utils.mapped_queue,utils/mapped_queue.py,MappedQueue,remove,219,19,self.position[elt],compiled,True,,"_siftup,heap,position",11
+networkx,3.4.2,networkx.utils.union_find,utils/union_find.py,UnionFind,__getitem__,46,21,self.parents[object],compiled,False,,"parents,weights",12
+nltk,3.8.1,nltk.app.chartparser_app,app/chartparser_app.py,ChartMatrixView,remove_callback,245,8,self._callbacks[event],compiled,False,,_callbacks,5
+nltk,3.8.1,nltk.app.chartparser_app,app/chartparser_app.py,ChartView,mark_edge,1382,6,self._marks[edge],compiled,True,,"_color_edge,_marks",3
+nltk,3.8.1,nltk.app.chartparser_app,app/chartparser_app.py,ChartView,unmark_edge,1389,12,self._marks[edge],compiled,True,,"_color_edge,_marks",9
+nltk,3.8.1,nltk.app.chartparser_app,app/chartparser_app.py,ChartView,remove_callback,1715,8,self._callbacks[event],compiled,False,,_callbacks,5
+nltk,3.8.1,nltk.app.collocations_app,app/collocations_app.py,CollocationsModel,next,384,11,self.result_pages[page],compiled,False,,"collocations,result_count,result_pages,results_returned",8
+nltk,3.8.1,nltk.app.collocations_app,app/collocations_app.py,CollocationsModel,prev,396,4,self.result_pages[page],compiled,False,,result_pages,2
+nltk,3.8.1,nltk.app.wordnet_app,app/wordnet_app.py,Reference,toggle_synset_relation,704,14,self.synset_relations[synset.name()],compiled,True,,synset_relations,6
+nltk,3.8.1,nltk.app.wordnet_app,app/wordnet_app.py,Reference,toggle_synset,719,10,self.synset_relations[synset.name()],compiled,True,,synset_relations,6
+nltk,3.8.1,nltk.ccg.lexicon,ccg/lexicon.py,CCGLexicon,categories,95,5,self._entries[word],compiled,False,,_entries,2
+nltk,3.8.1,nltk.classify.maxent,classify/maxent.py,MaxentClassifier,most_informative_features,206,13,self._most_informative_features[:n],fallback,,lambda,"_most_informative_features,_weights",
+nltk,3.8.1,nltk.classify.maxent,classify/maxent.py,BinaryMaxentFeatureEncoding,encode,566,26,self._alwayson[label],fallback,,iteration over state container,_mapping,
+nltk,3.8.1,nltk.classify.maxent,classify/maxent.py,BinaryMaxentFeatureEncoding,describe,593,24,self._inv_mapping[f_id],compiled,False,,"_alwayson,_inv_mapping,_mapping,_unseen",12
+nltk,3.8.1,nltk.classify.maxent,classify/maxent.py,TadmEventMaxentFeatureEncoding,encode,748,14,"self._mapping[feature, label]",compiled,False,,"_label_mapping,_mapping",13
+nltk,3.8.1,nltk.classify.maxent,classify/maxent.py,TypedMaxentFeatureEncoding,encode,902,31,self._alwayson[label],fallback,,iteration over state container,_mapping,
+nltk,3.8.1,nltk.classify.maxent,classify/maxent.py,TypedMaxentFeatureEncoding,describe,934,24,self._inv_mapping[f_id],compiled,False,,"_alwayson,_inv_mapping,_mapping,_unseen",12
+nltk,3.8.1,nltk.classify.naivebayes,classify/naivebayes.py,NaiveBayesClassifier,most_informative_features,154,42,self._most_informative_features[:n],fallback,,lambda,_most_informative_features,
+nltk,3.8.1,nltk.cluster.em,cluster/em.py,EMClusterer,likelihood_vectorspace,144,5,self._priors[cluster],compiled,True,,"_covariance_matrices,_gaussian,_means,_priors,cluster_names",6
+nltk,3.8.1,nltk.collections,collections.py,LazyMap,__getitem__,449,25,self._cache[index],compiled,True,,"_cache,_cache_size,_func,_lists,iterate_from",14
+nltk,3.8.1,nltk.collocations,collocations.py,BigramCollocationFinder,score_ngram,187,12,self.word_fd[w1],compiled,False,,"N,ngram_fd,window_size,word_fd",9
+nltk,3.8.1,nltk.collocations,collocations.py,TrigramCollocationFinder,score_ngram,252,15,"self.ngram_fd[w1, w2, w3]",compiled,False,,"N,bigram_fd,ngram_fd,wildcard_fd,word_fd",18
+nltk,3.8.1,nltk.collocations,collocations.py,QuadgramCollocationFinder,score_ngram,324,28,"self.ngram_fd[w1, w2, w3, w4]",compiled,False,,"N,ii,iii,iixi,ixi,ixii,ixxi,ngram_fd,word_fd",34
+nltk,3.8.1,nltk.corpus.reader.api,corpus/reader/api.py,CategorizedCorpusReader,fileids,375,18,self._c2f[categories],compiled,True,,"_c2f,_f2c,_init",13
+nltk,3.8.1,nltk.corpus.reader.crubadan,corpus/reader/crubadan.py,CrubadanCorpusReader,lang_freq,42,8,self._all_lang_freq[lang],compiled,True,,"_all_lang_freq,_load_lang_ngrams",5
+nltk,3.8.1,nltk.corpus.reader.framenet,corpus/reader/framenet.py,FramenetCorpusReader,doc,1323,66,self._fulltext_idx[fn_docid],compiled,True,,"_buildcorpusindex,_fulltext_dir,_fulltext_idx,_handle_fulltextannotation_elt,_root",9
+nltk,3.8.1,nltk.corpus.reader.framenet,corpus/reader/framenet.py,FramenetCorpusReader,frame_by_id,1390,43,self._frame_idx[fn_fid],compiled,True,,"_buildframeindex,_frame_idx,frame_by_name",9
+nltk,3.8.1,nltk.corpus.reader.framenet,corpus/reader/framenet.py,FramenetCorpusReader,frame_by_name,1434,67,self._frame_idx[self._cached_frames[fn_fname]],compiled,True,,"_buildframeindex,_cached_frames,_fnweb_url,_frame_dir,_frame_idx,_handle_frame_elt,_root",13
+nltk,3.8.1,nltk.corpus.reader.framenet,corpus/reader/framenet.py,FramenetCorpusReader,lu,1640,168,self._lu_idx[fn_luid],compiled,True,,"_buildluindex,_lu_idx,_warn,frame_by_id",15
+nltk,3.8.1,nltk.corpus.reader.framenet,corpus/reader/framenet.py,FramenetCorpusReader,semtype,1936,31,self._semtypes[key],compiled,True,,"_loadsemtypes,_semtypes",11
+nltk,3.8.1,nltk.corpus.reader.framenet,corpus/reader/framenet.py,FramenetCorpusReader,frame_relations,2528,94,self._frel_f_idx[frame],fallback,,lambda,"_frel_f_idx,_frel_idx",
+nltk,3.8.1,nltk.corpus.reader.lin,corpus/reader/lin.py,LinThesaurusCorpusReader,similarity,63,38,self._thesaurus[fileid],compiled,False,,"_badscore,_fileids,_thesaurus",16
+nltk,3.8.1,nltk.corpus.reader.lin,corpus/reader/lin.py,LinThesaurusCorpusReader,scored_synonyms,102,19,self._thesaurus[fileid],compiled,False,,"_fileids,_thesaurus",7
+nltk,3.8.1,nltk.corpus.reader.lin,corpus/reader/lin.py,LinThesaurusCorpusReader,synonyms,122,18,self._thesaurus[fileid],compiled,False,,"_fileids,_thesaurus",7
+nltk,3.8.1,nltk.corpus.reader.nkjp,corpus/reader/nkjp.py,NKJPCorpus_Text_View,handle_elt,412,5,self.segm_dict[self.get_segm_id(elt)],compiled,True,,"get_segm_id,mode,segm_dict",4
+nltk,3.8.1,nltk.corpus.reader.panlex_lite,corpus/reader/panlex_lite.py,PanLexLiteCorpusReader,meanings,74,33,self._uid_lv[expr_uid],compiled,False,,"MEANING_Q,_c,_lv_uid,_uid_lv",11
+nltk,3.8.1,nltk.corpus.reader.panlex_lite,corpus/reader/panlex_lite.py,PanLexLiteCorpusReader,translations,108,19,self._uid_lv[from_uid],compiled,False,,"TRANSLATION_Q,_c,_uid_lv",7
+nltk,3.8.1,nltk.corpus.reader.panlex_swadesh,corpus/reader/panlex_swadesh.py,PanlexSwadeshCorpusReader,words_by_iso639,75,11,self._macro_langauges[iso63_code],compiled,True,,"_macro_langauges,swadesh_size,words",3
+nltk,3.8.1,nltk.corpus.reader.timit,corpus/reader/timit.py,TimitCorpusReader,spkrinfo,262,18,self._speakerinfo[speaker],compiled,True,,"_speakerinfo,_utterances,open,spkrid",13
+nltk,3.8.1,nltk.corpus.reader.verbnet,corpus/reader/verbnet.py,VerbnetCorpusReader,classids,104,27,self._lemma_to_class[lemma],compiled,True,,"_class_to_fileid,_lemma_to_class,_wordnet_to_class,vnclass",11
+nltk,3.8.1,nltk.corpus.reader.verbnet,corpus/reader/verbnet.py,VerbnetCorpusReader,fileids,165,15,self._class_to_fileid[self.longid(vnclass_ids)],compiled,True,,"_class_to_fileid,_fileids,longid",10
+nltk,3.8.1,nltk.corpus.reader.verbnet,corpus/reader/verbnet.py,VerbnetCorpusReader,longid,315,14,self._shortid_to_longid[shortid],compiled,False,,"_LONGID_RE,_SHORTID_RE,_shortid_to_longid",6
+nltk,3.8.1,nltk.corpus.reader.wordlist,corpus/reader/wordlist.py,NonbreakingPrefixesCorpusReader,words,71,24,self.available_langs[lang],compiled,True,,"available_langs,raw",5
+nltk,3.8.1,nltk.corpus.reader.wordnet,corpus/reader/wordnet.py,WordNetCorpusReader,synset_from_pos_and_offset,1535,32,self._synset_offset_cache[pos],compiled,True,,"_data_file,_synset_from_pos_and_line,_synset_offset_cache",6
+nltk,3.8.1,nltk.corpus.reader.wordnet,corpus/reader/wordnet.py,WordNetCorpusReader,synsets,1743,30,self._lang_data[lang],fallback,,iteration over state container,"_lemma_pos_offset_map,synset_from_pos_and_offset",
+nltk,3.8.1,nltk.corpus.reader.wordnet,corpus/reader/wordnet.py,WordNetCorpusReader,all_lemma_names,1800,25,self._lang_data[lang],fallback,,iteration over state container,_lemma_pos_offset_map,
+nltk,3.8.1,nltk.corpus.reader.wordnet,corpus/reader/wordnet.py,WordNetCorpusReader,all_omw_synsets,1826,9,self._lang_data[lang],fallback,,iteration over state container,,
+nltk,3.8.1,nltk.corpus.reader.wordnet,corpus/reader/wordnet.py,WordNetCorpusReader,doc,1916,17,self.provenances[lang],compiled,True,,"_lang_data,_omw_reader,langs,provenances",9
+nltk,3.8.1,nltk.corpus.reader.wordnet,corpus/reader/wordnet.py,WordNetCorpusReader,custom_lemmas,2176,62,self._lang_data[lang],compiled,True,,"_lang_data,lg_attrs,map30,nomap,of2ss,ss2of",31
+nltk,3.8.1,nltk.corpus.reader.wordnet,corpus/reader/wordnet.py,WordNetCorpusReader,disable_custom_lemmas,2239,4,self._lang_data[lang],compiled,False,,"_lang_data,lg_attrs",3
+nltk,3.8.1,nltk.downloader,downloader.py,Downloader,info,1006,9,self._packages[id],compiled,True,,"_collections,_packages,_update_index",6
+nltk,3.8.1,nltk.draw.table,draw/table.py,MultiListbox,columnconfigure,335,22,self._listboxes[col_index],compiled,False,,_listboxes,9
+nltk,3.8.1,nltk.draw.table,draw/table.py,MultiListbox,itemconfigure,358,8,self._listboxes[col_index],compiled,False,,_listboxes,3
+nltk,3.8.1,nltk.draw.table,draw/table.py,MultiListbox,bbox,401,9,self._listboxes[col],compiled,True,,"_listboxes,grid_bbox",3
+nltk,3.8.1,nltk.draw.table,draw/table.py,MultiListbox,hide_column,415,13,self.listboxes[col_index],compiled,True,,"_labels,grid_columnconfigure,listboxes",5
+nltk,3.8.1,nltk.draw.table,draw/table.py,MultiListbox,show_column,429,14,self._column_weights[col_index],compiled,True,,"_column_weights,_labels,_listboxes,grid_columnconfigure",7
+nltk,3.8.1,nltk.draw.table,draw/table.py,Table,__getitem__,810,15,self._rows[index[0]],compiled,True,,"_rows,column_index",8
+nltk,3.8.1,nltk.draw.table,draw/table.py,Table,__setitem__,826,38,self._rows[index],compiled,True,,"_checkrow,_mlb,_reprfunc,_restore_config_info,_rows,_save_config_info,column_index",21
+nltk,3.8.1,nltk.draw.table,draw/table.py,Table,column_index,904,12,self._column_name_to_index[i],compiled,False,,"_column_name_to_index,_num_columns",5
+nltk,3.8.1,nltk.draw.tree,draw/tree.py,TreeSegmentWidget,__setitem__,95,43,self._lines[int(attr[1])],fallback,,iteration over state container,_roof,
+nltk,3.8.1,nltk.draw.tree,draw/tree.py,TreeSegmentWidget,__getitem__,139,23,self._lines[int(attr[1])],compiled,True,,"_horizontal,_lines,_ordered,_polygon,_roof,_xspace,_yspace,canvas",23
+nltk,3.8.1,nltk.draw.util,draw/util.py,CanvasWidget,bind_click,492,15,self.__callbacks[button],compiled,False,,__callbacks,2
+nltk,3.8.1,nltk.draw.util,draw/util.py,CanvasWidget,unbind_click,522,13,self.__callbacks[button],compiled,False,,__callbacks,2
+nltk,3.8.1,nltk.draw.util,draw/util.py,ColorizedList,get,2235,8,self._items[index],compiled,False,,_items,5
+nltk,3.8.1,nltk.draw.util,draw/util.py,ColorizedList,unmark,2267,15,self._marks[item],compiled,False,,"_items,_marks,_textwidget",8
+nltk,3.8.1,nltk.draw.util,draw/util.py,ColorizedList,mark,2283,9,self._marks[item],compiled,False,,"_items,_marks,_textwidget",4
+nltk,3.8.1,nltk.grammar,grammar.py,CFG,productions,562,44,self._empty_index[lhs],compiled,False,,"_empty_index,_lhs_index,_productions,_rhs_index",17
+nltk,3.8.1,nltk.inference.discourse,inference/discourse.py,DiscourseTester,models,446,27,self._threads[thread_id],compiled,True,,"_check_consistency,_construct_readings,_construct_threads,_threads,expand_threads",7
+nltk,3.8.1,nltk.inference.resolution,inference/resolution.py,BindingDict,__setitem__,540,38,self.d[variable],compiled,False,,d,9
+nltk,3.8.1,nltk.inference.resolution,inference/resolution.py,BindingDict,__getitem__,579,12,self.d[variable],compiled,False,,d,5
+nltk,3.8.1,nltk.inference.tableau,inference/tableau.py,Agenda,__getitem__,455,2,self.sets[index],compiled,False,,sets,2
+nltk,3.8.1,nltk.internals,internals.py,ElementWrapper,__setitem__,966,2,self._etree[index],compiled,False,,_etree,2
+nltk,3.8.1,nltk.internals,internals.py,ElementWrapper,__getitem__,985,2,self._etree[index],compiled,False,,_etree,2
+nltk,3.8.1,nltk.lm.api,lm/api.py,LanguageModel,context_counts,152,10,self.counts[len(context) + 1],compiled,False,,counts,3
+nltk,3.8.1,nltk.lm.counter,lm/counter.py,NgramCounter,__getitem__,145,8,self._counts[item],compiled,False,,_counts,7
+nltk,3.8.1,nltk.lm.models,lm/models.py,InterpolatedLanguageModel,unmasked_score,101,12,self.counts[context],compiled,True,,"counts,estimator,unmasked_score",8
+nltk,3.8.1,nltk.lm.smoothing,lm/smoothing.py,WittenBell,alpha_gamma,42,4,self.counts[context],compiled,True,,"_gamma,counts",3
+nltk,3.8.1,nltk.lm.smoothing,lm/smoothing.py,AbsoluteDiscounting,alpha_gamma,62,7,self.counts[context],compiled,True,,"_gamma,counts,discount",5
+nltk,3.8.1,nltk.lm.smoothing,lm/smoothing.py,KneserNey,alpha_gamma,100,10,self.counts[context],compiled,True,,"_continuation_counts,_order,counts,discount",9
+nltk,3.8.1,nltk.lm.vocabulary,lm/vocabulary.py,Vocabulary,__getitem__,188,2,self.counts[item],compiled,False,,"_cutoff,counts,unk_label",4
+nltk,3.8.1,nltk.misc.minimalset,misc/minimalset.py,MinimalSet,add,38,21,"self._displays[context, target]",compiled,False,,"_contexts,_displays,_seen,_targets",5
+nltk,3.8.1,nltk.misc.minimalset,misc/minimalset.py,MinimalSet,display,70,5,"self._displays[context, target]",compiled,False,,_displays,3
+nltk,3.8.1,nltk.parse.chart,parse/chart.py,Chart,leaf,500,7,self._tokens[index],compiled,False,,_tokens,2
+nltk,3.8.1,nltk.parse.dependencygraph,parse/dependencygraph.py,DependencyGraph,remove_by_address,87,6,self.nodes[address],compiled,False,,nodes,2
+nltk,3.8.1,nltk.parse.dependencygraph,parse/dependencygraph.py,DependencyGraph,add_arc,108,8,self.nodes[mod_address],compiled,False,,nodes,5
+nltk,3.8.1,nltk.parse.dependencygraph,parse/dependencygraph.py,DependencyGraph,get_by_address,131,3,self.nodes[node_address],compiled,False,,nodes,2
+nltk,3.8.1,nltk.parse.dependencygraph,parse/dependencygraph.py,DependencyGraph,left_children,236,8,self.nodes[node_index],compiled,False,,nodes,5
+nltk,3.8.1,nltk.parse.dependencygraph,parse/dependencygraph.py,DependencyGraph,right_children,245,8,self.nodes[node_index],compiled,False,,nodes,5
+nltk,3.8.1,nltk.parse.dependencygraph,parse/dependencygraph.py,DependencyGraph,add_node,254,3,self.nodes[node['address']],compiled,True,,"contains_address,nodes",3
+nltk,3.8.1,nltk.parse.earleychart,parse/earleychart.py,IncrementalChart,select,79,17,self._edgelists[end],compiled,True,,"_add_index,_edgelists,_indexes",10
+nltk,3.8.1,nltk.parse.earleychart,parse/earleychart.py,FeatureIncrementalChart,select,127,19,self._edgelists[end],compiled,True,,"_add_index,_edgelists,_get_type_if_possible,_indexes",11
+nltk,3.8.1,nltk.parse.projectivedependencyparser,parse/projectivedependencyparser.py,ProjectiveDependencyParser,concatenate,227,53,self._tokens[span1._head_index],compiled,False,,"_grammar,_tokens",11
+nltk,3.8.1,nltk.parse.projectivedependencyparser,parse/projectivedependencyparser.py,ProbabilisticProjectiveDependencyParser,concatenate,386,52,self._tokens[span1._head_index],compiled,False,,"_grammar,_tokens",11
+nltk,3.8.1,nltk.probability,probability.py,DictionaryProbDist,prob,735,5,self._prob_dict[sample],compiled,False,,"_log,_prob_dict",6
+nltk,3.8.1,nltk.probability,probability.py,DictionaryProbDist,logprob,741,10,self._prob_dict[sample],compiled,False,,"_log,_prob_dict",9
+nltk,3.8.1,nltk.probability,probability.py,LidstoneProbDist,prob,884,3,self._freqdist[sample],compiled,False,,"_divisor,_freqdist,_gamma",5
+nltk,3.8.1,nltk.probability,probability.py,HeldoutProbDist,prob,1124,4,self._base_fdist[sample],compiled,False,,"_base_fdist,_estimate",3
+nltk,3.8.1,nltk.probability,probability.py,WittenBellProbDist,prob,1275,4,self._freqdist[sample],compiled,False,,"_N,_P0,_T,_freqdist",7
+nltk,3.8.1,nltk.probability,probability.py,SimpleGoodTuringProbDist,prob,1516,18,self._freqdist[sample],compiled,True,,"_bins,_freqdist,_prob_measure,_renormal",12
+nltk,3.8.1,nltk.probability,probability.py,KneserNeyProbDist,prob,1740,35,self._cache[trigram],compiled,True,,"_bigrams,_cache,_trigrams,_trigrams_contain,_wordtypes_after,_wordtypes_before,discount",20
+nltk,3.8.1,nltk.sem.evaluate,sem/evaluate.py,Model,i,512,25,self.valuation[parsed.variable.name],compiled,False,,valuation,3
+nltk,3.8.1,nltk.sem.linearlogic,sem/linearlogic.py,BindingDict,__setitem__,382,22,self.d[variable],compiled,False,,d,4
+nltk,3.8.1,nltk.sem.linearlogic,sem/linearlogic.py,BindingDict,__getitem__,405,12,self.d[variable],compiled,False,,d,5
+nltk,3.8.1,nltk.sem.logic,sem/logic.py,LogicParser,token,264,13,self._buffer[self._currentIndex + location],compiled,False,,"_buffer,_currentIndex",8
+nltk,3.8.1,nltk.sem.logic,sem/logic.py,LogicParser,has_priority,552,7,self.operator_precedence[operation],compiled,False,,"operator_precedence,right_associated_operations",6
+nltk,3.8.1,nltk.sentiment.sentiment_analyzer,sentiment/sentiment_analyzer.py,SentimentAnalyzer,add_feat_extractor,125,13,self.feat_extractors[function],compiled,False,,feat_extractors,2
+nltk,3.8.1,nltk.stem.rslp,stem/rslp.py,RSLPStemmer,apply_rule,127,11,self._model[rule_index],fallback,,iteration over state container,_model,
+nltk,3.8.1,nltk.stem.snowball,stem/snowball.py,EnglishStemmer,stem,1406,379,self.__special_words[word],fallback,,iteration over state container,"__special_words,__vowels,stopwords",
+nltk,3.8.1,nltk.text,text.py,ContextIndex,word_similarity_dict,77,14,self._word_to_contexts[word],compiled,True,,"_key,_word_to_contexts",4
+nltk,3.8.1,nltk.text,text.py,ContextIndex,similar_words,92,9,self._word_to_contexts[self._key(word)],fallback,,iteration over state container,,
+nltk,3.8.1,nltk.text,text.py,ConcordanceIndex,offsets,169,9,self._offsets[word],compiled,True,,"_key,_offsets",3
+nltk,3.8.1,nltk.text,text.py,Text,__getitem__,357,2,self.tokens[i],compiled,False,,tokens,2
+nltk,3.8.1,nltk.text,text.py,TextCollection,idf,722,13,self._idf_cache[term],compiled,False,,"_idf_cache,_texts",7
+nltk,3.8.1,nltk.tokenize.punkt,tokenize/punkt.py,PunktParameters,add_ortho_context,370,2,self.ortho_context[typ],compiled,False,,ortho_context,2
+nltk,3.8.1,nltk.translate.api,translate/api.py,PhraseTable,translations_for,303,14,self.src_phrases[src_phrase],compiled,False,,src_phrases,2
+nltk,3.8.1,nltk.translate.api,translate/api.py,PhraseTable,add,318,14,self.src_phrases[src_phrase],fallback,,lambda,src_phrases,
+nltk,3.8.1,nltk.translate.ibm1,translate/ibm1.py,IBMModel1,prob_alignment_point,196,6,self.translation_table[t],compiled,False,,translation_table,2
+nltk,3.8.1,nltk.translate.ibm2,translate/ibm2.py,IBMModel2,prob_alignment_point,221,10,self.alignment_table[i],compiled,False,,"alignment_table,translation_table",7
+nltk,3.8.1,nltk.translate.ibm2,translate/ibm2.py,Model2Counts,update_lexical_translation,313,3,self.any_t_given_s[s],compiled,False,,"any_t_given_s,t_given_s",3
+nltk,3.8.1,nltk.translate.ibm2,translate/ibm2.py,Model2Counts,update_alignment,317,3,self.alignment_for_any_i[j],compiled,False,,"alignment,alignment_for_any_i",3
+nltk,3.8.1,nltk.translate.ibm3,translate/ibm3.py,Model3Counts,update_distortion,343,4,self.distortion[j],compiled,False,,"distortion,distortion_for_any_j",4
+nltk,3.8.1,nltk.translate.ibm5,translate/ibm5.py,IBMModel5,prob_t_a_given_s,446,106,self.trg_classes[alignment_info.trg_sentence[j]],fallback,,FunctionDef,,
+nltk,3.8.1,nltk.translate.ibm5,translate/ibm5.py,Slots,occupy,646,5,self._slots[position],compiled,False,,_slots,2
+nltk,3.8.1,nltk.translate.ibm_model,translate/ibm_model.py,AlignmentInfo,fertility_of_i,438,5,self.cepts[i],compiled,False,,cepts,2
+nltk,3.8.1,nltk.translate.ibm_model,translate/ibm_model.py,AlignmentInfo,is_head_word,444,7,self.alignment[j],compiled,False,,"alignment,cepts",3
+nltk,3.8.1,nltk.translate.ibm_model,translate/ibm_model.py,AlignmentInfo,center_of_cept,452,10,self.cepts[i],compiled,False,,cepts,3
+nltk,3.8.1,nltk.translate.ibm_model,translate/ibm_model.py,AlignmentInfo,previous_cept,463,18,self.alignment[j],compiled,True,,"alignment,fertility_of_i",5
+nltk,3.8.1,nltk.translate.ibm_model,translate/ibm_model.py,AlignmentInfo,previous_in_tablet,482,11,self.alignment[j],compiled,False,,"alignment,cepts",4
+matplotlib,3.8.4,matplotlib,__init__.py,RcParams,__setitem__,711,29,self.validate[key],compiled,True,,"_set,validate",14
+matplotlib,3.8.4,matplotlib._afm,_afm.py,AFM,get_bbox_char,366,4,self._metrics[c],compiled,False,,_metrics,4
+matplotlib,3.8.4,matplotlib._afm,_afm.py,AFM,get_name_char,430,5,self._metrics[c],compiled,False,,_metrics,4
+matplotlib,3.8.4,matplotlib._afm,_afm.py,AFM,get_width_char,436,7,self._metrics[c],compiled,False,,_metrics,4
+matplotlib,3.8.4,matplotlib._afm,_afm.py,AFM,get_width_from_char_name,444,3,self._metrics_by_name[name],compiled,False,,_metrics_by_name,2
+matplotlib,3.8.4,matplotlib._afm,_afm.py,AFM,get_height_char,448,5,self._metrics[c],compiled,False,,_metrics,4
+matplotlib,3.8.4,matplotlib._layoutgrid,_layoutgrid.py,LayoutGrid,add_child,164,3,"self.children[np.ix_(np.atleast_1d(i), np.atleast_1d(j))]",compiled,False,,children,2
+matplotlib,3.8.4,matplotlib._layoutgrid,_layoutgrid.py,LayoutGrid,edit_margin,250,18,self.margin_vals[todo],compiled,False,,"margin_vals,margins,solver",4
+matplotlib,3.8.4,matplotlib._layoutgrid,_layoutgrid.py,LayoutGrid,edit_margin_min,269,20,self.margin_vals[todo],compiled,True,,"edit_margin,margin_vals",3
+matplotlib,3.8.4,matplotlib._layoutgrid,_layoutgrid.py,LayoutGrid,edit_margins,290,15,self.margin_vals[todo],compiled,True,,"edit_margin,margin_vals",3
+matplotlib,3.8.4,matplotlib._layoutgrid,_layoutgrid.py,LayoutGrid,edit_all_margins_min,306,18,self.margin_vals[todo],compiled,True,,"edit_margin_min,margin_vals",3
+matplotlib,3.8.4,matplotlib._layoutgrid,_layoutgrid.py,LayoutGrid,get_margins,350,3,self.margin_vals[todo],compiled,False,,margin_vals,2
+matplotlib,3.8.4,matplotlib._layoutgrid,_layoutgrid.py,LayoutGrid,get_outer_bbox,354,14,self.lefts[cols[0]],compiled,False,,"bottoms,lefts,rights,tops",7
+matplotlib,3.8.4,matplotlib._layoutgrid,_layoutgrid.py,LayoutGrid,get_inner_bbox,369,23,self.lefts[cols[0]],compiled,False,,"bottoms,lefts,margins,rights,tops",15
+matplotlib,3.8.4,matplotlib._layoutgrid,_layoutgrid.py,LayoutGrid,get_bbox_for_cb,393,19,self.lefts[cols[0]],compiled,False,,"bottoms,lefts,margins,rights,tops",11
+matplotlib,3.8.4,matplotlib._layoutgrid,_layoutgrid.py,LayoutGrid,get_left_margin_bbox,413,17,self.bottoms[rows[-1]],compiled,False,,"bottoms,lefts,margins,tops",10
+matplotlib,3.8.4,matplotlib._layoutgrid,_layoutgrid.py,LayoutGrid,get_bottom_margin_bbox,431,18,self.lefts[cols[0]],compiled,False,,"bottoms,lefts,margins,rights",10
+matplotlib,3.8.4,matplotlib._layoutgrid,_layoutgrid.py,LayoutGrid,get_right_margin_bbox,450,17,self.bottoms[rows[-1]],compiled,False,,"bottoms,margins,rights,tops",10
+matplotlib,3.8.4,matplotlib._layoutgrid,_layoutgrid.py,LayoutGrid,get_top_margin_bbox,468,17,self.lefts[cols[0]],compiled,False,,"lefts,margins,rights,tops",10
+matplotlib,3.8.4,matplotlib._mathtext,_mathtext.py,Parser,space,2247,4,self._space_widths[toks['space']],compiled,True,,"_make_space,_space_widths",4
+matplotlib,3.8.4,matplotlib.animation,animation.py,MovieWriterRegistry,register,101,14,self._registered[name],fallback,,FunctionDef,,
+matplotlib,3.8.4,matplotlib.animation,animation.py,MovieWriterRegistry,is_available,116,17,self._registered[name],compiled,False,,_registered,3
+matplotlib,3.8.4,matplotlib.animation,animation.py,MovieWriterRegistry,__getitem__,144,5,self._registered[name],compiled,True,,"_registered,is_available",3
+matplotlib,3.8.4,matplotlib.axis,axis.py,Axis,get_major_ticks,1606,25,self.majorTicks[:numticks],compiled,True,,"_copy_tick_props,_get_tick,get_majorticklocs,majorTicks",8
+matplotlib,3.8.4,matplotlib.axis,axis.py,Axis,get_minor_ticks,1632,25,self.minorTicks[:numticks],compiled,True,,"_copy_tick_props,_get_tick,get_minorticklocs,minorTicks",8
+matplotlib,3.8.4,matplotlib.backend_managers,backend_managers.py,ToolManager,remove_tool,198,16,self._tools[name],compiled,True,,"_callbacks,_remove_keys,_tools,get_tool,trigger_tool",7
+matplotlib,3.8.4,matplotlib.backend_managers,backend_managers.py,ToolManager,add_tool,215,56,self._tools[name],compiled,True,,"_callbacks,_handle_toggle,_toggled,_tools,canvas,figure,update_keymap",18
+matplotlib,3.8.4,matplotlib.backend_managers,backend_managers.py,ToolManager,get_tool,360,28,self._tools[name],compiled,False,,_tools,4
+matplotlib,3.8.4,matplotlib.backend_tools,backend_tools.py,ToolViewsPositions,add_figure,477,11,self.views[figure],fallback,,lambda,"home_views,positions,views",
+matplotlib,3.8.4,matplotlib.backend_tools,backend_tools.py,ToolViewsPositions,clear,489,7,self.views[figure],compiled,True,,"home_views,positions,update_home_views,views",6
+matplotlib,3.8.4,matplotlib.backend_tools,backend_tools.py,ToolViewsPositions,push_current,528,13,self.views[figure],compiled,True,,"_axes_pos,figure,positions,views",7
+matplotlib,3.8.4,matplotlib.backend_tools,backend_tools.py,ToolViewsPositions,update_home_views,560,11,self.home_views[figure],compiled,False,,"figure,home_views",6
+matplotlib,3.8.4,matplotlib.backends._backend_tk,backends/_backend_tk.py,ToolbarTk,add_toolitem,993,15,self._toolitems[name],fallback,,lambda,,
+matplotlib,3.8.4,matplotlib.backends._backend_tk,backends/_backend_tk.py,ToolbarTk,toggle_toolitem,1025,8,self._toolitems[name],fallback,,iteration over state container,_toolitems,
+matplotlib,3.8.4,matplotlib.backends._backend_tk,backends/_backend_tk.py,ToolbarTk,remove_toolitem,1034,4,self._toolitems[name],fallback,,iteration over state container,,
+matplotlib,3.8.4,matplotlib.backends.backend_gtk3,backends/backend_gtk3.py,ToolbarGTK3,add_toolitem,402,23,self._toolitems[name],unresolved,,ImportError: The GTK3 backends require PyGObject,,
+matplotlib,3.8.4,matplotlib.backends.backend_gtk3,backends/backend_gtk3.py,ToolbarGTK3,toggle_toolitem,440,7,self._toolitems[name],unresolved,,ImportError: The GTK3 backends require PyGObject,,
+matplotlib,3.8.4,matplotlib.backends.backend_gtk3,backends/backend_gtk3.py,ToolbarGTK3,remove_toolitem,448,10,self._toolitems[name],unresolved,,ImportError: The GTK3 backends require PyGObject,,
+matplotlib,3.8.4,matplotlib.backends.backend_gtk4,backends/backend_gtk4.py,ToolbarGTK4,add_toolitem,424,23,self._toolitems[name],unresolved,,ImportError: The GTK4 backends require PyGObject,,
+matplotlib,3.8.4,matplotlib.backends.backend_gtk4,backends/backend_gtk4.py,ToolbarGTK4,toggle_toolitem,469,7,self._toolitems[name],unresolved,,ImportError: The GTK4 backends require PyGObject,,
+matplotlib,3.8.4,matplotlib.backends.backend_gtk4,backends/backend_gtk4.py,ToolbarGTK4,remove_toolitem,477,10,self._toolitems[name],unresolved,,ImportError: The GTK4 backends require PyGObject,,
+matplotlib,3.8.4,matplotlib.backends.backend_pdf,backends/backend_pdf.py,PdfFile,dviFontName,926,29,self.dviFontInfo[dvifont.texname],compiled,False,,"_internal_font_seq,dviFontInfo",4
+matplotlib,3.8.4,matplotlib.backends.backend_pdf,backends/backend_pdf.py,PdfFile,alphaState,1455,12,self.alphaStates[alpha],compiled,False,,"_alpha_state_seq,alphaStates",4
+matplotlib,3.8.4,matplotlib.backends.backend_pdf,backends/backend_pdf.py,PdfFile,hatchPattern,1535,17,self.hatchPatterns[hatch_style],compiled,False,,"_hatch_pattern_seq,hatchPatterns",11
+matplotlib,3.8.4,matplotlib.backends.backend_pdf,backends/backend_pdf.py,PdfFile,imageObject,1658,11,self._images[id(image)],compiled,True,,"_image_seq,_images,reserveObject",5
+matplotlib,3.8.4,matplotlib.backends.backend_pdf,backends/backend_pdf.py,PdfFile,recordXref,1906,2,self.xrefTable[id],compiled,False,,"fh,tell_base,xrefTable",4
+matplotlib,3.8.4,matplotlib.backends.backend_pdf,backends/backend_pdf.py,GraphicsContextPdf,capstyle_cmd,2498,2,self.capstyles[style],compiled,False,,capstyles,2
+matplotlib,3.8.4,matplotlib.backends.backend_pdf,backends/backend_pdf.py,GraphicsContextPdf,joinstyle_cmd,2501,2,self.joinstyles[style],compiled,False,,joinstyles,2
+matplotlib,3.8.4,matplotlib.backends.backend_ps,backends/backend_ps.py,RendererPS,create_hatch,354,33,self._hatches[hatch],error,,"IndentationError: unexpected indent (<unknown>, line 1)",,
+matplotlib,3.8.4,matplotlib.backends.backend_qt,backends/backend_qt.py,ToolbarQt,add_toolitem,923,21,self._toolitems[name],fallback,,FunctionDef,,
+matplotlib,3.8.4,matplotlib.backends.backend_qt,backends/backend_qt.py,ToolbarQt,toggle_toolitem,955,7,self._toolitems[name],fallback,,iteration over state container,_toolitems,
+matplotlib,3.8.4,matplotlib.backends.backend_qt,backends/backend_qt.py,ToolbarQt,remove_toolitem,963,4,self._toolitems[name],fallback,,iteration over state container,,
+matplotlib,3.8.4,matplotlib.backends.backend_svg,backends/backend_svg.py,RendererSVG,open_group,634,7,self._groupd[s],compiled,False,,"_groupd,writer",8
+matplotlib,3.8.4,matplotlib.backends.backend_wx,backends/backend_wx.py,RendererWx,get_wx_font,259,16,self.fontangles[prop.get_style()],unresolved,,ModuleNotFoundError: No module named 'wx',,
+matplotlib,3.8.4,matplotlib.backends.backend_wx,backends/backend_wx.py,ToolbarWx,add_toolitem,1171,44,self._groups[group],unresolved,,ModuleNotFoundError: No module named 'wx',,
+matplotlib,3.8.4,matplotlib.backends.backend_wx,backends/backend_wx.py,ToolbarWx,toggle_toolitem,1216,9,self._toolitems[name],unresolved,,ModuleNotFoundError: No module named 'wx',,
+matplotlib,3.8.4,matplotlib.backends.backend_wx,backends/backend_wx.py,ToolbarWx,remove_toolitem,1226,4,self._toolitems[name],unresolved,,ModuleNotFoundError: No module named 'wx',,
+matplotlib,3.8.4,matplotlib.cbook,cbook.py,CallbackRegistry,connect,215,13,self._func_cid_map[signal],compiled,False,,"_cid_gen,_func_cid_map,_remove_proxy,_signals,callbacks",11
+matplotlib,3.8.4,matplotlib.cbook,cbook.py,Stack,__getitem__,592,2,self._elements[ind],compiled,False,,_elements,2
+matplotlib,3.8.4,matplotlib.cm,cm.py,ColormapRegistry,__getitem__,89,5,self._cmaps[item],compiled,False,,_cmaps,2
+matplotlib,3.8.4,matplotlib.colors,colors.py,ColorSequenceRegistry,__getitem__,137,5,self._color_sequences[item],compiled,False,,_color_sequences,2
+matplotlib,3.8.4,matplotlib.colors,colors.py,ColorSequenceRegistry,register,153,33,self._color_sequences[name],compiled,False,,"_BUILTIN_COLOR_SEQUENCES,_color_sequences",3
+matplotlib,3.8.4,matplotlib.dviread,dviread.py,Vf,__getitem__,697,2,self._chars[code],compiled,False,,_chars,2
+matplotlib,3.8.4,matplotlib.dviread,dviread.py,PsfontsMap,__getitem__,896,15,self._parsed[texname],compiled,True,,"_filename,_parse_and_cache_line,_parsed,_unparsed",6
+matplotlib,3.8.4,matplotlib.projections,projections/__init__.py,ProjectionRegistry,get_projection_class,81,3,self._all_projection_types[name],compiled,False,,_all_projection_types,2
+matplotlib,3.8.4,matplotlib.rcsetup,rcsetup.py,ValidateInStrings,__call__,66,17,self.valid[s],compiled,True,,"_deprecated_since,ignorecase,key,valid",12
+matplotlib,3.8.4,matplotlib.sankey,sankey.py,Sankey,add,351,426,self.diagrams[prior],fallback,,FunctionDef,,
+matplotlib,3.8.4,matplotlib.spines,spines.py,Spines,__getitem__,565,17,self._dict[key],compiled,False,,_dict,9
+matplotlib,3.8.4,matplotlib.spines,spines.py,Spines,__setitem__,583,3,self._dict[key],compiled,False,,_dict,2
+matplotlib,3.8.4,matplotlib.streamplot,streamplot.py,StreamMask,__getitem__,403,2,self._mask[args],compiled,False,,_mask,2
+matplotlib,3.8.4,matplotlib.table,table.py,Cell,visible_edges,206,14,self._edge_aliases[value],unresolved,,descriptor or source mismatch,,
+matplotlib,3.8.4,matplotlib.table,table.py,Table,__getitem__,364,3,self._cells[position],compiled,False,,_cells,2
+matplotlib,3.8.4,matplotlib.ticker,ticker.py,FixedFormatter,__call__,284,12,self.seq[pos],compiled,False,,seq,5
+matplotlib,3.8.4,matplotlib.ticker,ticker.py,LinearLocator,tick_values,1800,11,"self.presets[vmin, vmax]",compiled,True,,"numticks,presets,raise_if_exceeds",7
+matplotlib,3.8.4,matplotlib.transforms,transforms.py,BboxBase,anchored,482,29,self.coefs[c],compiled,False,,"_points,bounds,coefs",7
+matplotlib,3.8.4,matplotlib.widgets,widgets.py,CheckButtons,set_active,1201,49,self._active_check_colors[index],fallback,,iteration over state container,"_active_check_colors,_background,_checks,_lines,ax,canvas,labels",
+matplotlib,3.8.4,matplotlib.widgets,widgets.py,RadioButtons,set_active,1814,32,self._active_colors[index],fallback,,iteration over state container,"_active_colors,_background,_buttons,_circles,_useblit,activecolor,ax,canvas,drawon,labels,value_selected",
+numpy,1.26.4,numpy.lib.user_array,lib/user_array.py,container,__getitem__,48,2,self.array[index],compiled,True,,"_rc,array",3
+numpy,1.26.4,numpy.lib.user_array,lib/user_array.py,container,__setitem__,51,2,self.array[index],compiled,False,,"array,dtype",3
+numpy,1.26.4,numpy.ma.core,ma/core.py,MaskedIterator,__setitem__,2664,4,self.dataiter[index],compiled,False,,"dataiter,maskiter",4
+numpy,1.26.4,numpy.ma.core,ma/core.py,MaskedArray,__getitem__,3217,125,self.data[indx],fallback,,FunctionDef,,
+numpy,1.26.4,numpy.ma.core,ma/core.py,MaskedArray,__setitem__,3347,68,self._data[indx],compiled,True,,"_data,_hardmask,_mask,dtype,shape",41
+numpy,1.26.4,numpy.ma.core,ma/core.py,MaskedArray,put,4770,84,self._mask[indices],compiled,True,,"_data,_hardmask,_mask",10
+numpy,1.26.4,numpy.ma.core,ma/core.py,mvoid,__getitem__,6375,21,self._data[indx],compiled,False,,"_data,_fill_value,_hardmask,_mask",10
+numpy,1.26.4,numpy.ma.core,ma/core.py,mvoid,__setitem__,6397,6,self._data[indx],compiled,False,,"_data,_hardmask,_mask",6
+numpy,1.26.4,numpy.ma.mrecords,ma/mrecords.py,MaskedRecords,__setitem__,326,8,self._mask[indx],compiled,True,,_mask,4
+pandas,2.2.2,pandas.core.arrays._mixins,core/arrays/_mixins.py,NDArrayBackedExtensionArray,__setitem__,259,4,self._ndarray[key],compiled,True,,"_ndarray,_validate_setitem_value",4
+pandas,2.2.2,pandas.core.arrays._mixins,core/arrays/_mixins.py,NDArrayBackedExtensionArray,__getitem__,278,21,self._ndarray[key],compiled,True,,"_box_func,_from_backing_data,_ndarray,ndim",16
+pandas,2.2.2,pandas.core.arrays._mixins,core/arrays/_mixins.py,NDArrayBackedExtensionArray,insert,441,26,self._ndarray[:loc],compiled,True,,"_from_backing_data,_ndarray,_validate_scalar",7
+pandas,2.2.2,pandas.core.arrays.arrow.array,core/arrays/arrow/array.py,ArrowExtensionArray,__getitem__,544,90,self._pa_array[item],compiled,True,,"_dtype,_pa_array,take",37
+pandas,2.2.2,pandas.core.arrays.arrow.array,core/arrays/arrow/array.py,ArrowExtensionArray,__setitem__,1804,78,self._pa_array[:key],compiled,True,,"_if_else,_maybe_convert_setitem_value,_pa_array,_replace_with_mask",29
+pandas,2.2.2,pandas.core.arrays.interval,core/arrays/interval.py,IntervalArray,__getitem__,717,18,self._left[key],compiled,True,,"_fill_value,_left,_right,_simple_new,closed,dtype",15
+pandas,2.2.2,pandas.core.arrays.interval,core/arrays/interval.py,IntervalArray,__setitem__,736,6,self._left[key],compiled,True,,"_left,_right,_validate_setitem_value",5
+pandas,2.2.2,pandas.core.arrays.masked,core/arrays/masked.py,BaseMaskedArray,__getitem__,184,11,self._mask[item],compiled,True,,"_data,_mask,_simple_new,dtype",10
+pandas,2.2.2,pandas.core.arrays.masked,core/arrays/masked.py,BaseMaskedArray,__setitem__,307,16,self._data[key],compiled,True,,"_coerce_to_array,_data,_mask,_validate_setitem_value,dtype",11
+pandas,2.2.2,pandas.core.base,core/base.py,SelectionMixin,__getitem__,232,15,self.obj[key],compiled,True,,"_gotitem,_selection,obj",11
+pandas,2.2.2,pandas.core.computation.scope,core/computation/scope.py,Scope,resolve,207,38,self.scope[key],compiled,False,,"has_resolvers,resolvers,scope,temps",8
+pandas,2.2.2,pandas.core.frame,core/frame.py,DataFrame,shift,5856,112,"self.iloc[:, :-periods]",fallback,,ImportFrom,empty,
+pandas,2.2.2,pandas.core.frame,core/frame.py,DataFrame,idxmin,11839,35,self.axes[axis],compiled,True,,"_constructor_sliced,_get_axis_number,_get_numeric_data,axes,empty",16
+pandas,2.2.2,pandas.core.frame,core/frame.py,DataFrame,idxmax,11876,35,self.axes[axis],compiled,True,,"_constructor_sliced,_get_axis_number,_get_numeric_data,axes,empty",16
+pandas,2.2.2,pandas.core.generic,core/generic.py,NDFrame,head,5819,75,self.iloc[:n],compiled,False,,iloc,4
+pandas,2.2.2,pandas.core.generic,core/generic.py,NDFrame,tail,5896,79,self.iloc[-n:],compiled,False,,iloc,8
+pandas,2.2.2,pandas.core.generic,core/generic.py,NDFrame,sample,5977,148,self.shape[axis],compiled,True,,"_get_axis_number,shape,take",5
+pandas,2.2.2,pandas.core.indexers.objects,core/indexers/objects.py,VariableOffsetWindowIndexer,get_window_bounds,202,75,self.index[num_values - 1],compiled,False,,"index,offset",38
+pandas,2.2.2,pandas.core.indexes.base,core/indexes/base.py,Index,reindex,4323,112,self.levels[level],compiled,True,,"_index_as_unique,_is_multi,_join_level,_wrap_reindex_result,equals,get_indexer,get_indexer_non_unique,is_unique,levels",24
+pandas,2.2.2,pandas.core.indexes.base,core/indexes/base.py,Index,asof_locs,5760,64,self._values[mask.argmax()],compiled,False,,_values,5
+pandas,2.2.2,pandas.core.interchange.dataframe,core/interchange/dataframe.py,PandasDataFrameXchg,get_column_by_name,71,2,self._df[name],compiled,False,,"_allow_copy,_df",3
+pandas,2.2.2,pandas.core.internals.array_manager,core/internals/array_manager.py,BaseArrayManager,set_axis,165,5,self._axes[axis],compiled,True,,"_axes,_normalize_axis,_validate_set_axis",4
+pandas,2.2.2,pandas.core.internals.array_manager,core/internals/array_manager.py,BaseArrayManager,take,548,24,self.shape_proper[axis],compiled,True,,"_axes,_normalize_axis,_reindex_indexer,shape_proper",6
+pandas,2.2.2,pandas.core.internals.array_manager,core/internals/array_manager.py,ArrayManager,get_slice,674,12,self.arrays[slobj],compiled,True,,"_axes,_normalize_axis,arrays",7
+pandas,2.2.2,pandas.core.internals.array_manager,core/internals/array_manager.py,ArrayManager,iget,687,6,self.arrays[i],compiled,False,,"_axes,arrays",4
+pandas,2.2.2,pandas.core.internals.array_manager,core/internals/array_manager.py,ArrayManager,iget_values,694,5,self.arrays[i],compiled,False,,arrays,2
+pandas,2.2.2,pandas.core.internals.array_manager,core/internals/array_manager.py,ArrayManager,iset,708,60,self.arrays[loc],fallback,,AnnAssign,"_axes,arrays",
+pandas,2.2.2,pandas.core.internals.array_manager,core/internals/array_manager.py,ArrayManager,column_setitem,769,19,self.arrays[loc],compiled,False,,"_axes,arrays",8
+pandas,2.2.2,pandas.core.internals.array_manager,core/internals/array_manager.py,SingleArrayManager,get_slice,1169,7,self.array[slobj],compiled,True,,"array,index,ndim",6
+pandas,2.2.2,pandas.core.internals.array_manager,core/internals/array_manager.py,SingleArrayManager,get_rows_with_mask,1177,4,self.array[indexer],compiled,True,,"array,index",6
+pandas,2.2.2,pandas.core.internals.base,core/internals/base.py,DataManager,reindex_axis,116,20,self.axes[axis],compiled,True,,"axes,reindex_indexer",3
+pandas,2.2.2,pandas.core.internals.blocks,core/internals/blocks.py,Block,slice_block_columns,325,9,self._mgr_locs[slc],compiled,True,,"_mgr_locs,_slice,ndim,refs",8
+pandas,2.2.2,pandas.core.internals.blocks,core/internals/blocks.py,Block,take_block_columns,336,13,self._mgr_locs[indices],compiled,True,,"_mgr_locs,_slice,ndim",6
+pandas,2.2.2,pandas.core.internals.blocks,core/internals/blocks.py,Block,iget,1253,8,self.values[i],compiled,False,,values,2
+pandas,2.2.2,pandas.core.internals.blocks,core/internals/blocks.py,Block,set_inplace,1269,17,self.values[locs],compiled,False,,values,5
+pandas,2.2.2,pandas.core.internals.blocks,core/internals/blocks.py,ExtensionBlock,slice_block_rows,2522,8,self.values[slicer],compiled,True,,"_mgr_locs,ndim,refs,values",7
+pandas,2.2.2,pandas.core.internals.managers,core/internals/managers.py,BaseBlockManager,set_axis,236,4,self.axes[axis],compiled,True,,"_validate_set_axis,axes",3
+pandas,2.2.2,pandas.core.internals.managers,core/internals/managers.py,BaseBlockManager,references_same_values,279,7,self.blocks[blkno],compiled,False,,blocks,4
+pandas,2.2.2,pandas.core.internals.managers,core/internals/managers.py,BaseBlockManager,setitem,372,44,self.blklocs[indexer[1]],compiled,True,,"_has_no_reference,_iset_split_block,apply,blklocs,blocks,copy,ndim",20
+pandas,2.2.2,pandas.core.internals.managers,core/internals/managers.py,BaseBlockManager,reindex_indexer,623,84,self.axes[axis],compiled,True,,"_slice_take_blocks_ax0,axes,blklocs,blknos,blocks,copy,ndim",23
+pandas,2.2.2,pandas.core.internals.managers,core/internals/managers.py,BaseBlockManager,take,869,32,self.shape[axis],compiled,True,,"axes,reindex_indexer,shape",4
+pandas,2.2.2,pandas.core.internals.managers,core/internals/managers.py,BlockManager,iget,1012,13,self.blocks[self.blknos[i]],compiled,False,,"axes,blklocs,blknos,blocks",7
+pandas,2.2.2,pandas.core.internals.managers,core/internals/managers.py,BlockManager,iget_values,1026,11,self.blocks[self.blknos[i]],compiled,False,,"blklocs,blknos,blocks",4
+pandas,2.2.2,pandas.core.internals.managers,core/internals/managers.py,BlockManager,iset,1066,149,self.blknos[loc],fallback,,FunctionDef,,
+pandas,2.2.2,pandas.core.internals.managers,core/internals/managers.py,BlockManager,column_setitem,1298,48,self.blknos[loc],compiled,True,,"_has_no_reference,_iset_split_block,blklocs,blknos,blocks,iget,iset",19
+pandas,2.2.2,pandas.core.internals.managers,core/internals/managers.py,SingleBlockManager,get_rows_with_mask,1954,19,self.index[indexer],compiled,True,,"_block,index",18
+pandas,2.2.2,pandas.core.series,core/series.py,Series,__getitem__,1095,59,self._values[key],compiled,True,,"_get_rows_with_mask,_get_value,_get_values_tuple,_get_with,_getitem_slice,_values,copy,index",15
+pandas,2.2.2,pandas.core.series,core/series.py,Series,__setitem__,1261,107,self.loc[key],compiled,True,,"_check_is_chained_assignment_possible,_maybe_update_cacher,_mgr,_set_values,_set_with,_set_with_engine,_where,dtype,iloc,index,loc",27
+pandas,2.2.2,pandas.io.excel._openpyxl,io/excel/_openpyxl.py,OpenpyxlReader,get_sheet_by_name,581,3,self.book[name],compiled,True,,"book,raise_if_bad_sheet_by_name",3
+pandas,2.2.2,pandas.io.formats.excel,io/formats/excel.py,CSSToExcelConverter,color_to_excel,461,16,self.NAMED_COLORS[val],compiled,True,,"NAMED_COLORS,_convert_hex_to_excel,_is_hex_color",4
+xarray,2023.6.0,xarray.backends.h5netcdf_,backends/h5netcdf_.py,H5NetCDFStore,prepare_variable,271,74,self.ds[name],fallback,,Import,,
+xarray,2023.6.0,xarray.backends.lru_cache,backends/lru_cache.py,LRUCache,__getitem__,53,6,self._cache[key],compiled,False,,"_cache,_lock",5
+xarray,2023.6.0,xarray.backends.lru_cache,backends/lru_cache.py,LRUCache,__setitem__,67,13,self._cache[key],compiled,True,,"_cache,_enforce_size_limit,_lock,_maxsize,_on_evict",11
+xarray,2023.6.0,xarray.backends.memory,backends/memory.py,InMemoryDataStore,prepare_variable,36,4,self._variables[k],compiled,False,,_variables,2
+xarray,2023.6.0,xarray.backends.memory,backends/memory.py,InMemoryDataStore,set_attribute,41,3,self._attributes[k],compiled,False,,_attributes,2
+xarray,2023.6.0,xarray.coding.strings,coding/strings.py,StackedBytesArray,__getitem__,235,6,self.array[key],compiled,False,,array,3
+xarray,2023.6.0,xarray.coding.variables,coding/variables.py,NativeEndiannessArray,__getitem__,111,2,self.array[key],compiled,False,,"array,dtype",3
+xarray,2023.6.0,xarray.coding.variables,coding/variables.py,BoolTypeArray,__getitem__,143,2,self.array[key],compiled,False,,"array,dtype",3
+xarray,2023.6.0,xarray.core.common,core/common.py,DataWithCoords,get_index,462,9,self._indexes[key],compiled,False,,"_indexes,dims,sizes",4
+xarray,2023.6.0,xarray.core.coordinates,core/coordinates.py,DatasetCoordinates,__getitem__,287,4,self._data[key],compiled,False,,_data,3
+xarray,2023.6.0,xarray.core.dataarray,core/dataarray.py,DataArray,__setitem__,825,16,self.coords[key],compiled,True,,"_item_key_to_dict,coords,variable",7
+xarray,2023.6.0,xarray.core.dataarray,core/dataarray.py,DataArray,to_unstacked_dataset,2835,64,self._indexes[dim],compiled,True,,"_indexes,sel",6
+xarray,2023.6.0,xarray.core.dataset,core/dataset.py,DataVariables,__getitem__,422,4,self._dataset[key],compiled,False,,_dataset,3
+xarray,2023.6.0,xarray.core.dataset,core/dataset.py,Dataset,dropna,5538,61,self.dims[dim],compiled,True,,"_variables,data_vars,dims,isel",13
+xarray,2023.6.0,xarray.core.dataset,core/dataset.py,Dataset,polyfit,7834,195,self.coords[w],fallback,,ImportFrom,,
+xarray,2023.6.0,xarray.core.groupby,core/groupby.py,GroupBy,__getitem__,799,5,self.groups[key],compiled,False,,"_group_dim,_obj,groups",4
+xarray,2023.6.0,xarray.core.indexes,core/indexes.py,PandasIndex,__getitem__,564,2,self.index[indexer],compiled,True,,"_replace,index",3
+xarray,2023.6.0,xarray.core.indexes,core/indexes.py,Indexes,is_multi,1197,5,self._id_coord_names[self._coord_name_id[key]],compiled,False,,"_coord_name_id,_id_coord_names",2
+xarray,2023.6.0,xarray.core.indexes,core/indexes.py,Indexes,get_all_coords,1203,30,self._id_coord_names[self._coord_name_id[key]],compiled,False,,"_coord_name_id,_id_coord_names,_indexes,_variables",6
+xarray,2023.6.0,xarray.core.indexes,core/indexes.py,Indexes,__getitem__,1337,2,self._indexes[key],compiled,False,,_indexes,2
+xarray,2023.6.0,xarray.core.indexing,core/indexing.py,ImplicitToExplicitIndexingAdapter,__getitem__,489,9,self.array[self.indexer_cls(key)],compiled,True,,"array,indexer_cls,ndim",10
+xarray,2023.6.0,xarray.core.indexing,core/indexing.py,CopyOnWriteArray,__getitem__,666,2,self.array[key],compiled,True,,array,3
+xarray,2023.6.0,xarray.core.indexing,core/indexing.py,CopyOnWriteArray,__setitem__,672,3,self.array[key],compiled,True,,"_ensure_copied,array",3
+xarray,2023.6.0,xarray.core.indexing,core/indexing.py,MemoryCachedArray,__getitem__,699,2,self.array[key],compiled,True,,array,3
+xarray,2023.6.0,xarray.core.indexing,core/indexing.py,MemoryCachedArray,__setitem__,705,2,self.array[key],compiled,False,,array,2
+xarray,2023.6.0,xarray.core.indexing,core/indexing.py,ArrayApiIndexingAdapter,__getitem__,1375,15,self.array[key.tuple],compiled,False,,array,9
+xarray,2023.6.0,xarray.core.indexing,core/indexing.py,ArrayApiIndexingAdapter,__setitem__,1391,8,self.array[key.tuple],compiled,False,,array,3
+xarray,2023.6.0,xarray.core.indexing,core/indexing.py,DaskIndexingAdapter,__getitem__,1416,35,self.array[key.tuple],compiled,False,,array,23
+xarray,2023.6.0,xarray.core.indexing,core/indexing.py,DaskIndexingAdapter,__setitem__,1452,13,self.array[key.tuple],compiled,False,,array,7
+xarray,2023.6.0,xarray.core.nputils,core/nputils.py,NumpyVIndexAdapter,__getitem__,148,3,self._array[key],compiled,False,,_array,2
+xarray,2023.6.0,xarray.core.nputils,core/nputils.py,NumpyVIndexAdapter,__setitem__,152,4,self._array[key],compiled,False,,_array,2
+xarray,2023.6.0,xarray.core.utils,core/utils.py,Frozen,__getitem__,454,2,self.mapping[key],compiled,False,,mapping,2
+xarray,2023.6.0,xarray.core.utils,core/utils.py,HybridMappingProxy,__getitem__,493,2,self.mapping[key],compiled,False,,mapping,2
+xarray,2023.6.0,xarray.core.utils,core/utils.py,OrderedSet,add,530,2,self._d[value],compiled,False,,_d,2
+xarray,2023.6.0,xarray.core.utils,core/utils.py,OrderedSet,discard,533,2,self._d[value],compiled,False,,_d,2
+xarray,2023.6.0,xarray.core.utils,core/utils.py,NDArrayMixin,__getitem__,601,2,self.array[key],compiled,False,,array,2
+xarray,2023.6.0,xarray.core.utils,core/utils.py,HiddenKeyDict,__setitem__,770,3,self._data[key],compiled,True,,"_data,_raise_if_hidden",3
+xarray,2023.6.0,xarray.core.utils,core/utils.py,HiddenKeyDict,__getitem__,774,3,self._data[key],compiled,True,,"_data,_raise_if_hidden",3
+xarray,2023.6.0,xarray.plot.facetgrid,plot/facetgrid.py,FacetGrid,map_dataset,605,63,self.data[hue],fallback,,ImportFrom,,
+xarray,2023.6.0,xarray.plot.facetgrid,plot/facetgrid.py,FacetGrid,add_quiverkey,739,14,self.data[u],compiled,False,,"_mappables,axs,data,quiverkey",7
+astropy,6.1.0,astropy.coordinates.baseframe,coordinates/baseframe.py,BaseCoordinateFrame,get_representation_cls,763,19,self._representation[which],compiled,False,,_representation,5
+astropy,6.1.0,astropy.coordinates.baseframe,coordinates/baseframe.py,BaseCoordinateFrame,__setitem__,1611,52,self._data[item],compiled,True,,"__class__,_data,cache,is_equivalent_frame,shape",15
+astropy,6.1.0,astropy.coordinates.polarization,coordinates/polarization.py,StokesCoord,__setitem__,244,2,self._data[item],compiled,True,,_data,3
+astropy,6.1.0,astropy.coordinates.sites,coordinates/sites.py,SiteRegistry,__getitem__,40,26,self._lowercase_names_to_locations[site_name.lower()],compiled,False,,_lowercase_names_to_locations,4
+astropy,6.1.0,astropy.coordinates.sky_coordinate,coordinates/sky_coordinate.py,SkyCoord,__setitem__,478,32,self._sky_coord_frame[item],compiled,True,,"__class__,_extra_frameattr_names,_sky_coord_frame,frame",7
+astropy,6.1.0,astropy.coordinates.transformations.graph,coordinates/transformations/graph.py,TransformGraph,add_transform,134,57,self._graph[fromsys],compiled,True,,"_graph,frame_set,invalidate_cache",4
+astropy,6.1.0,astropy.coordinates.transformations.graph,coordinates/transformations/graph.py,TransformGraph,remove_transform,192,51,self._graph[fromsys],compiled,True,,"_graph,invalidate_cache",14
+astropy,6.1.0,astropy.coordinates.transformations.graph,coordinates/transformations/graph.py,TransformGraph,find_shortest_path,244,103,self._shortestpaths[fromsys],compiled,False,,"_graph,_shortestpaths",13
+astropy,6.1.0,astropy.extern.configobj.configobj,extern/configobj/configobj.py,Section,__setitem__,567,57,self.comments[key],compiled,True,,"comments,defaults,depth,inline_comments,main,scalars,sections",22
+astropy,6.1.0,astropy.extern.configobj.configobj,extern/configobj/configobj.py,Section,rename,810,28,self.comments[oldkey],compiled,True,,"comments,inline_comments,scalars,sections",20
+astropy,6.1.0,astropy.extern.configobj.configobj,extern/configobj/configobj.py,Section,restore_default,1036,14,self.default_values[key],compiled,True,,"default_values,defaults",7
+astropy,6.1.0,astropy.extern.ply.lex,extern/ply/lex.py,Lexer,begin,263,9,self.lexstatere[state],compiled,False,,"lexeoff,lexerrorf,lexignore,lexre,lexretext,lexstate,lexstateeoff,lexstateerrorf,lexstateignore,lexstatere,lexstateretext",13
+astropy,6.1.0,astropy.extern.ply.yacc,extern/ply/yacc.py,YaccProduction,__getitem__,239,7,self.slice[n],compiled,False,,"slice,stack",7
+astropy,6.1.0,astropy.extern.ply.yacc,extern/ply/yacc.py,YaccProduction,__setitem__,247,2,self.slice[n],compiled,False,,slice,2
+astropy,6.1.0,astropy.extern.ply.yacc,extern/ply/yacc.py,YaccProduction,lineno,256,2,self.slice[n],compiled,False,,slice,2
+astropy,6.1.0,astropy.extern.ply.yacc,extern/ply/yacc.py,YaccProduction,set_lineno,259,2,self.slice[n],compiled,False,,slice,2
+astropy,6.1.0,astropy.extern.ply.yacc,extern/ply/yacc.py,YaccProduction,linespan,262,4,self.slice[n],compiled,False,,slice,3
+astropy,6.1.0,astropy.extern.ply.yacc,extern/ply/yacc.py,YaccProduction,lexpos,267,2,self.slice[n],compiled,False,,slice,2
+astropy,6.1.0,astropy.extern.ply.yacc,extern/ply/yacc.py,YaccProduction,set_lexpos,270,2,self.slice[n],compiled,False,,slice,2
+astropy,6.1.0,astropy.extern.ply.yacc,extern/ply/yacc.py,YaccProduction,lexspan,273,4,self.slice[n],compiled,False,,slice,3
+astropy,6.1.0,astropy.extern.ply.yacc,extern/ply/yacc.py,Production,__getitem__,1355,2,self.prod[index],compiled,False,,prod,2
+astropy,6.1.0,astropy.extern.ply.yacc,extern/ply/yacc.py,Production,lr_item,1359,14,self.Prodnames[p.prod[n + 1]],compiled,True,,"Prodnames,prod",7
+astropy,6.1.0,astropy.extern.ply.yacc,extern/ply/yacc.py,Grammar,__getitem__,1515,2,self.Productions[index],compiled,False,,Productions,2
+astropy,6.1.0,astropy.extern.ply.yacc,extern/ply/yacc.py,Grammar,set_precedence,1526,7,self.Precedence[term],compiled,False,,"Precedence,Productions",4
+astropy,6.1.0,astropy.extern.ply.yacc,extern/ply/yacc.py,Grammar,add_production,1551,76,self.Nonterminals[prodname],compiled,False,,"Nonterminals,Precedence,Prodmap,Prodnames,Productions,Terminals,UsedPrecedence",35
+astropy,6.1.0,astropy.extern.ply.yacc,extern/ply/yacc.py,Grammar,set_start,1635,8,self.Nonterminals[start],compiled,False,,"Nonterminals,Productions,Start",10
+astropy,6.1.0,astropy.extern.ply.yacc,extern/ply/yacc.py,Grammar,compute_follow,1875,42,self.Follow[start],fallback,,iteration over state container,"First,Follow",
+astropy,6.1.0,astropy.extern.ply.yacc,extern/ply/yacc.py,LRGeneratedTable,lr0_goto,2165,33,"self.lr_goto_cache[id(I), x]",compiled,True,,"lr0_closure,lr_goto_cache",12
+astropy,6.1.0,astropy.io.fits.column,io/fits/column.py,ColDefs,__getitem__,1752,9,self.columns[key],compiled,False,,"columns,names",8
+astropy,6.1.0,astropy.io.fits.fitsrec,io/fits/fitsrec.py,FITS_rec,field,689,48,self.columns[key],compiled,True,,"_cache_field,_convert_other,_convert_p,_converted,_load_variable_length_data,columns",25
+astropy,6.1.0,astropy.io.fits.hdu.groups,io/fits/hdu/groups.py,Group,par,38,18,self._unique[parname.upper()],fallback,,iteration over state container,"_unique,array,row",
+astropy,6.1.0,astropy.io.fits.hdu.groups,io/fits/hdu/groups.py,Group,setpar,57,27,self._unique[parname.upper()],compiled,False,,"_unique,array,row",12
+astropy,6.1.0,astropy.io.fits.hdu.groups,io/fits/hdu/groups.py,GroupData,par,250,18,self._unique[parname.upper()],fallback,,iteration over state container,_unique,
+astropy,6.1.0,astropy.io.fits.header,io/fits/header.py,Header,__getitem__,151,30,self._cards[self._cardindex(key)],compiled,True,,"__class__,_cardindex,_cards,_haswildcard,_wildcardmatch",16
+astropy,6.1.0,astropy.io.fits.header,io/fits/header.py,Header,__setitem__,182,41,self._cards[key],compiled,True,,"_cardindex,_cards,_modified,_set_slice,_update",31
+astropy,6.1.0,astropy.io.fits.header,io/fits/header.py,Header,set,892,85,self.comments[keyword],compiled,True,,"_cardindex,_cards,_keyword_indices,_relativeinsert,comments",27
+astropy,6.1.0,astropy.io.fits.header,io/fits/header.py,Header,append,1106,88,self._rvkc_indices[card.rawkeyword],compiled,True,,"_cards,_countblanks,_keyword_indices,_modified,_rvkc_indices,_updateindices,_useblanks",29
+astropy,6.1.0,astropy.io.fits.header,io/fits/header.py,Header,count,1304,19,self._keyword_indices[keyword],compiled,False,,_keyword_indices,4
+astropy,6.1.0,astropy.io.fits.header,io/fits/header.py,Header,insert,1360,95,self._rvkc_indices[card.rawkeyword],compiled,True,,"_cardindex,_cards,_keyword_indices,_modified,_rvkc_indices,_updateindices,_useblanks,append",27
+astropy,6.1.0,astropy.io.fits.header,io/fits/header.py,Header,remove,1456,27,self._keyword_indices[keyword],compiled,False,,_keyword_indices,7
+astropy,6.1.0,astropy.io.registry.core,io/registry/core.py,UnifiedInputRegistry,register_reader,75,34,"self._readers[data_format, data_class]",compiled,True,,"_delayed_docs_classes,_readers,_update__doc__",5
+astropy,6.1.0,astropy.io.registry.core,io/registry/core.py,UnifiedOutputRegistry,register_writer,258,34,"self._writers[data_format, data_class]",compiled,True,,"_delayed_docs_classes,_update__doc__,_writers",5
+astropy,6.1.0,astropy.io.votable.converters,io/votable/converters.py,Boolean,binparse_value,1261,5,self._binparse_mapping[value],compiled,False,,_binparse_mapping,2
+astropy,6.1.0,astropy.io.votable.ucd,io/votable/ucd.py,UCDWords,get_description,55,6,self._descriptions[name.lower()],compiled,False,,_descriptions,2
+astropy,6.1.0,astropy.io.votable.ucd,io/votable/ucd.py,UCDWords,normalize_capitalization,62,5,self._capitalization[name.lower()],compiled,False,,_capitalization,2
+astropy,6.1.0,astropy.io.votable.validator.result,io/votable/validator/result.py,Result,__getitem__,74,2,self._attributes[key],compiled,False,,_attributes,2
+astropy,6.1.0,astropy.io.votable.validator.result,io/votable/validator/result.py,Result,__setitem__,77,2,self._attributes[key],compiled,False,,_attributes,2
+astropy,6.1.0,astropy.modeling.bounding_box,modeling/bounding_box.py,ModelBoundingBox,__getitem__,679,7,self._intervals[self._get_index(key)],compiled,True,,"_get_index,_ignored,_intervals",5
+astropy,6.1.0,astropy.nddata.nduncertainty,nddata/nduncertainty.py,NDUncertainty,__getitem__,328,3,self.array[item],compiled,True,,"__class__,array,unit",4
+astropy,6.1.0,astropy.samp.client,samp/client.py,SAMPClient,bind_receive_notification,422,41,self._notification_bindings[mtype],compiled,True,,"_callable,_declare_subscriptions,_notification_bindings",5
+astropy,6.1.0,astropy.samp.client,samp/client.py,SAMPClient,bind_receive_call,464,42,self._call_bindings[mtype],compiled,True,,"_call_bindings,_callable,_declare_subscriptions",5
+astropy,6.1.0,astropy.samp.client,samp/client.py,SAMPClient,bind_receive_response,507,25,self._response_bindings[msg_tag],compiled,False,,"_callable,_response_bindings",3
+astropy,6.1.0,astropy.samp.client,samp/client.py,SAMPClient,unbind_receive_notification,533,21,self._notification_bindings[mtype],compiled,True,,"_callable,_declare_subscriptions,_notification_bindings",5
+astropy,6.1.0,astropy.samp.client,samp/client.py,SAMPClient,unbind_receive_call,555,21,self._call_bindings[mtype],compiled,True,,"_call_bindings,_callable,_declare_subscriptions",5
+astropy,6.1.0,astropy.samp.client,samp/client.py,SAMPClient,unbind_receive_response,577,13,self._response_bindings[msg_tag],compiled,False,,"_callable,_response_bindings",3
+astropy,6.1.0,astropy.table.column,table/column.py,Column,__setitem__,1363,14,self.data[index],compiled,True,,"_check_string_truncate,_encode_str,data,dtype,info",8
+astropy,6.1.0,astropy.table.groups,table/groups.py,BaseGroups,__getitem__,214,25,self.indices[item],compiled,False,,"indices,parent",18
+astropy,6.1.0,astropy.table.index,table/index.py,Index,replace_col,131,12,self.columns[self.col_position(prev_col.info.name)],compiled,True,,"col_position,columns",3
+astropy,6.1.0,astropy.table.sorted_array,table/sorted_array.py,SortedArray,shift_left,226,10,self.row_index[self.row_index > row],compiled,False,,row_index,2
+astropy,6.1.0,astropy.table.sorted_array,table/sorted_array.py,SortedArray,shift_right,237,10,self.row_index[self.row_index >= row],compiled,False,,row_index,2
+astropy,6.1.0,astropy.table.sorted_array,table/sorted_array.py,SortedArray,__getitem__,300,10,self.data[item],compiled,False,,"data,row_index",3
+astropy,6.1.0,astropy.table.table,table/table.py,Table,add_index,1063,36,self.columns[tuple(colnames)],compiled,False,,"columns,indices,primary_key",7
+astropy,6.1.0,astropy.table.table,table/table.py,Table,remove_indices,1100,21,self.columns[colname],fallback,,iteration over state container,columns,
+astropy,6.1.0,astropy.table.table,table/table.py,Table,__getitem__,2088,34,self.columns[item],compiled,True,,"Row,__class__,_copy_indices,_is_list_or_tuple_of_str,_new_from_slice,columns,groups,meta",22
+astropy,6.1.0,astropy.table.table,table/table.py,Table,__setitem__,2123,53,self.columns[item],compiled,True,,"_replace_column_warnings,_set_row,add_column,colnames,columns",14
+astropy,6.1.0,astropy.table.table,table/table.py,Table,field,2198,3,self.columns[item],compiled,False,,columns,2
+astropy,6.1.0,astropy.table.table,table/table.py,Table,add_column,2329,139,self.columns[name],fallback,,iteration over state container,"colnames,columns",
+astropy,6.1.0,astropy.table.table,table/table.py,Table,rename_column,3053,40,self.columns[name],compiled,True,,"columns,keys",3
+astropy,6.1.0,astropy.table.table_helpers,table/table_helpers.py,ArrayWrapper,__getitem__,178,8,self.data[item],compiled,True,,"__class__,__dict__,data,info",8
+astropy,6.1.0,astropy.table.table_helpers,table/table_helpers.py,ArrayWrapper,__setitem__,187,2,self.data[item],compiled,False,,data,2
+astropy,6.1.0,astropy.time.core,time/core.py,TimeBase,format,684,20,self.FORMATS[format],unresolved,,descriptor or source mismatch,,
+astropy,6.1.0,astropy.time.core,time/core.py,TimeBase,to_value,991,87,self.FORMATS[format],compiled,True,,"FORMATS,cache,format,out_subfmt,replicate",23
+astropy,6.1.0,astropy.uncertainty.core,uncertainty/core.py,ArrayDistribution,__getitem__,592,20,self.distribution[item.distribution],compiled,False,,"distribution,ndim",9
+astropy,6.1.0,astropy.uncertainty.core,uncertainty/core.py,ArrayDistribution,__setitem__,613,23,self.distribution[item.distribution],compiled,False,,"distribution,dtype",11
+astropy,6.1.0,astropy.units.quantity,units/quantity.py,QuantityIterator,__setitem__,127,2,self._dataiter[index],compiled,False,,"_dataiter,_quantity",3
+astropy,6.1.0,astropy.units.quantity,units/quantity.py,Quantity,__getitem__,1295,23,self.unit[key],compiled,True,,"__class__,_new_view,isscalar,unit,view",8
+astropy,6.1.0,astropy.units.quantity_helper.converters,units/quantity_helper/converters.py,UfuncHelpers,register_module,39,16,self.modules[module],compiled,False,,"_lock,modules",3
+astropy,6.1.0,astropy.units.structured,units/structured.py,StructuredUnit,__getitem__,212,3,self._units[item],compiled,False,,_units,2
+astropy,6.1.0,astropy.utils.masked.core,utils/masked/core.py,Masked,__setitem__,297,5,self.mask[item],compiled,True,,"_get_data_and_mask,mask,unmasked",4
+astropy,6.1.0,astropy.utils.masked.core,utils/masked/core.py,MaskedIterator,__setitem__,453,5,self._maskiter[index],compiled,False,,"_dataiter,_masked,_maskiter",5
+astropy,6.1.0,astropy.utils.xml.writer,utils/xml/writer.py,XMLWriter,get_indentation_spaces,301,6,self._indentation[:len(self._tags) + offset],compiled,False,,"_indentation,_tags",2
+astropy,6.1.0,astropy.visualization.wcsaxes.axislabels,visualization/wcsaxes/axislabels.py,AxisLabels,get_minpad,31,5,self._minpad[axis],compiled,False,,_minpad,3
+astropy,6.1.0,astropy.visualization.wcsaxes.coordinate_helpers,visualization/wcsaxes/coordinate_helpers.py,CoordinateHelper,add_tickable_gridline,1009,115,self.frame[name],fallback,,FunctionDef,,
+astropy,6.1.0,astropy.visualization.wcsaxes.coordinates_map,visualization/wcsaxes/coordinates_map.py,CoordinatesMap,__getitem__,115,5,self._coords[self._aliases[item.lower()]],compiled,False,,"_aliases,_coords",5
+astropy,6.1.0,astropy.visualization.wcsaxes.core,visualization/wcsaxes/core.py,WCSAxes,tick_params,806,83,self.coords[axis],fallback,,iteration over state container,,
+astropy,6.1.0,astropy.visualization.wcsaxes.ticklabels,visualization/wcsaxes/ticklabels.py,TickLabels,add,51,58,self.world[axis],compiled,False,,"_stale,angle,data,disp,text,world",7
+astropy,6.1.0,astropy.visualization.wcsaxes.ticks,visualization/wcsaxes/ticks.py,Ticks,add,125,5,self.world[axis],compiled,False,,"angle,disp,pixel,world",5
+astropy,6.1.0,astropy.visualization.wcsaxes.ticks,visualization/wcsaxes/ticks.py,Ticks,add_minor,134,7,self.minor_world[minor_axis],compiled,False,,"minor_angle,minor_disp,minor_pixel,minor_world",5
+gensim,4.3.2,gensim.corpora.dictionary,corpora/dictionary.py,Dictionary,__getitem__,84,24,self.id2token[tokenid],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.corpora.hashdictionary,corpora/hashdictionary.py,HashDictionary,restricted_hash,119,20,self.token2id[token],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.corpora.indexedcorpus,corpora/indexedcorpus.py,IndexedCorpus,__getitem__,157,32,self.index[docno],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.corpora.sharded_corpus,corpora/sharded_corpus.py,ShardedCorpus,load_shard,349,17,self.offsets[n],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.corpora.sharded_corpus,corpora/sharded_corpus.py,ShardedCorpus,get_by_offset,553,5,self.current_shard[offset - self.current_offset],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.interfaces,interfaces.py,TransformedCorpus,__getitem__,180,27,self.obj[self.corpus[docno]],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.models.atmodel,models/atmodel.py,AuthorTopicModel,get_author_topics,1124,58,self.author2id[author_name],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.models.doc2vec,models/doc2vec.py,Doc2Vec,__getitem__,659,19,self.wv[tag],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.models.ensemblelda,models/ensemblelda.py,EnsembleLda,__getitem__,1199,4,self.classic_model_representation[i],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.models.hdpmodel,models/hdpmodel.py,HdpModel,doc_e_step,579,105,"self.m_Elogbeta[:, doc_word_ids]",unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.models.hdpmodel,models/hdpmodel.py,HdpModel,update_lambda,685,41,"self.m_lambda[:, word_list]",unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.models.hdpmodel,models/hdpmodel.py,HdpTopicFormatter,show_topic,1097,52,"self.data[topic_id, :]",unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.models.keyedvectors,models/keyedvectors.py,KeyedVectors,set_vecattr,334,22,self.expandos[attr],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.models.keyedvectors,models/keyedvectors.py,KeyedVectors,get_vecattr,357,20,self.expandos[attr],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.models.keyedvectors,models/keyedvectors.py,KeyedVectors,add_vector,526,39,self.key_to_index[key],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.models.keyedvectors,models/keyedvectors.py,KeyedVectors,most_similar,776,83,self.norms[clip_start:clip_end],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.models.keyedvectors,models/keyedvectors.py,KeyedVectors,evaluate_word_analogies,1285,120,self.index_to_key[:restrict_vocab],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.models.keyedvectors,models/keyedvectors.py,KeyedVectors,evaluate_word_pairs,1421,104,self.index_to_key[:restrict_vocab],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.models.lda_dispatcher,models/lda_dispatcher.py,Dispatcher,jobdone,255,18,self.workers[workerid],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.models.ldaseqmodel,models/ldaseqmodel.py,LdaSeqModel,print_topic,537,27,self.topic_chains[topic],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.models.ldaseqmodel,models/ldaseqmodel.py,sslm,compute_post_variance,747,62,self.variance[word],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.models.ldaseqmodel,models/ldaseqmodel.py,sslm,compute_post_mean,810,55,self.obs[word],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.models.ldaseqmodel,models/ldaseqmodel.py,sslm,compute_mean_deriv,1124,49,self.variance[word],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.models.ldaseqmodel,models/ldaseqmodel.py,sslm,compute_obs_deriv,1174,71,self.mean[word],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.models.lsi_dispatcher,models/lsi_dispatcher.py,Dispatcher,jobdone,236,19,self.workers[workerid],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.models.nmf,models/nmf.py,Nmf,get_topic_terms,341,28,"self._W[:, topicid]",unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.models.nmf,models/nmf.py,Nmf,get_term_topics,425,45,self._W[word_id],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.models.poincare,models/poincare.py,PoincareKeyedVectors,most_similar,1110,62,self.index_to_key[:restrict_vocab],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.topic_coherence.text_analysis,topic_coherence/text_analysis.py,BaseAnalyzer,get_occurrences,134,3,self.id2contiguous[word_id],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.topic_coherence.text_analysis,topic_coherence/text_analysis.py,BaseAnalyzer,get_co_occurrences,141,3,self.id2contiguous[word_id1],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.topic_coherence.text_analysis,topic_coherence/text_analysis.py,UsesDictionary,get_occurrences,194,7,self.token2id[word],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+gensim,4.3.2,gensim.topic_coherence.text_analysis,topic_coherence/text_analysis.py,WordVectorsAccumulator,get_occurrences,619,7,self.token2id[word],unresolved,,ImportError: cannot import name 'triu' from 'scipy.linalg' (E:\software\Anaconda\Lib\site-packages\scipy\linalg\__init__.py),,
+dask,2024.5.0,dask.array.core,array/core.py,Array,__getitem__,1947,59,self.dtype[index],fallback,,ImportFrom,chunks,
+dask,2024.5.0,dask.backends,backends.py,CreationDispatch,register_backend,80,12,self._lookup[name],compiled,False,,"_entrypoint_class,_lookup",4
+dask,2024.5.0,dask.backends,backends.py,CreationDispatch,dispatch,93,14,self._lookup[backend],compiled,True,,"_entrypoint_root,_lookup,_module_name,register_backend",6
+dask,2024.5.0,dask.blockwise,blockwise.py,BlockwiseDepDict,__getitem__,163,14,self.mapping[idx],compiled,False,,"mapping,numblocks",5
+dask,2024.5.0,dask.blockwise,blockwise.py,Blockwise,__getitem__,491,2,self._dict[key],compiled,False,,_dict,2
+dask,2024.5.0,dask.dataframe.core,dataframe/core.py,Series,__getitem__,4260,7,self.loc[key],compiled,True,,"_meta,divisions,loc",8
+dask,2024.5.0,dask.dataframe.core,dataframe/core.py,DataFrame,__getitem__,5144,57,self._meta[_extract_meta(key)],fallback,,ImportFrom,"_meta,divisions,loc",
+dask,2024.5.0,dask.dataframe.io.csv,dataframe/io/csv.py,CSVFunctionWrapper,project_columns,75,25,self.head[columns + [self.colname]],compiled,True,,"colname,columns,dtypes,enforce,full_columns,head,header,kwargs,reader",17
+dask,2024.5.0,dask.highlevelgraph,highlevelgraph.py,MaterializedLayer,__getitem__,325,2,self.mapping[k],compiled,False,,mapping,2
+dask,2024.5.0,dask.highlevelgraph,highlevelgraph.py,HighLevelGraph,__getitem__,508,21,self.layers[key],compiled,False,,layers,4
+dask,2024.5.0,dask.layers,layers.py,ArrayOverlapLayer,__getitem__,134,2,self._dict[key],compiled,False,,_dict,2
+dask,2024.5.0,dask.layers,layers.py,SimpleShuffleLayer,__getitem__,426,2,self._dict[key],compiled,False,,_dict,2
+dask,2024.5.0,dask.layers,layers.py,BroadcastJoinLayer,__getitem__,795,2,self._dict[key],compiled,False,,_dict,2
+dask,2024.5.0,dask.layers,layers.py,DataFrameTreeReduction,__getitem__,1297,2,self._dict[key],compiled,False,,_dict,2
+dask,2024.5.0,dask.utils,utils.py,Dispatch,register,718,12,self._lookup[type],fallback,,FunctionDef,,
+dask,2024.5.0,dask.utils,utils.py,Dispatch,register_lazy,731,11,self._lazy[toplevel],fallback,,FunctionDef,,

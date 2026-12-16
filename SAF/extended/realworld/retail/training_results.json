@@ -1,0 +1,361 @@
+{
+  "data": {
+    "raw_lines": 541909,
+    "eligible": 397924,
+    "excluded_first_reason": {
+      "cancellation": 9288,
+      "missing_customer": 134697,
+      "nonpositive_quantity": 0
+    },
+    "distinct_customers": 4339,
+    "distinct_skus": 3665,
+    "url": "https://archive.ics.uci.edu/static/public/352/online+retail.zip",
+    "sha256": "f5385cbb54bbebf7196389109c6b0621faab0c304e3702548165e71c84aede8b",
+    "workbook_sha256": "43465a06f2ccf7c8b5bd2892bc7defb52f97487934fe93b16ae4c3936424676d"
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "dimensions": 64,
+  "page_bytes": 4096,
+  "scalar": "float64",
+  "sgd_rate": 0.015,
+  "l2": 0.01,
+  "global_intercept_rate_ratio": 0.2,
+  "chronological_epochs": 1,
+  "repetitions": 3,
+  "python": "3.12.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 143 Stepping 8, GenuineIntel",
+  "numpy": "1.26.4",
+  "numba": "0.59.1",
+  "openpyxl": "3.1.2",
+  "cpu_affinity": [
+    0
+  ],
+  "blas": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libopenblas",
+      "filepath": "E:\\software\\Anaconda\\Lib\\site-packages\\numpy.libs\\libopenblas64__v0.3.23-293-gc2f4bdbb-gcc_10_3_0-2bde3a66a51006b2b53eb373ff767a3f.dll",
+      "version": "0.3.23.dev",
+      "threading_layer": "pthreads",
+      "architecture": "Cooperlake"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libopenblas",
+      "filepath": "E:\\software\\Anaconda\\Lib\\site-packages\\scipy.libs\\libopenblas_v0.3.27--3aa239bc726cfb0bd8e5330d8d4c15c6.dll",
+      "version": "0.3.27",
+      "threading_layer": "pthreads",
+      "architecture": "Cooperlake"
+    }
+  ],
+  "jit_warmup_ns": 673875700,
+  "traces_sha256": "d7c308bd1a649af4b48a1f03f579162b549b0c7036111e291dcda64be7cf00a1",
+  "rows": [
+    {
+      "seed": 0,
+      "train": 63621,
+      "test": 15925,
+      "train_start": "2010-12-01T08:26:00",
+      "train_stop": "2011-02-24T09:08:00",
+      "test_start": "2011-02-24T09:28:00",
+      "test_stop": "2011-03-16T11:57:00",
+      "sorted_offsets": [
+        0,
+        63621,
+        79546
+      ],
+      "train_customers": 1604,
+      "train_skus": 2747,
+      "unknown_test_customer": 7298,
+      "unknown_test_sku": 391,
+      "model": {
+        "rmse": 0.735915350578626,
+        "mae": 0.5688812443132425
+      },
+      "train_mean": {
+        "rmse": 0.9568356758893444,
+        "mae": 0.7728398829458777
+      },
+      "train_mean_log_quantity": 1.8983673444501203,
+      "prediction_sha256": "3016c7a3ea58dc9e3a914cbf47999d2367dfef55e56d833f1caa59b12225ce78",
+      "final_numpy_state_sha256": "ff4e960e32cc986e8494960641b8adb23e4df979b021476cdb219b7c6d410563",
+      "max_absolute_discrepancy": {
+        "step_predictions": 8.881784197001252e-16,
+        "intercept": 0.0,
+        "table": 3.3306690738754696e-16,
+        "test_predictions": 4.440892098500626e-16
+      },
+      "train_ns": {
+        "numpy": [
+          760136100,
+          747340900,
+          745952600
+        ],
+        "numba": [
+          4830500,
+          4806800,
+          4854200
+        ]
+      },
+      "median_train_seconds": {
+        "numpy": 0.7473409,
+        "numba": 0.0048305
+      },
+      "median_training_lines_per_second": {
+        "numpy": 85129.82495672323,
+        "numba": 13170686.264361868
+      },
+      "throughput_speedup": 154.7129489700859,
+      "rows_of_512_bytes": 4351,
+      "distinct_pages": 544,
+      "page_references": 127242
+    },
+    {
+      "seed": 1,
+      "train": 63673,
+      "test": 15940,
+      "train_start": "2011-03-16T12:12:00",
+      "train_stop": "2011-05-27T10:37:00",
+      "test_start": "2011-05-27T10:41:00",
+      "test_stop": "2011-06-15T12:55:00",
+      "sorted_offsets": [
+        79546,
+        143219,
+        159159
+      ],
+      "train_customers": 1772,
+      "train_skus": 2691,
+      "unknown_test_customer": 5654,
+      "unknown_test_sku": 657,
+      "model": {
+        "rmse": 0.790859254192897,
+        "mae": 0.6198958025864867
+      },
+      "train_mean": {
+        "rmse": 0.9794578187356341,
+        "mae": 0.8006457228693397
+      },
+      "train_mean_log_quantity": 1.95934149308643,
+      "prediction_sha256": "dc4df6c8274e00b40c692b23dda5a39804c58e9885de23d38ee224697ffd2933",
+      "final_numpy_state_sha256": "57c465120d41ca7c8225d548b82b464427f31536343c832e1bae08672ddd5d69",
+      "max_absolute_discrepancy": {
+        "step_predictions": 4.440892098500626e-16,
+        "intercept": 0.0,
+        "table": 5.551115123125783e-17,
+        "test_predictions": 0.0
+      },
+      "train_ns": {
+        "numpy": [
+          755339300,
+          748328300,
+          747471300
+        ],
+        "numba": [
+          5959600,
+          5316000,
+          4963400
+        ]
+      },
+      "median_train_seconds": {
+        "numpy": 0.7483283,
+        "numba": 0.005316
+      },
+      "median_training_lines_per_second": {
+        "numpy": 85086.9865538962,
+        "numba": 11977614.747930774
+      },
+      "throughput_speedup": 140.7690556809631,
+      "rows_of_512_bytes": 4463,
+      "distinct_pages": 558,
+      "page_references": 127346
+    },
+    {
+      "seed": 2,
+      "train": 63675,
+      "test": 15920,
+      "train_start": "2011-06-15T13:05:00",
+      "train_stop": "2011-08-25T14:23:00",
+      "test_start": "2011-08-25T14:34:00",
+      "test_stop": "2011-09-12T12:19:00",
+      "sorted_offsets": [
+        159159,
+        222834,
+        238754
+      ],
+      "train_customers": 1670,
+      "train_skus": 2708,
+      "unknown_test_customer": 5661,
+      "unknown_test_sku": 453,
+      "model": {
+        "rmse": 0.7995645276592728,
+        "mae": 0.6235294792040287
+      },
+      "train_mean": {
+        "rmse": 1.001064404900737,
+        "mae": 0.824147120470273
+      },
+      "train_mean_log_quantity": 2.0202891717012634,
+      "prediction_sha256": "87c31e46e350a15a30a4222c395ba938cb8a1dd27db5ceb4f9c1bb1abfa04881",
+      "final_numpy_state_sha256": "1fdd90da4bb5a7a13eb1ad0903fd16f4f1ffb3a0865ff42f190a098c6f09a277",
+      "max_absolute_discrepancy": {
+        "step_predictions": 8.881784197001252e-16,
+        "intercept": 0.0,
+        "table": 5.551115123125783e-17,
+        "test_predictions": 0.0
+      },
+      "train_ns": {
+        "numpy": [
+          750102400,
+          747917200,
+          738875600
+        ],
+        "numba": [
+          5561400,
+          4823100,
+          4859400
+        ]
+      },
+      "median_train_seconds": {
+        "numpy": 0.7479172,
+        "numba": 0.0048594
+      },
+      "median_training_lines_per_second": {
+        "numpy": 85136.4295405962,
+        "numba": 13103469.564143721
+      },
+      "throughput_speedup": 153.91142939457546,
+      "rows_of_512_bytes": 4378,
+      "distinct_pages": 548,
+      "page_references": 127350
+    },
+    {
+      "seed": 3,
+      "train": 63646,
+      "test": 15920,
+      "train_start": "2011-09-12T12:20:00",
+      "train_stop": "2011-10-24T11:41:00",
+      "test_start": "2011-10-24T11:51:00",
+      "test_stop": "2011-11-02T12:18:00",
+      "sorted_offsets": [
+        238754,
+        302400,
+        318320
+      ],
+      "train_customers": 1707,
+      "train_skus": 2765,
+      "unknown_test_customer": 8098,
+      "unknown_test_sku": 248,
+      "model": {
+        "rmse": 0.7916915570303932,
+        "mae": 0.6285719670391683
+      },
+      "train_mean": {
+        "rmse": 0.9666353576741701,
+        "mae": 0.8011815458631761
+      },
+      "train_mean_log_quantity": 1.9524544966586075,
+      "prediction_sha256": "0cbb672ff4be3f1a4bdbba08de739016f6cbfa6f2fa4d592ba7ab6e1b96988bd",
+      "final_numpy_state_sha256": "638193adf03f86760fc75b08c262447b3b5f8de3c133dd1a044cd85f37718454",
+      "max_absolute_discrepancy": {
+        "step_predictions": 4.440892098500626e-16,
+        "intercept": 0.0,
+        "table": 1.1102230246251565e-16,
+        "test_predictions": 4.440892098500626e-16
+      },
+      "train_ns": {
+        "numpy": [
+          735843500,
+          738560700,
+          742249400
+        ],
+        "numba": [
+          4908800,
+          5147800,
+          5188400
+        ]
+      },
+      "median_train_seconds": {
+        "numpy": 0.7385607,
+        "numba": 0.0051478
+      },
+      "median_training_lines_per_second": {
+        "numpy": 86175.7198832811,
+        "numba": 12363728.194568554
+      },
+      "throughput_speedup": 143.47113329966197,
+      "rows_of_512_bytes": 4472,
+      "distinct_pages": 559,
+      "page_references": 127292
+    },
+    {
+      "seed": 4,
+      "train": 63675,
+      "test": 15929,
+      "train_start": "2011-11-02T12:20:00",
+      "train_stop": "2011-12-01T14:54:00",
+      "test_start": "2011-12-01T14:55:00",
+      "test_stop": "2011-12-09T12:50:00",
+      "sorted_offsets": [
+        318320,
+        381995,
+        397924
+      ],
+      "train_customers": 1643,
+      "train_skus": 2687,
+      "unknown_test_customer": 5733,
+      "unknown_test_sku": 132,
+      "model": {
+        "rmse": 0.8095547696825519,
+        "mae": 0.6420167189141639
+      },
+      "train_mean": {
+        "rmse": 1.0154840698354064,
+        "mae": 0.8371054364612058
+      },
+      "train_mean_log_quantity": 1.7842074368699703,
+      "prediction_sha256": "3a9b986e95889fc57f496690b261969fb80e6e64a4c06905a30d410722d52251",
+      "final_numpy_state_sha256": "7fb362612b1e71bdf750af8270a1043d3093cded05c7917c52325e0f05a83e45",
+      "max_absolute_discrepancy": {
+        "step_predictions": 4.440892098500626e-16,
+        "intercept": 0.0,
+        "table": 5.551115123125783e-17,
+        "test_predictions": 2.220446049250313e-16
+      },
+      "train_ns": {
+        "numpy": [
+          741205200,
+          738829800,
+          738355700
+        ],
+        "numba": [
+          5279500,
+          4769300,
+          5121800
+        ]
+      },
+      "median_train_seconds": {
+        "numpy": 0.7388298,
+        "numba": 0.0051218
+      },
+      "median_training_lines_per_second": {
+        "numpy": 86183.58382404175,
+        "numba": 12432152.758795736
+      },
+      "throughput_speedup": 144.25198172517474,
+      "rows_of_512_bytes": 4330,
+      "distinct_pages": 542,
+      "page_references": 127350
+    }
+  ]
+}

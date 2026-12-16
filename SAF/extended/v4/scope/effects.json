@@ -1,0 +1,47 @@
+{
+  "MutableProbDist.update": {
+    "screen": "derived_index",
+    "calls": 320,
+    "changed": 320,
+    "covered": 320,
+    "missed": 0,
+    "overpredicted": 0,
+    "by_seed_missing": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "DisjointSet.add": {
+    "screen": "direct",
+    "calls": 160,
+    "changed": 90,
+    "covered": 160,
+    "missed": 0,
+    "overpredicted": 70,
+    "by_seed_missing": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "BinaryHeap.insert": {
+    "screen": "field_alias",
+    "calls": 160,
+    "changed": 141,
+    "covered": 19,
+    "missed": 141,
+    "overpredicted": 0,
+    "by_seed_missing": [
+      28,
+      29,
+      26,
+      28,
+      30
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+definition,query,direct_no_root,route,B,B_wins,us,us_wins,warm_us,warm_us_wins
+astropy.io.votable.ucd.UCDWords.get_description,UCDWords.get_description,1,selected,5.366462,5,0.750869,0,0.588612,0
+astropy.io.votable.ucd.UCDWords.normalize_capitalization,UCDWords.normalize_capitalization,1,selected,5.793121,5,0.731599,0,0.612435,0
+dask.highlevelgraph.MaterializedLayer.__getitem__,MaterializedLayer.__getitem__,1,selected,2.503883,5,1.08765,4,0.705424,0
+matplotlib.ticker.FixedFormatter.__call__,FixedFormatter.__call__,1,selected,38.053192,5,0.754046,0,0.680613,0
+networkx.classes.graph.Graph.get_edge_data,Graph.get_edge_data,1,selected,0.900314,1,0.677188,0,0.593764,0
+nltk.collocations.BigramCollocationFinder.score_ngram,BigramCollocationFinder.score_ngram,1,selected,13.156966,5,1.076305,5,0.680114,1
+nltk.collocations.TrigramCollocationFinder.score_ngram,TrigramCollocationFinder.score_ngram,1,selected,35.340305,5,1.731669,5,0.815682,1
+pandas.core.internals.array_manager.ArrayManager.iget_values,ArrayManager.iget_values,1,selected,1.649077,5,1.114795,3,0.738606,0
+scipy._lib._disjoint_set.DisjointSet.subset,DisjointSet.subset,1,while,1.0,0,0.942315,2,0.858626,1
+scipy.interpolate._polyint._Interpolator1D.__call__,interp1d.__call__,0,root,1.0,0,1.003157,3,0.989919,2
+skimage.transform._geometric.ProjectiveTransform.__call__,SimilarityTransform.__call__,0,root,1.0,0,0.995166,2,0.966148,2
+sklearn.base.BiclusterMixin.get_indices,SpectralCoclustering.get_indices,1,selected,1.077891,5,0.753634,0,0.733668,0
+sklearn.preprocessing._data.StandardScaler.transform,StandardScaler.transform,0,root,1.0,0,0.987609,2,0.999284,2
+statsmodels.regression.linear_model.RegressionModel.predict,OLS.predict,0,plan-TypeError,1.0,0,1.001614,3,1.023677,4
+xarray.core.nputils.NumpyVIndexAdapter.__getitem__,NumpyVIndexAdapter.__getitem__,1,selected,62.956384,5,0.975185,1,0.789829,0

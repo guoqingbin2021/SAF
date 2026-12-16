@@ -1,0 +1,69 @@
+{
+  "0": {
+    "faster_than_local_of_40": 10,
+    "any_baseline_faster_than_local_of_40": 5,
+    "strict_gt_half_percent_vs_best_of_40": 32,
+    "partial_apps_lte_geo_reduction_pct_vs_best": 69.26292301026658
+  },
+  "1": {
+    "faster_than_local_of_40": 8,
+    "any_baseline_faster_than_local_of_40": 4,
+    "strict_gt_half_percent_vs_best_of_40": 32,
+    "partial_apps_lte_geo_reduction_pct_vs_best": 69.9073153916367
+  },
+  "2": {
+    "faster_than_local_of_40": 10,
+    "any_baseline_faster_than_local_of_40": 5,
+    "strict_gt_half_percent_vs_best_of_40": 32,
+    "partial_apps_lte_geo_reduction_pct_vs_best": 69.06908794000218
+  },
+  "median_seed_lte_reduction_pct_by_phase": {
+    "RoiDetector/session": 68.042,
+    "RoiDetector/cold": 10.485,
+    "RoiDetector/interior": 81.382,
+    "RoiDetector/close": 80.096,
+    "KalmanTracker/session": 87.163,
+    "KalmanTracker/cold": 88.807,
+    "KalmanTracker/interior": 86.653,
+    "KalmanTracker/close": 89.364,
+    "SensorAnomaly/session": 25.168,
+    "SensorAnomaly/cold": 41.534,
+    "SensorAnomaly/interior": 0.753,
+    "SensorAnomaly/close": 0.678,
+    "KeywordSpotter/session": -0.017,
+    "KeywordSpotter/cold": -0.001,
+    "KeywordSpotter/interior": -0.047,
+    "KeywordSpotter/close": -0.045,
+    "ARMap/session": 73.922,
+    "ARMap/cold": 90.221,
+    "ARMap/interior": 70.904,
+    "ARMap/close": 63.251,
+    "Planner/session": 81.296,
+    "Planner/cold": 82.861,
+    "Planner/interior": 81.211,
+    "Planner/close": 82.113,
+    "TileEnhancer/session": 65.706,
+    "TileEnhancer/cold": 92.092,
+    "TileEnhancer/interior": 63.167,
+    "TileEnhancer/close": -450.344,
+    "IntentAssistant/session": 72.55,
+    "IntentAssistant/cold": 48.637,
+    "IntentAssistant/interior": 44.154,
+    "IntentAssistant/close": 49.877,
+    "OnlineLearner/session": 44.969,
+    "OnlineLearner/cold": 67.293,
+    "OnlineLearner/interior": 30.301,
+    "OnlineLearner/close": -0.888,
+    "HARClassifier/session": -0.052,
+    "HARClassifier/cold": -0.043,
+    "HARClassifier/interior": -0.054,
+    "HARClassifier/close": -0.066
+  },
+  "grid_seed_records": 252,
+  "grid_unique_coordinates": 84,
+  "input_sha256": {
+    "bench_final_s0.json": "6b3accb93971609033cfc3b9cd26158205e36f908c91d0c7de6f0de23c026de1",
+    "bench_final_s1.json": "6c158cb9bec8d0b2350cf0c26bf1db78c5fd7344e5970c9022815c42ca487f77",
+    "bench_final_s2.json": "88a127ac419ee1d447bccb196854e6f2765adc802562eba5be560c421f8e7b9f"
+  }
+}

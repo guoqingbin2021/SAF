@@ -1,0 +1,49 @@
+{
+  "method": "MiniBatchKMeans",
+  "client": [
+    25
+  ],
+  "worker": [
+    26
+  ],
+  "rates": {
+    "L300": [
+      300,
+      10
+    ],
+    "L200": [
+      200,
+      20
+    ],
+    "L100": [
+      100,
+      30
+    ]
+  },
+  "units": 39,
+  "before": {
+    "cpu_fraction": 0.15226048462381483,
+    "orders_per_s": 6130.283948199556,
+    "wall_s": 3.386466299998574
+  },
+  "sklearn": "1.4.2",
+  "numpy": "1.26.4",
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "sha": "8f1b2514ca22a5ade8fbb9cfa5727df95fa587f4c87b786e15c759fa66d95610",
+  "versions": {
+    "v4/library/mutable.py": "cbf7af204366784779cbbf8c13279ac1fa94a3090f11251c634710b918ce4c08",
+    "v4/library/news_data.py": "e285099bf08f3ba4dedaa4df87fd3b054f7db7d9f426a23c181ae03ea5311870",
+    "v5/library/meter.py": "ed4d40f7b7a4388f6751884529de55976b7ed396cfc2fdae8506b93a38e6526d",
+    "v6/link/train.py": "31c5797700cdd0f997fe7ef84d439b2c3de4c42f437777f92556505cdc0aa1a6"
+  },
+  "pools": [
+    1,
+    1,
+    1
+  ],
+  "after": {
+    "cpu_fraction": 0.13178288892305468,
+    "orders_per_s": 5487.984803261886,
+    "wall_s": 3.4384205999958795
+  }
+}
