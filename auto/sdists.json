@@ -1,0 +1,32 @@
+[
+ [
+  "cachetools",
+  "5.3.3",
+  "https://files.pythonhosted.org/packages/b3/4d/27a3e6dd09011649ad5210bdf963765bc8fa81a0827a4fc01bafd2705c5b/cachetools-5.3.3.tar.gz",
+  "ba29e2dfa0b8b556606f097407ed1aa62080ee108ab0dc5ec9d6a723a007d105"
+ ],
+ [
+  "cacheout",
+  "0.16.0",
+  "https://files.pythonhosted.org/packages/d1/60/ed4c4b27b2131a0b2cc461789be2cf06866644ca462cb34a5d8fca114c15/cacheout-0.16.0.tar.gz",
+  "ee264897cbaa089ae5f406da11952697d99fa7f3583cfab69fe8a00ff8e1952d"
+ ],
+ [
+  "sortedcollections",
+  "2.1.0",
+  "https://files.pythonhosted.org/packages/01/00/6d749cc1f88e7f95f5442a8abb195fa607094deba9e0475affbfb7fa8c04/sortedcollections-2.1.0.tar.gz",
+  "d8e9609d6c580a16a1224a3dc8965789e03ebc4c3e5ffd05ada54a2fed5dcacd"
+ ],
+ [
+  "intervaltree",
+  "3.1.0",
+  "https://files.pythonhosted.org/packages/50/fb/396d568039d21344639db96d940d40eb62befe704ef849b27949ded5c3bb/intervaltree-3.1.0.tar.gz",
+  "902b1b88936918f9b2a19e0e5eb7ccb430ae45cde4f39ea4b36932920d33952d"
+ ],
+ [
+  "more-itertools",
+  "10.1.0",
+  "https://files.pythonhosted.org/packages/2d/73/3557e45746fcaded71125c0a1c0f87616e8258c78391f0c365bf97bbfc99/more-itertools-10.1.0.tar.gz",
+  "626c369fa0eb37bac0291bce8259b332fd59ac792fa5497b59837309cd5b114a"
+ ]
+]

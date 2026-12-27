@@ -1,5 +1,0 @@
-method,units,client,worker,before,after
-SGDClassifier,0,29,30,0.999887379,0.999980134
-SGDClassifier,39,29,30,0.150855236,0.127407136
-MiniBatchKMeans,0,31,23,0.999893411,0.999797674
-MiniBatchKMeans,39,31,23,0.150572058,0.140605320

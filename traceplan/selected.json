@@ -1,0 +1,1193 @@
+{
+ "121": {
+  "cls": "Option",
+  "fn": "get_default",
+  "project": "click",
+  "rev": "8c95c73bd5ef89eac638f85f1904a104ba4b1a32",
+  "parent": "60cad4ad6583bf885c62d6f4597f3555d1ee1a0f",
+  "path": "src/click/core.py",
+  "fields": [
+   [
+    "flag_value",
+    "is_flag"
+   ],
+   [
+    "flag_value",
+    "is_bool_flag",
+    "is_flag"
+   ]
+  ],
+  "indirect": 0,
+  "sha": [
+   "ed6f0d86ce1a77b4c79718ca8e1cf7d4cfd8a223b2ab52d93d6d0d6fe431100f",
+   "25d1e9ac183534d015ac3b0508c07e7e8dc0343b2e9748ca7f91399dba2515a4"
+  ]
+ },
+ "123": {
+  "cls": "Option",
+  "fn": "get_default",
+  "project": "click",
+  "rev": "bb7be1f6a91f3fd1267d1a6d68771273d593f9c7",
+  "parent": "6c4a77ba24854dab793a8ff72110a0a24c403c9f",
+  "path": "src/click/core.py",
+  "fields": [
+   [
+    "flag_value",
+    "is_bool_flag",
+    "is_flag"
+   ],
+   [
+    "flag_value",
+    "is_flag"
+   ]
+  ],
+  "indirect": 0,
+  "sha": [
+   "76b1a24abe4cf66495f9f43b3e434087e64144551492d8379c6aa5309ac78cbc",
+   "edd6fdaabff0a976d0ae20c7083736e8e2b432c68b092b78cabcf5e0a9fb0044"
+  ]
+ },
+ "124": {
+  "cls": "Option",
+  "fn": "get_default",
+  "project": "click",
+  "rev": "6c4a77ba24854dab793a8ff72110a0a24c403c9f",
+  "parent": "5850ef97230f84c74d0234ab0f30f23b398a6eee",
+  "path": "src/click/core.py",
+  "fields": [
+   [
+    "flag_value",
+    "is_flag"
+   ],
+   [
+    "flag_value",
+    "is_bool_flag",
+    "is_flag"
+   ]
+  ],
+  "indirect": 0,
+  "sha": [
+   "edd6fdaabff0a976d0ae20c7083736e8e2b432c68b092b78cabcf5e0a9fb0044",
+   "76b1a24abe4cf66495f9f43b3e434087e64144551492d8379c6aa5309ac78cbc"
+  ]
+ },
+ "125": {
+  "cls": "Option",
+  "fn": "consume_value",
+  "project": "click",
+  "rev": "5850ef97230f84c74d0234ab0f30f23b398a6eee",
+  "parent": "ae46cfd6bc997804893adc799589248eadcdbc29",
+  "path": "src/click/core.py",
+  "fields": [
+   [
+    "callback",
+    "confirmation_prompt",
+    "flag_value",
+    "get_default",
+    "hide_input",
+    "is_bool_flag",
+    "is_flag",
+    "multiple",
+    "prompt",
+    "prompt_required",
+    "required",
+    "show_choices",
+    "show_default",
+    "type"
+   ],
+   [
+    "callback",
+    "confirmation_prompt",
+    "flag_value",
+    "hide_input",
+    "is_bool_flag",
+    "is_flag",
+    "multiple",
+    "prompt",
+    "prompt_required",
+    "required",
+    "show_choices",
+    "show_default",
+    "type"
+   ]
+  ],
+  "indirect": 1,
+  "sha": [
+   "780f4c19b26a30235a9840d7c184fecb4b1f9793e6eb69e8d3eefb6d41b92f7d",
+   "edd6fdaabff0a976d0ae20c7083736e8e2b432c68b092b78cabcf5e0a9fb0044"
+  ]
+ },
+ "126": {
+  "cls": "Option",
+  "fn": "get_help_extra",
+  "project": "click",
+  "rev": "5850ef97230f84c74d0234ab0f30f23b398a6eee",
+  "parent": "ae46cfd6bc997804893adc799589248eadcdbc29",
+  "path": "src/click/core.py",
+  "fields": [
+   [
+    "allow_from_autoenv",
+    "count",
+    "envvar",
+    "get_default",
+    "is_bool_flag",
+    "name",
+    "opts",
+    "required",
+    "secondary_opts",
+    "show_default",
+    "show_envvar",
+    "type"
+   ],
+   [
+    "allow_from_autoenv",
+    "count",
+    "envvar",
+    "flag_value",
+    "is_bool_flag",
+    "is_flag",
+    "name",
+    "opts",
+    "required",
+    "secondary_opts",
+    "show_default",
+    "show_envvar",
+    "type"
+   ]
+  ],
+  "indirect": 1,
+  "sha": [
+   "780f4c19b26a30235a9840d7c184fecb4b1f9793e6eb69e8d3eefb6d41b92f7d",
+   "edd6fdaabff0a976d0ae20c7083736e8e2b432c68b092b78cabcf5e0a9fb0044"
+  ]
+ },
+ "127": {
+  "cls": "Option",
+  "fn": "get_help_record",
+  "project": "click",
+  "rev": "5850ef97230f84c74d0234ab0f30f23b398a6eee",
+  "parent": "ae46cfd6bc997804893adc799589248eadcdbc29",
+  "path": "src/click/core.py",
+  "fields": [
+   [
+    "allow_from_autoenv",
+    "count",
+    "envvar",
+    "get_default",
+    "help",
+    "hidden",
+    "is_bool_flag",
+    "is_flag",
+    "make_metavar",
+    "name",
+    "opts",
+    "required",
+    "secondary_opts",
+    "show_default",
+    "show_envvar",
+    "type"
+   ],
+   [
+    "allow_from_autoenv",
+    "count",
+    "envvar",
+    "flag_value",
+    "help",
+    "hidden",
+    "is_bool_flag",
+    "is_flag",
+    "make_metavar",
+    "name",
+    "opts",
+    "required",
+    "secondary_opts",
+    "show_default",
+    "show_envvar",
+    "type"
+   ]
+  ],
+  "indirect": 1,
+  "sha": [
+   "780f4c19b26a30235a9840d7c184fecb4b1f9793e6eb69e8d3eefb6d41b92f7d",
+   "edd6fdaabff0a976d0ae20c7083736e8e2b432c68b092b78cabcf5e0a9fb0044"
+  ]
+ },
+ "129": {
+  "cls": "Option",
+  "fn": "consume_value",
+  "project": "click",
+  "rev": "8d4051e9e57be1bfb5421e3eb5a93b4b42077b0c",
+  "parent": "06f52a45782a0bd2cb9aa5f289afb68ac3b2b2e5",
+  "path": "src/click/core.py",
+  "fields": [
+   [
+    "confirmation_prompt",
+    "flag_value",
+    "get_default",
+    "hide_input",
+    "is_bool_flag",
+    "is_flag",
+    "multiple",
+    "process_value",
+    "prompt",
+    "prompt_required",
+    "required",
+    "show_choices",
+    "show_default",
+    "type"
+   ],
+   [
+    "callback",
+    "confirmation_prompt",
+    "flag_value",
+    "get_default",
+    "hide_input",
+    "is_bool_flag",
+    "is_flag",
+    "multiple",
+    "prompt",
+    "prompt_required",
+    "required",
+    "show_choices",
+    "show_default",
+    "type"
+   ]
+  ],
+  "indirect": 1,
+  "sha": [
+   "391323b90c3cbd04931d689faff1ca59d608065af619e9e0baebdfdd4ed4c20e",
+   "a6857ea0ea0724739626144dd7acda0f823e65ce9103ec9346e1de3f3e5c786b"
+  ]
+ },
+ "132": {
+  "cls": "Option",
+  "fn": "consume_value",
+  "project": "click",
+  "rev": "565f36d5bc4a15d304337b749e113fb4477b1843",
+  "parent": "5c1239b0116b66492cdd0848144ab3c78a04495a",
+  "path": "src/click/core.py",
+  "fields": [
+   [
+    "confirmation_prompt",
+    "flag_value",
+    "get_default",
+    "hide_input",
+    "is_bool_flag",
+    "multiple",
+    "process_value",
+    "prompt",
+    "prompt_required",
+    "required",
+    "show_choices",
+    "show_default",
+    "type"
+   ],
+   [
+    "confirmation_prompt",
+    "flag_value",
+    "get_default",
+    "hide_input",
+    "is_bool_flag",
+    "is_flag",
+    "multiple",
+    "process_value",
+    "prompt",
+    "prompt_required",
+    "required",
+    "show_choices",
+    "show_default",
+    "type"
+   ]
+  ],
+  "indirect": 0,
+  "sha": [
+   "814869352f5c14119d1175dd8ac1951be791bc67f8f514f215a831ba5ab0745c",
+   "a6453c5bd60e45f16c37fd64a3b35ff19890af3117fd60d9594b5c464e094955"
+  ]
+ },
+ "137": {
+  "cls": "Command",
+  "fn": "collect_usage_pieces",
+  "project": "click",
+  "rev": "b7c0ab471c339488766d9413349947b2a7b21543",
+  "parent": "ab21233fc8f9e29d4194956d643af8bc180c7153",
+  "path": "src/click/core.py",
+  "fields": [
+   [
+    "add_help_option",
+    "options_metavar",
+    "params"
+   ],
+   [
+    "_help_option",
+    "add_help_option",
+    "options_metavar",
+    "params"
+   ]
+  ],
+  "indirect": 1,
+  "sha": [
+   "0352812e5f537ce80630ddf422f413aa10445166f857f4c1a7099567c89c6240",
+   "4e879dd38af37e561489e92ac6cd3fafb1791b857b4f4e618a354135504dc704"
+  ]
+ },
+ "138": {
+  "cls": "Command",
+  "fn": "format_help",
+  "project": "click",
+  "rev": "b7c0ab471c339488766d9413349947b2a7b21543",
+  "parent": "ab21233fc8f9e29d4194956d643af8bc180c7153",
+  "path": "src/click/core.py",
+  "fields": [
+   [
+    "add_help_option",
+    "deprecated",
+    "epilog",
+    "get_help_option",
+    "get_help_option_names",
+    "help",
+    "options_metavar",
+    "params"
+   ],
+   [
+    "_help_option",
+    "add_help_option",
+    "deprecated",
+    "epilog",
+    "get_help_option",
+    "get_help_option_names",
+    "help",
+    "options_metavar",
+    "params"
+   ]
+  ],
+  "indirect": 1,
+  "sha": [
+   "0352812e5f537ce80630ddf422f413aa10445166f857f4c1a7099567c89c6240",
+   "4e879dd38af37e561489e92ac6cd3fafb1791b857b4f4e618a354135504dc704"
+  ]
+ },
+ "139": {
+  "cls": "Command",
+  "fn": "format_options",
+  "project": "click",
+  "rev": "b7c0ab471c339488766d9413349947b2a7b21543",
+  "parent": "ab21233fc8f9e29d4194956d643af8bc180c7153",
+  "path": "src/click/core.py",
+  "fields": [
+   [
+    "add_help_option",
+    "params"
+   ],
+   [
+    "_help_option",
+    "add_help_option",
+    "params"
+   ]
+  ],
+  "indirect": 1,
+  "sha": [
+   "0352812e5f537ce80630ddf422f413aa10445166f857f4c1a7099567c89c6240",
+   "4e879dd38af37e561489e92ac6cd3fafb1791b857b4f4e618a354135504dc704"
+  ]
+ },
+ "140": {
+  "cls": "Command",
+  "fn": "format_usage",
+  "project": "click",
+  "rev": "b7c0ab471c339488766d9413349947b2a7b21543",
+  "parent": "ab21233fc8f9e29d4194956d643af8bc180c7153",
+  "path": "src/click/core.py",
+  "fields": [
+   [
+    "add_help_option",
+    "get_help_option_names",
+    "options_metavar",
+    "params"
+   ],
+   [
+    "_help_option",
+    "add_help_option",
+    "get_help_option_names",
+    "options_metavar",
+    "params"
+   ]
+  ],
+  "indirect": 1,
+  "sha": [
+   "0352812e5f537ce80630ddf422f413aa10445166f857f4c1a7099567c89c6240",
+   "4e879dd38af37e561489e92ac6cd3fafb1791b857b4f4e618a354135504dc704"
+  ]
+ },
+ "142": {
+  "cls": "Command",
+  "fn": "get_params",
+  "project": "click",
+  "rev": "b7c0ab471c339488766d9413349947b2a7b21543",
+  "parent": "ab21233fc8f9e29d4194956d643af8bc180c7153",
+  "path": "src/click/core.py",
+  "fields": [
+   [
+    "add_help_option",
+    "params"
+   ],
+   [
+    "_help_option",
+    "add_help_option",
+    "params"
+   ]
+  ],
+  "indirect": 1,
+  "sha": [
+   "0352812e5f537ce80630ddf422f413aa10445166f857f4c1a7099567c89c6240",
+   "4e879dd38af37e561489e92ac6cd3fafb1791b857b4f4e618a354135504dc704"
+  ]
+ },
+ "147": {
+  "cls": "Command",
+  "fn": "to_info_dict",
+  "project": "click",
+  "rev": "b7c0ab471c339488766d9413349947b2a7b21543",
+  "parent": "ab21233fc8f9e29d4194956d643af8bc180c7153",
+  "path": "src/click/core.py",
+  "fields": [
+   [
+    "add_help_option",
+    "deprecated",
+    "epilog",
+    "help",
+    "hidden",
+    "name",
+    "params",
+    "short_help"
+   ],
+   [
+    "_help_option",
+    "add_help_option",
+    "deprecated",
+    "epilog",
+    "help",
+    "hidden",
+    "name",
+    "params",
+    "short_help"
+   ]
+  ],
+  "indirect": 1,
+  "sha": [
+   "0352812e5f537ce80630ddf422f413aa10445166f857f4c1a7099567c89c6240",
+   "4e879dd38af37e561489e92ac6cd3fafb1791b857b4f4e618a354135504dc704"
+  ]
+ },
+ "148": {
+  "cls": "Choice",
+  "fn": "convert",
+  "project": "click",
+  "rev": "4ece17a107d7b2e8bc3bd14356c2b53038fe41cf",
+  "parent": "8a47580a00f3404e7071b9ecfec3692a1e18309f",
+  "path": "src/click/types.py",
+  "fields": [
+   [
+    "case_sensitive",
+    "choices",
+    "fail"
+   ],
+   [
+    "case_sensitive",
+    "choices",
+    "fail",
+    "normalize_choice"
+   ]
+  ],
+  "indirect": 0,
+  "sha": [
+   "4704740031728bb85d6073901a905cb2b76f690e004e70bb4ce37c97bf8c0c05",
+   "4764da74923772667ee8e0a7e33a90eb1802272567797b0ba3e34eed36eaa8fd"
+  ]
+ },
+ "149": {
+  "cls": "Choice",
+  "fn": "get_invalid_choice_message",
+  "project": "click",
+  "rev": "4ece17a107d7b2e8bc3bd14356c2b53038fe41cf",
+  "parent": "8a47580a00f3404e7071b9ecfec3692a1e18309f",
+  "path": "src/click/types.py",
+  "fields": [
+   [
+    "choices"
+   ],
+   [
+    "case_sensitive",
+    "choices"
+   ]
+  ],
+  "indirect": 0,
+  "sha": [
+   "4704740031728bb85d6073901a905cb2b76f690e004e70bb4ce37c97bf8c0c05",
+   "4764da74923772667ee8e0a7e33a90eb1802272567797b0ba3e34eed36eaa8fd"
+  ]
+ },
+ "150": {
+  "cls": "Choice",
+  "fn": "get_metavar",
+  "project": "click",
+  "rev": "4ece17a107d7b2e8bc3bd14356c2b53038fe41cf",
+  "parent": "8a47580a00f3404e7071b9ecfec3692a1e18309f",
+  "path": "src/click/types.py",
+  "fields": [
+   [
+    "choices"
+   ],
+   [
+    "case_sensitive",
+    "choices"
+   ]
+  ],
+  "indirect": 0,
+  "sha": [
+   "4704740031728bb85d6073901a905cb2b76f690e004e70bb4ce37c97bf8c0c05",
+   "4764da74923772667ee8e0a7e33a90eb1802272567797b0ba3e34eed36eaa8fd"
+  ]
+ },
+ "151": {
+  "cls": "Choice",
+  "fn": "get_missing_message",
+  "project": "click",
+  "rev": "4ece17a107d7b2e8bc3bd14356c2b53038fe41cf",
+  "parent": "8a47580a00f3404e7071b9ecfec3692a1e18309f",
+  "path": "src/click/types.py",
+  "fields": [
+   [
+    "choices"
+   ],
+   [
+    "case_sensitive",
+    "choices"
+   ]
+  ],
+  "indirect": 0,
+  "sha": [
+   "4704740031728bb85d6073901a905cb2b76f690e004e70bb4ce37c97bf8c0c05",
+   "4764da74923772667ee8e0a7e33a90eb1802272567797b0ba3e34eed36eaa8fd"
+  ]
+ },
+ "154": {
+  "cls": "Argument",
+  "fn": "get_error_hint",
+  "project": "click",
+  "rev": "5961d31fb566f089ad468a5b26a32f1ebfa7f63e",
+  "parent": "fde47b4b4f978f179b9dff34583cb2b99021f482",
+  "path": "src/click/core.py",
+  "fields": [
+   [
+    "metavar",
+    "name",
+    "nargs",
+    "required",
+    "type"
+   ],
+   [
+    "deprecated",
+    "metavar",
+    "name",
+    "nargs",
+    "required",
+    "type"
+   ]
+  ],
+  "indirect": 1,
+  "sha": [
+   "d65ac83a8a440734db5bc0b11659d8ceaefcc190ce5fee75526f8aded53f6753",
+   "774c6938d7e9fe1e4f208a6e6783b19e152ae91a75dbdc16dc051604ead3c2cb"
+  ]
+ },
+ "155": {
+  "cls": "Argument",
+  "fn": "get_usage_pieces",
+  "project": "click",
+  "rev": "5961d31fb566f089ad468a5b26a32f1ebfa7f63e",
+  "parent": "fde47b4b4f978f179b9dff34583cb2b99021f482",
+  "path": "src/click/core.py",
+  "fields": [
+   [
+    "metavar",
+    "name",
+    "nargs",
+    "required",
+    "type"
+   ],
+   [
+    "deprecated",
+    "metavar",
+    "name",
+    "nargs",
+    "required",
+    "type"
+   ]
+  ],
+  "indirect": 1,
+  "sha": [
+   "d65ac83a8a440734db5bc0b11659d8ceaefcc190ce5fee75526f8aded53f6753",
+   "774c6938d7e9fe1e4f208a6e6783b19e152ae91a75dbdc16dc051604ead3c2cb"
+  ]
+ },
+ "156": {
+  "cls": "Argument",
+  "fn": "make_metavar",
+  "project": "click",
+  "rev": "5961d31fb566f089ad468a5b26a32f1ebfa7f63e",
+  "parent": "fde47b4b4f978f179b9dff34583cb2b99021f482",
+  "path": "src/click/core.py",
+  "fields": [
+   [
+    "metavar",
+    "name",
+    "nargs",
+    "required",
+    "type"
+   ],
+   [
+    "deprecated",
+    "metavar",
+    "name",
+    "nargs",
+    "required",
+    "type"
+   ]
+  ],
+  "indirect": 0,
+  "sha": [
+   "d65ac83a8a440734db5bc0b11659d8ceaefcc190ce5fee75526f8aded53f6753",
+   "774c6938d7e9fe1e4f208a6e6783b19e152ae91a75dbdc16dc051604ead3c2cb"
+  ]
+ },
+ "177": {
+  "cls": "Option",
+  "fn": "consume_value",
+  "project": "click",
+  "rev": "a6e0d2936891030f5092c9869c7391104f6721d9",
+  "parent": "1a4d8c1bb1e8f8e214ede7223bd2c05dc2ce006a",
+  "path": "src/click/core.py",
+  "fields": [
+   [
+    "confirmation_prompt",
+    "flag_value",
+    "get_default",
+    "hide_input",
+    "is_bool_flag",
+    "multiple",
+    "process_value",
+    "prompt",
+    "prompt_required",
+    "required",
+    "show_choices",
+    "type"
+   ],
+   [
+    "confirmation_prompt",
+    "flag_value",
+    "get_default",
+    "hide_input",
+    "is_bool_flag",
+    "multiple",
+    "process_value",
+    "prompt",
+    "prompt_required",
+    "required",
+    "show_choices",
+    "show_default",
+    "type"
+   ]
+  ],
+  "indirect": 1,
+  "sha": [
+   "db0d500de3b8f900dd505da9a48a3f7fffcc78549d0d05ca76d5862ad76711e7",
+   "26c9d1be87abff1af4afb3a890463b191b609a32908c5d480ac09280c333990f"
+  ]
+ },
+ "179": {
+  "cls": "Option",
+  "fn": "get_help_record",
+  "project": "click",
+  "rev": "99015e1456b6952054fda8312b40ea646737168d",
+  "parent": "e16088a8569597c55f108ea89af6245898249ec2",
+  "path": "src/click/core.py",
+  "fields": [
+   [
+    "allow_from_autoenv",
+    "count",
+    "default",
+    "envvar",
+    "get_default",
+    "help",
+    "hidden",
+    "is_bool_flag",
+    "is_flag",
+    "make_metavar",
+    "name",
+    "opts",
+    "required",
+    "secondary_opts",
+    "show_default",
+    "show_envvar",
+    "type"
+   ],
+   [
+    "allow_from_autoenv",
+    "count",
+    "envvar",
+    "get_default",
+    "help",
+    "hidden",
+    "is_bool_flag",
+    "is_flag",
+    "make_metavar",
+    "name",
+    "opts",
+    "required",
+    "secondary_opts",
+    "show_default",
+    "show_envvar",
+    "type"
+   ]
+  ],
+  "indirect": 0,
+  "sha": [
+   "a04386c021d842c8a7f899ea0aa58d42ac1b3c2536d83addf7cfc667bd55ddbd",
+   "db0d500de3b8f900dd505da9a48a3f7fffcc78549d0d05ca76d5862ad76711e7"
+  ]
+ },
+ "182": {
+  "cls": "Command",
+  "fn": "to_info_dict",
+  "project": "click",
+  "rev": "edcd2dc240f7f97ca5ef5b3c1f43c34234e2fee3",
+  "parent": "f5e47a6fc29c515c5c23bab297e1454c054844cb",
+  "path": "src/click/core.py",
+  "fields": [
+   [
+    "add_help_option",
+    "deprecated",
+    "epilog",
+    "help",
+    "hidden",
+    "params",
+    "short_help"
+   ],
+   [
+    "add_help_option",
+    "deprecated",
+    "epilog",
+    "help",
+    "hidden",
+    "name",
+    "params",
+    "short_help"
+   ]
+  ],
+  "indirect": 0,
+  "sha": [
+   "8faa045ad1a01a76bc25aac3e96c615e6367c4b9df463c178256c173ef23afb5",
+   "b9a676a97b7c895002ecdc81961360b3c4aa455b420972aac817320ba17f817d"
+  ]
+ },
+ "305": {
+  "cls": "Context",
+  "fn": "__getitem__",
+  "project": "jinja",
+  "rev": "06230b00223df9ca6fded118c53920000dd3a627",
+  "parent": "9d4689b04d53f233b8b9ab664edb2f7430d2bbde",
+  "path": "src/jinja2/runtime.py",
+  "fields": [
+   [
+    "_legacy_resolve_mode",
+    "environment",
+    "resolve"
+   ],
+   [
+    "_legacy_resolve_mode",
+    "environment",
+    "parent",
+    "resolve",
+    "vars"
+   ]
+  ],
+  "indirect": 0,
+  "sha": [
+   "2ac009bf3d207d83bbb741226c6df703f068e68d0674508e85694530ae301f53",
+   "9a5b6acb055c0255dac2ae21f7ad7e1f571cccd6a81e7df6b7d6e6a59c59cd83"
+  ]
+ },
+ "307": {
+  "cls": "Context",
+  "fn": "resolve",
+  "project": "jinja",
+  "rev": "06230b00223df9ca6fded118c53920000dd3a627",
+  "parent": "9d4689b04d53f233b8b9ab664edb2f7430d2bbde",
+  "path": "src/jinja2/runtime.py",
+  "fields": [
+   [
+    "_legacy_resolve_mode",
+    "environment",
+    "resolve"
+   ],
+   [
+    "_legacy_resolve_mode",
+    "environment",
+    "parent",
+    "resolve",
+    "vars"
+   ]
+  ],
+  "indirect": 0,
+  "sha": [
+   "2ac009bf3d207d83bbb741226c6df703f068e68d0674508e85694530ae301f53",
+   "9a5b6acb055c0255dac2ae21f7ad7e1f571cccd6a81e7df6b7d6e6a59c59cd83"
+  ]
+ },
+ "308": {
+  "cls": "Context",
+  "fn": "resolve_or_missing",
+  "project": "jinja",
+  "rev": "06230b00223df9ca6fded118c53920000dd3a627",
+  "parent": "9d4689b04d53f233b8b9ab664edb2f7430d2bbde",
+  "path": "src/jinja2/runtime.py",
+  "fields": [
+   [
+    "_legacy_resolve_mode",
+    "environment",
+    "resolve_or_missing"
+   ],
+   [
+    "_legacy_resolve_mode",
+    "environment",
+    "parent",
+    "resolve_or_missing",
+    "vars"
+   ]
+  ],
+  "indirect": 0,
+  "sha": [
+   "2ac009bf3d207d83bbb741226c6df703f068e68d0674508e85694530ae301f53",
+   "9a5b6acb055c0255dac2ae21f7ad7e1f571cccd6a81e7df6b7d6e6a59c59cd83"
+  ]
+ },
+ "496": {
+  "cls": "Specifier",
+  "fn": "__eq__",
+  "project": "packaging",
+  "rev": "f124fb7f2a18e41a5593f4c5c47d63db6f49f0d1",
+  "parent": "c1d2a9d8f5ca7cc11b7d2e902ed5ee3e255e8560",
+  "path": "src/packaging/specifiers.py",
+  "fields": [
+   [
+    "__class__",
+    "_spec",
+    "_spec_version"
+   ],
+   [
+    "__class__",
+    "_canonical_spec_cache",
+    "_spec",
+    "_spec_version"
+   ]
+  ],
+  "indirect": 1,
+  "sha": [
+   "c7c95fa9ee74797e85d55020074b0a6e0e1ddafebea98102b0a97ebd4cc5f328",
+   "910567689a116deba2d9761efaad9265ee4480f47ae3089229bb904eccd50790"
+  ]
+ },
+ "497": {
+  "cls": "Specifier",
+  "fn": "__hash__",
+  "project": "packaging",
+  "rev": "f124fb7f2a18e41a5593f4c5c47d63db6f49f0d1",
+  "parent": "c1d2a9d8f5ca7cc11b7d2e902ed5ee3e255e8560",
+  "path": "src/packaging/specifiers.py",
+  "fields": [
+   [
+    "_spec",
+    "_spec_version"
+   ],
+   [
+    "_canonical_spec_cache",
+    "_spec",
+    "_spec_version"
+   ]
+  ],
+  "indirect": 1,
+  "sha": [
+   "c7c95fa9ee74797e85d55020074b0a6e0e1ddafebea98102b0a97ebd4cc5f328",
+   "910567689a116deba2d9761efaad9265ee4480f47ae3089229bb904eccd50790"
+  ]
+ },
+ "500": {
+  "cls": "Specifier",
+  "fn": "_canonical_spec",
+  "project": "packaging",
+  "rev": "f124fb7f2a18e41a5593f4c5c47d63db6f49f0d1",
+  "parent": "c1d2a9d8f5ca7cc11b7d2e902ed5ee3e255e8560",
+  "path": "src/packaging/specifiers.py",
+  "fields": [
+   [
+    "_spec",
+    "_spec_version"
+   ],
+   [
+    "_canonical_spec_cache",
+    "_spec",
+    "_spec_version"
+   ]
+  ],
+  "indirect": 0,
+  "sha": [
+   "c7c95fa9ee74797e85d55020074b0a6e0e1ddafebea98102b0a97ebd4cc5f328",
+   "910567689a116deba2d9761efaad9265ee4480f47ae3089229bb904eccd50790"
+  ]
+ },
+ "667": {
+  "cls": "Result",
+  "fn": "excinfo",
+  "project": "pluggy",
+  "rev": "56085d7dd20aa200999c2c711e9dd9d1908cf577",
+  "parent": "313eace19509f6d5cff75836cad12a58e895c07e",
+  "path": "src/pluggy/_result.py",
+  "fields": [
+   [
+    "_exception"
+   ],
+   [
+    "_exception",
+    "_traceback"
+   ]
+  ],
+  "indirect": 0,
+  "sha": [
+   "7846a4fbb21ef3c6d193296c81b2f007a88ca20a2020c6617aaf16ddb22699cb",
+   "331bab28ae74314feadbaddc904619ac939be403a57a285c031105dea08d41fc"
+  ]
+ },
+ "669": {
+  "cls": "Result",
+  "fn": "force_result",
+  "project": "pluggy",
+  "rev": "56085d7dd20aa200999c2c711e9dd9d1908cf577",
+  "parent": "313eace19509f6d5cff75836cad12a58e895c07e",
+  "path": "src/pluggy/_result.py",
+  "fields": [
+   [
+    "_exception",
+    "_result"
+   ],
+   [
+    "_exception",
+    "_result",
+    "_traceback"
+   ]
+  ],
+  "indirect": 0,
+  "sha": [
+   "7846a4fbb21ef3c6d193296c81b2f007a88ca20a2020c6617aaf16ddb22699cb",
+   "331bab28ae74314feadbaddc904619ac939be403a57a285c031105dea08d41fc"
+  ]
+ },
+ "670": {
+  "cls": "Result",
+  "fn": "get_result",
+  "project": "pluggy",
+  "rev": "56085d7dd20aa200999c2c711e9dd9d1908cf577",
+  "parent": "313eace19509f6d5cff75836cad12a58e895c07e",
+  "path": "src/pluggy/_result.py",
+  "fields": [
+   [
+    "_exception",
+    "_result"
+   ],
+   [
+    "_exception",
+    "_result",
+    "_traceback"
+   ]
+  ],
+  "indirect": 0,
+  "sha": [
+   "7846a4fbb21ef3c6d193296c81b2f007a88ca20a2020c6617aaf16ddb22699cb",
+   "331bab28ae74314feadbaddc904619ac939be403a57a285c031105dea08d41fc"
+  ]
+ },
+ "823": {
+  "cls": "PromptBase",
+  "fn": "check_choice",
+  "project": "rich",
+  "rev": "855cdbe2ab8605217349dd0eedbc16b127c95998",
+  "parent": "7e2a39c962804837dd970fda9fe50fbf3feb132a",
+  "path": "rich/prompt.py",
+  "fields": [
+   [
+    "choices"
+   ],
+   [
+    "case_sensitive",
+    "choices"
+   ]
+  ],
+  "indirect": 0,
+  "sha": [
+   "0bc5e493bb18ac7b1a8bb65a8c0045413e711d1487165fac0aee8c6453219fcb",
+   "934094216fb7239e631a4f14dced5688485d17ac976b612259e46a461b895d60"
+  ]
+ },
+ "824": {
+  "cls": "PromptBase",
+  "fn": "process_response",
+  "project": "rich",
+  "rev": "855cdbe2ab8605217349dd0eedbc16b127c95998",
+  "parent": "7e2a39c962804837dd970fda9fe50fbf3feb132a",
+  "path": "rich/prompt.py",
+  "fields": [
+   [
+    "choices",
+    "illegal_choice_message",
+    "response_type",
+    "validate_error_message"
+   ],
+   [
+    "case_sensitive",
+    "choices",
+    "illegal_choice_message",
+    "response_type",
+    "validate_error_message"
+   ]
+  ],
+  "indirect": 0,
+  "sha": [
+   "0bc5e493bb18ac7b1a8bb65a8c0045413e711d1487165fac0aee8c6453219fcb",
+   "934094216fb7239e631a4f14dced5688485d17ac976b612259e46a461b895d60"
+  ]
+ },
+ "1252": {
+  "cls": "HTTPHeaders",
+  "fn": "add",
+  "project": "tornado",
+  "rev": "cb9789a02c9c1801d607d60f0244c77db7f5dbbb",
+  "parent": "5877407fe18e6725b3e58b8dce92bf75a2ed2897",
+  "path": "tornado/httputil.py",
+  "fields": [
+   [
+    "_as_list",
+    "_combined_cache",
+    "_last_key"
+   ],
+   [
+    "_as_list",
+    "_combined_cache"
+   ]
+  ],
+  "indirect": 0,
+  "sha": [
+   "806508355fc456c31e62f19072d222211918ee9c1d30a3ed4850dc948da2dcec",
+   "f1558f05c825eeb27de099d8f8cd304511e908e803128c7bdb76712db5fa2dc0"
+  ]
+ },
+ "1253": {
+  "cls": "HTTPHeaders",
+  "fn": "parse_line",
+  "project": "tornado",
+  "rev": "cb9789a02c9c1801d607d60f0244c77db7f5dbbb",
+  "parent": "5877407fe18e6725b3e58b8dce92bf75a2ed2897",
+  "path": "tornado/httputil.py",
+  "fields": [
+   [
+    "_as_list",
+    "_combined_cache",
+    "_last_key"
+   ],
+   [
+    "_as_list",
+    "_combined_cache"
+   ]
+  ],
+  "indirect": 0,
+  "sha": [
+   "806508355fc456c31e62f19072d222211918ee9c1d30a3ed4850dc948da2dcec",
+   "f1558f05c825eeb27de099d8f8cd304511e908e803128c7bdb76712db5fa2dc0"
+  ]
+ },
+ "1483": {
+  "cls": "Retry",
+  "fn": "get_retry_after",
+  "project": "urllib3",
+  "rev": "13f0bfd55e4468fe1ea9c6f809d3a87b0f93ebab",
+  "parent": "8c480bf87bcefd321b3a1ae47f04e908b6b2ed7b",
+  "path": "src/urllib3/util/retry.py",
+  "fields": [
+   [],
+   [
+    "retry_after_max"
+   ]
+  ],
+  "indirect": 1,
+  "sha": [
+   "6e3fb6614a9b9712e5bfc4c78397f1c30f83339e1709b8e0657210ef55e2a026",
+   "58e7081d56b129ff9d55bf3d9546e9bdca5e33bacd605fefb0ab0238ac35d19f"
+  ]
+ },
+ "1486": {
+  "cls": "Retry",
+  "fn": "parse_retry_after",
+  "project": "urllib3",
+  "rev": "13f0bfd55e4468fe1ea9c6f809d3a87b0f93ebab",
+  "parent": "8c480bf87bcefd321b3a1ae47f04e908b6b2ed7b",
+  "path": "src/urllib3/util/retry.py",
+  "fields": [
+   [],
+   [
+    "retry_after_max"
+   ]
+  ],
+  "indirect": 0,
+  "sha": [
+   "6e3fb6614a9b9712e5bfc4c78397f1c30f83339e1709b8e0657210ef55e2a026",
+   "58e7081d56b129ff9d55bf3d9546e9bdca5e33bacd605fefb0ab0238ac35d19f"
+  ]
+ },
+ "1523": {
+  "cls": "Headers",
+  "fn": "__repr__",
+  "project": "werkzeug",
+  "rev": "357681fc26dd46ec5b7c3c067732873f57db0bc8",
+  "parent": "1e775e391fbfc086254dd7a279cdd9e75e44d87c",
+  "path": "src/werkzeug/datastructures/headers.py",
+  "fields": [
+   [
+    "_list"
+   ],
+   []
+  ],
+  "indirect": 0,
+  "sha": [
+   "53fbc0355bd7d8235d2c03c067c0d612f05c78cedb87e382d9cd6a8d5f0460c4",
+   "09356f86a23ad3c80c000b60e62a1d5ed790cd341548e37a2570dac4198e9212"
+  ]
+ },
+ "1524": {
+  "cls": "Headers",
+  "fn": "__str__",
+  "project": "werkzeug",
+  "rev": "357681fc26dd46ec5b7c3c067732873f57db0bc8",
+  "parent": "1e775e391fbfc086254dd7a279cdd9e75e44d87c",
+  "path": "src/werkzeug/datastructures/headers.py",
+  "fields": [
+   [
+    "_list"
+   ],
+   []
+  ],
+  "indirect": 0,
+  "sha": [
+   "53fbc0355bd7d8235d2c03c067c0d612f05c78cedb87e382d9cd6a8d5f0460c4",
+   "09356f86a23ad3c80c000b60e62a1d5ed790cd341548e37a2570dac4198e9212"
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+  "river-0.20.1": [
+    "river-0.20.1-cp312-cp312-win_amd64.whl",
+    "c5318744a9a34e8c48ceba0109a694027f70b338d127e32602cb1d77f630f2b2"
+  ],
+  "river-0.21.2": [
+    "river-0.21.2-cp312-cp312-win_amd64.whl",
+    "7851e20f722b66896a7cdd0aec3e8620c3556501f0b377c2879f49d9e65bffa6"
+  ],
+  "river-0.22.0": [
+    "river-0.22.0-cp312-cp312-win_amd64.whl",
+    "673bb7ba229a6a8043e7ce6c1fc9451b0e22a0094676f20a4903cd612d087715"
+  ],
+  "river-0.23.0": [
+    "river-0.23.0-cp312-cp312-win_amd64.whl",
+    "5fcd6a74af1d70398b741915b5ed851cfd6685876f67ae875536e0d22e9436c5"
+  ],
+  "river-0.24.1": [
+    "river-0.24.1-cp312-cp312-win_amd64.whl",
+    "3ade793f3df7243601e1888996a1f4139b40b49a90f3f9d1cd3c18242c80c9ec"
+  ],
+  "river-0.25.0": [
+    "river-0.25.0-cp312-cp312-win_amd64.whl",
+    "0b54a0f28b4e6a0e7f55c64dea4ae45f0861257dd7f3a62a015ddf3b7e0c6515"
+  ],
+  "cachetools-5.3.3": [
+    "cachetools-5.3.3-py3-none-any.whl",
+    "0abad1021d3f8325b2fc1d2e9c8b9c9d57b04c3932657a72465447332c24d945"
+  ],
+  "cachetools-5.5.2": [
+    "cachetools-5.5.2-py3-none-any.whl",
+    "d26a22bcc62eb95c3beabd9f1ee5e820d3d2704fe2967cbe350e20c8ffcd3f0a"
+  ],
+  "cachetools-6.0.0": [
+    "cachetools-6.0.0-py3-none-any.whl",
+    "82e73ba88f7b30228b5507dce1a1f878498fc669d972aef2dde4f3a3c24f103e"
+  ],
+  "cachetools-6.2.1": [
+    "cachetools-6.2.1-py3-none-any.whl",
+    "09868944b6dde876dfd44e1d47e18484541eaf12f26f29b7af91b26cc892d701"
+  ],
+  "cachetools-7.0.0": [
+    "cachetools-7.0.0-py3-none-any.whl",
+    "d52fef60e6e964a1969cfb61ccf6242a801b432790fe520d78720d757c81cbd2"
+  ]
+}

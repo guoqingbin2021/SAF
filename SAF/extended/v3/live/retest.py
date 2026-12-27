@@ -3,7 +3,7 @@ import hashlib
 from pathlib import Path
 
 import measure as m
-from lower import PageSelector, require, np, PAGE
+from lower import PageSelector, require, np, PAGE, normalize, indices
 
 
 NEW = 'GroupedPlan4K'
@@ -24,30 +24,19 @@ class FastGather(PageSelector):
     def __call__(self, obj, args, layout):
         if not self.fast:
             return self.generic(obj, args, layout)
-        require(layout.shape == self.shape, 'layout changed')
+        self.validate(obj, args, layout)
         pages, writes = {}, {}
         for kind, base, left, _, stride, size in self.ops:
             if kind == 'page':
                 pages[base] = None
                 continue
             rows = args[left]
-            if not isinstance(rows, np.ndarray):
-                return self.generic(obj, args, layout)
-            require(rows.ndim == 1 and rows.dtype.kind in 'iu', 'invalid gather')
-            ijs = rows.tolist()
-            if not ijs:
-                continue
-            minimum = min(ijs)
-            require(minimum >= -size and max(ijs) < size, 'invalid row index')
-            if minimum < 0:
-                ijs = [i % size for i in ijs]
+            ijs = indices(rows, size)
             group = PAGE // stride
             for page in sorted({i // group for i in ijs}):
                 pages[base+page] = None
         for name, index, size in self.writes:
-            row = args[index]
-            require(isinstance(row, (int, np.integer)) and -size <= row < size, 'bad write index')
-            writes[(name, int(row) % size)] = None
+            writes[(name, normalize(args[index], size))] = None
         return list(pages), list(writes)
 
 

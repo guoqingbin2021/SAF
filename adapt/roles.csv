@@ -1,0 +1,32 @@
+project,file,cls,field,role
+anaconda-navigator,anaconda_navigator/utils/notifications.py,NotificationCollection,__content,sequence
+archspec,archspec/cpu/schema.py,LazyDictionary,data,lazy property
+astropy,astropy/io/votable/validator/result.py,Result,_attributes,external result directory
+astropy,astropy/table/table_helpers.py,ArrayWrapper,data,array
+bokeh,bokeh/document/models.py,DocumentModelManager,_models,adapted
+diskcache,diskcache/persistent.py,Index,_cache,disk persistence
+docutils,docutils/utils/math/latex2mathml.py,math,attributes,adapted
+huggingface-hub,huggingface_hub/repocard_data.py,CardData,__dict__,receiver dictionary itself
+intake,intake/catalog/base.py,Catalog,_entries,reloadable catalog
+itemadapter,itemadapter/adapter.py,_MixinDictScrapyItemAdapter,item,adapted
+jinja2,jinja2/utils.py,Namespace,__attrs,no matched getter
+lazy-object-proxy,lazy_object_proxy/slots.py,Proxy,__wrapped__,wrapped receiver
+markdown-it-py,markdown_it/utils.py,OptionsDict,_options,adapted
+matplotlib,matplotlib/spines.py,Spines,_dict,source arm rejected getter with exception handler
+nltk,nltk/internals.py,ElementWrapper,_etree,element storage
+pycryptodome,Crypto/Util/asn1.py,DerSequence,_seq,sequence
+pytest,_pytest/mark/structures.py,NodeKeywords,_markers,slotted storage
+pytest,_pytest/stash.py,Stash,_storage,identity keys
+pywin32,pythonwin/pywin/framework/mdi_pychecker.py,dirpath,dirs,Windows GUI adapter
+pywin32,pythonwin/pywin/framework/sgrepmdi.py,dirpath,dirs,Windows GUI adapter
+rich,rich/containers.py,Lines,_lines,returns self and uses sequence
+rope,rope/base/builtins.py,_AttributeCollector,attributes,no matched getter
+sqlalchemy,sqlalchemy/sql/base.py,_DialectArgDict,_non_defaults,adapted
+sqlalchemy,sqlalchemy/util/_collections.py,Properties,_data,slotted storage
+starlette,starlette/datastructures.py,State,_state,adapted
+toml,toml/decoder.py,CommentValue,val,adapted
+torch,torch/_inductor/codegen/common.py,ScopedDict,new_items,adapted
+torch-geometric,torch_geometric/data/data.py,Data,_store,graph storage
+torch-geometric,torch_geometric/data/temporal.py,TemporalData,_store,graph storage
+wrapt,wrapt/wrappers.py,ObjectProxy,__wrapped__,wrapped receiver
+xarray,xarray/core/indexing.py,MemoryCachedArray,array,array

@@ -1,0 +1,52 @@
+project,path,cls,fn,field,status,cases
+Babel,babel/localedata.py,LocaleDataDict,__setitem__,_data,live,20
+Babel,babel/support.py,LazyProxy,__setitem__,value,lazy property,20
+Mako,mako/lookup.py,TemplateLookup,put_template,_collection,no paired item API in protocol,20
+Twisted,twisted/conch/insults/helper.py,TerminalBuffer,selectCharacterSet,charsets,no paired item API in protocol,20
+Twisted,twisted/cred/checkers.py,InMemoryUsernamePasswordDatabaseDontUse,addUser,users,no paired item API in protocol,20
+Twisted,twisted/mail/mail.py,DomainWithDefaultDict,__setitem__,domains,live,20
+Twisted,twisted/pair/testing.py,MemoryIOSystem,registerSpecialDevice,_devices,no paired item API in protocol,20
+Twisted,twisted/python/roots.py,Collection,putEntity,entities,no paired item API in protocol,20
+Twisted,twisted/spread/pb.py,Broker,cacheLocally,locallyCachedObjects,no paired item API in protocol,20
+Twisted,twisted/web/microdom.py,Element,setAttribute,attributes,no paired item API in protocol,20
+Twisted,twisted/web/resource.py,Resource,reallyPutEntity,children,no paired item API in protocol,20
+Twisted,twisted/web/static.py,Registry,cachePath,_pathCache,no paired item API in protocol,20
+Twisted,twisted/web/vhost.py,NameVirtualHost,addHost,hosts,no paired item API in protocol,20
+Twisted,twisted/web/xmlrpc.py,XMLRPC,__setattr__,__dict__,object namespace excluded,0
+Twisted,twisted/web/xmlrpc.py,XMLRPC,putSubHandler,subHandlers,no paired item API in protocol,20
+altair,altair/utils/schemapi.py,SchemaBase,__setattr__,_kwds,no paired item API in protocol,20
+altair,altair/utils/schemapi.py,SchemaBase,__setitem__,_kwds,live,20
+beautifulsoup4,bs4/element.py,Tag,__setitem__,attrs,live,20
+debugpy,debugpy/_vendored/pydevd/_pydev_bundle/pydev_import_hook.py,ImportHookManager,add_module_name,_modules_to_patch,no paired item API in protocol,20
+distributed,distributed/pubsub.py,PubSubWorkerExtension,publish_scheduler,publish_to_scheduler,no paired item API in protocol,20
+fonttools,fontTools/afmLib.py,AFM,addComposite,_composites,no paired item API in protocol,20
+fonttools,fontTools/cffLib/__init__.py,Index,__setitem__,items,sequence,20
+fonttools,fontTools/cffLib/__init__.py,FDSelect,__setitem__,gidArray,sequence,20
+fonttools,fontTools/feaLib/builder.py,Builder,add_os2_field,os2_,no paired item API in protocol,20
+fonttools,fontTools/feaLib/builder.py,Builder,add_hhea_field,hhea_,no paired item API in protocol,20
+fonttools,fontTools/feaLib/builder.py,Builder,add_vhea_field,vhea_,no paired item API in protocol,20
+fonttools,fontTools/misc/macRes.py,ResourceReader,__setitem__,_resources,external file,20
+fonttools,fontTools/misc/testTools.py,FakeFont,__setitem__,tables,test double,20
+fonttools,fontTools/ttLib/tables/_c_v_t.py,table__c_v_t,__setitem__,values,array,20
+fonttools,fontTools/ttLib/tables/_k_e_r_n.py,KernTable_format_0,__setitem__,kernTable,live,20
+fonttools,fontTools/ttLib/tables/_t_r_a_k.py,TrackData,__setitem__,_map,live,20
+fonttools,fontTools/ttLib/tables/_t_r_a_k.py,TrackTableEntry,__setitem__,_map,live,20
+fonttools,fontTools/ttLib/ttCollection.py,TTCollection,__setitem__,fonts,sequence,20
+ipython,IPython/core/magic.py,MagicsManager,register_lazy,lazy_magics,no paired item API in protocol,20
+joblib,joblib/externals/loky/backend/reduction.py,CustomizablePickler,register,dispatch_table,no paired item API in protocol,20
+llvmlite,llvmlite/ir/_utils.py,_HasMetadata,set_metadata,metadata,no paired item API in protocol,20
+markdown,markdown/extensions/footnotes.py,FootnoteExtension,setFootnote,footnotes,no paired item API in protocol,20
+numba,numba/core/retarget.py,RetargetCache,save_cache,_cache,no paired item API in protocol,20
+numba,numba/core/rvsdg_frontend/rvsdg/bc2rvsdg.py,Op,add_input,_inputs,no paired item API in protocol,20
+numba,numba/core/rvsdg_frontend/rvsdg/bc2rvsdg.py,BC2DDG,store,varmap,no paired item API in protocol,20
+numba,numba/core/utils.py,MutableSortedMap,__setitem__,_dct,live,20
+prompt-toolkit,prompt_toolkit/layout/screen.py,Screen,set_cursor_position,cursor_positions,no paired item API in protocol,20
+prompt-toolkit,prompt_toolkit/layout/screen.py,Screen,set_menu_position,menu_positions,no paired item API in protocol,20
+pyparsing,pyparsing/diagram/__init__.py,ConverterState,__setitem__,_element_diagram_states,optional dependency,20
+python-docx,docx/opc/pkgreader.py,_ContentTypeMap,_add_default,_defaults,no paired item API in protocol,20
+python-docx,docx/opc/pkgreader.py,_ContentTypeMap,_add_override,_overrides,no paired item API in protocol,20
+pyzmq,zmq/sugar/context.py,Context,setsockopt,sockopts,no paired item API in protocol,20
+sympy,sympy/combinatorics/rewritingsystem_fsm.py,State,add_transition,transitions,no paired item API in protocol,20
+sympy,sympy/parsing/autolev/_listener_autolev_antlr.py,MyListener,setValue,tree_property,no paired item API in protocol,20
+sympy,sympy/printing/llvmjitcode.py,LLVMJitPrinter,_add_tmp_var,tmp_var,no paired item API in protocol,20
+xlsxwriter,xlsxwriter/worksheet.py,Worksheet,add_write_handler,write_handlers,no paired item API in protocol,20

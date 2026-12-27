@@ -138,19 +138,16 @@ def negative_controls():
                        ('matrix',((np.array([[1]]),1),lay)),('invalid_scalar',((2048,1),lay)),
                        ('invalid_write',((0,1027),lay))]:
         results[label] = sum(check_rejection(sel,obj,*bad) for sel in (original,fast))
-    # Original lowering, like the legacy runtime, assumes legal indices and
-    # normalizes vector entries modulo the length. Invalid calls are out of scope.
     invalid = np.array([2048,-2049])
-    pages,_ = original(obj,(invalid,0),lay)
-    check(fast(obj,(invalid,0),lay) == original(obj,(invalid,0),lay), 'expected generic path')
+    check_rejection(original,obj,(invalid,0),lay)
+    check_rejection(fast,obj,(invalid,0),lay)
     narrow = Fixture()
     narrow.samples = obj.samples
     narrow.tally = np.zeros(24,dtype=np.int64)
     compact = m.Layout(m.schema(narrow))
     direct = t.FastGather(narrow,guard,compact)
     check_rejection(direct,narrow,(invalid,0),compact)
-    results['out_of_range_gather'] = dict(base_normalizes=pages,
-        grouped_with_multi_page_scalar_falls_back=True,grouped_direct_rejects=True)
+    results['out_of_range_gather'] = dict(rejected=3)
     from workloads import DATASETS
     valid = Counter()
     for ds in DATASETS:

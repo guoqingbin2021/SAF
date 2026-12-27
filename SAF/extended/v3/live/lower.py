@@ -20,6 +20,31 @@ def recorder(n):
             and isinstance(n.func.value, ast.Name) and n.func.value.id == "_R")
 
 
+def scalar(value):
+    # NumPy boolean indexing inserts an axis. np.timedelta64 is also an
+    # np.integer subclass, so check kind and exact scalar class as well.
+    if type(value) is int:
+        return value
+    require(isinstance(value, np.integer) and value.dtype.kind in 'iu'
+            and type(value) is value.dtype.type, 'expected an integer scalar')
+    return int(value)
+
+
+def normalize(value, size):
+    value = scalar(value)
+    require(-size <= value < size, 'out of bounds')
+    return value % size
+
+
+def indices(value, size):
+    if type(value) is np.ndarray:
+        require(value.ndim == 1 and value.dtype.kind in 'iu', 'unsupported array index')
+        raw = value.tolist()
+        require(all(-size <= x < size for x in raw), 'out of bounds')
+        return [x % size for x in raw]
+    return [normalize(value, size)]
+
+
 class PageSelector:
     def __init__(self, obj, guard, layout):
         require(not guard.fallback, "a conservative fallback was requested")
@@ -28,6 +53,8 @@ class PageSelector:
         self.ops, self.writes = [], []
         aliases, seen = {}, set()
         self.elided = []
+        self.small = []
+        self.fields = {}
         self.shape = layout.shape
 
         def position(name):
@@ -44,9 +71,11 @@ class PageSelector:
                     ast.unparse(field.args[0]) == '_ROOT', 'expected a direct field')
             name = ast.literal_eval(field.args[1])
             a = getattr(obj, name)
-            require(isinstance(a, np.ndarray) and a.flags.c_contiguous
+            require(type(a) is np.ndarray and a.flags.c_contiguous
                     and a.ndim >= 1 and a.nbytes and a.dtype.isnative
                     and not a.dtype.hasobject, 'fixed numeric arrays only')
+            require((a.shape, a.dtype.str) == self.shape[name], 'bad descriptor')
+            self.fields[name] = (a.shape, a.dtype.str)
             base, size, stride = layout.bases[name], len(a), a.nbytes // len(a)
             mode = 'r' if len(call.args) == 1 else ast.literal_eval(call.args[1])
             require(mode in ('r', 'w', 'rw'), 'unsupported effect')
@@ -59,7 +88,14 @@ class PageSelector:
                 if base not in seen:
                     self.ops.append(('page', base, 0, 0, 0, 0))
                     seen.add(base)
-                if not isinstance(sub, ast.Name) or sub.id not in params:
+                if isinstance(sub, ast.Name) and sub.id in params:
+                    self.small.append(('index', position(sub), None, size))
+                elif isinstance(sub, ast.Call) and ast.unparse(sub.func) == 'slice':
+                    require(len(sub.args) == 3 and ast.literal_eval(sub.args[2]) in (None, 1),
+                            'only positive unit strides')
+                    self.small.append(('range', position(sub.args[0]), position(sub.args[1]), size))
+                else:
+                    # Only under a caller-supplied totality and purity contract.
                     self.elided.append((name, ast.unparse(sub)))
             elif isinstance(sub, ast.Call) and ast.unparse(sub.func) == 'slice':
                 require(len(sub.args) == 3 and ast.literal_eval(sub.args[2]) in (None, 1),
@@ -81,35 +117,36 @@ class PageSelector:
                     if call.func.attr in ('rd', 'rec'):
                         bind(call)
 
-    def __call__(self, obj, args, layout):
+    def validate(self, obj, args, layout):
         require(layout.shape == self.shape, 'layout changed')
+        for name, desc in self.fields.items():
+            a = getattr(obj, name, None)
+            require(type(a) is np.ndarray and a.flags.c_contiguous and
+                    (a.shape, a.dtype.str) == desc, 'receiver changed')
+        for kind, left, right, size in self.small:
+            if kind == 'index':
+                indices(args[left], size)
+            else:
+                scalar(args[left])
+                scalar(args[right])
+
+    def __call__(self, obj, args, layout):
+        self.validate(obj, args, layout)
         pages, writes = {}, {}
         for kind, base, left, right, stride, size in self.ops:
             if kind == 'page':
                 pages[base] = None
             elif kind == 'range':
-                start, stop, _ = slice(args[left], args[right]).indices(size)
+                start, stop, _ = slice(scalar(args[left]), scalar(args[right])).indices(size)
                 if start < stop:
                     for page in range(base + start * stride // PAGE,
                                       base + (stop * stride - 1) // PAGE + 1):
                         pages[page] = None
             else:
-                rows = args[left]
-                if isinstance(rows, (int, np.integer)):
-                    rows = [rows]
-                elif isinstance(rows, np.ndarray) and rows.ndim == 1 and rows.dtype.kind in 'iu':
-                    rows = sorted(int(x) % size for x in rows.tolist())
-                else:
-                    raise ValueError('expected an integer or one-dimensional gather')
-                for row in rows:
-                    require(-size <= row < size, 'invalid row index')
-                    row = row % size
+                for row in sorted(indices(args[left], size)):
                     for page in range(base + row * stride // PAGE,
                                       base + ((row+1) * stride - 1) // PAGE + 1):
                         pages[page] = None
         for name, index, size in self.writes:
-            row = args[index]
-            require(isinstance(row, (int, np.integer)) and -size <= row < size, 'bad write index')
-            writes[(name, int(row) % size)] = None
+            writes[(name, normalize(args[index], size))] = None
         return list(pages), list(writes)
-

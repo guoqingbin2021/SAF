@@ -1,0 +1,14 @@
+{
+  "nltk": "test/unit/test_{freqdist,disagreement,naivebayes,hmm,collocations,stem,metrics,tokenize,chunk,util}.py",
+  "gensim": "test/test_{corpora_dictionary,corpora_hashdictionary,tfidfmodel,bm25model,logentropy_model,phrases,similarity_metrics}.py",
+  "xarray": "tests/test_{backends_lru_cache,indexing,nputils,utils,rolling,variable}.py",
+  "dask": "tests/test_{core,order,rewrite,context,callbacks,highgraph,optimization,utils}.py",
+  "matplotlib": "tests/test_{colors,transforms,category,scale,path,ticker,bezier,cbook,container}.py",
+  "astropy": "visualization/tests/test_{interval,stretch,transform,lupton_rgb}.py stats/tests/test_{histogram,sigma_clipping}.py utils/tests/test_{shapes,metadata}.py",
+  "statsmodels": "stats/tests/test_{contingency_tables,weightstats,descriptivestats,multitest}.py tools/tests/test_{tools,transform_model}.py distributions/tests/test_{empirical_distribution,edgeworth}.py",
+  "numpy": "ma/tests/test_{core,extras}.py lib/tests/test_{arraysetops,polynomial}.py polynomial/tests/test_{classes,polynomial}.py",
+  "scipy": "cluster/tests/test_disjoint_set.py interpolate/tests/test_{polyint,interpolate,rbf}.py sparse/tests/test_{base,construct}.py stats/tests/test_{binned_statistic,_qmc}.py",
+  "sklearn": "preprocessing/tests/test_{label,encoders,discretization,data}.py tests/test_{isotonic,naive_bayes}.py feature_extraction/tests/test_{text,dict_vectorizer}.py model_selection/tests/test_split.py",
+  "skimage": "transform/tests/test_{geometric,transforms}.py measure/tests/test_{fit,regionprops}.py feature/tests/test_{brief,censure,match,orb}.py",
+  "pandas": "tests/arrays/categorical/test_{api,constructors,methods}.py tests/indexes/ranges/test_{range,indexing}.py tests/indexes/interval/test_{interval,indexing}.py tests/arrays/interval/test_interval.py"
+}

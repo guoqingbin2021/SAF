@@ -1,4 +1,0 @@
-def __plan__(_R, k, sweeps, backend):
-    _R.rec(_R.ps(_R.pa(_ROOT, 'images'), k), 'r')
-    _R.rec(_R.ps(_R.pa(_ROOT, 'images'), k), 'w')
-(t + 1) % period == 0 -> images[k]
